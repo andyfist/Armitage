@@ -48,6 +48,9 @@ CHUNK = 5
 HIGH = 5          # rescored strength at which a flagged lot goes to an Opus helper (was 6 until 30 Nov 2026: on Sonnet,
                   # a third of strength-5 lots were handed back to Opus anyway, so they were being done twice)
 HIGH_DB = 250     # or a database SOLD median at least this (AUD)
+HOT_BID = 50      # a lot already bid to this, or with HOT_BIDS bids, or with a strong or specialist bidder on it, is "hot":
+HOT_BIDS = 8      # it is never a quick check, and from Part D it moves to Part C (the lot 233 lesson, 10 Nov 2026)
+PHOTO_CAP = {'A': 12}   # a book chunk also stops at this many photos, so a helper never gets several big book boxes at once
 PC_DIR = r'C:\Users\Andy\Documents\claude'
 TOOLS = os.path.join(ROOT, 'pipeline', 'pack_tools')
 # the photo scan was unsure of something: such a lot always gets the full look in Chrome
@@ -88,6 +91,12 @@ def sale_lots(chid, add):
     rescored = {c['cdid']: c for c in fr.get('candidates', []) if isinstance(c, dict) and c.get('cdid')}
     moved = {str(lot): part for part, ls in load(os.path.join(D, 'parts.json'), {}).items() if part in PARTS for lot in ls}
     bids = load(os.path.join(D, 'bids.json'), {})
+    # pipeline/bidders.py flags lots by who is bidding; a typed "interstate" state is often wrong, so only real tags count
+    smart = {}
+    for x in load(os.path.join(D, 'bidders.json'), {}).get('flagged', []):
+        tags = sorted({t for bd in x.get('bidders', []) for t in bd.get('tags', []) if not t.startswith('seen in') and t != 'interstate'})
+        if tags:
+            smart[x.get('cdid')] = tags
     keep, left = [], []
     for r in lots:
         excluded = r.get('cls') == 'exclude'
@@ -111,19 +120,29 @@ def sale_lots(chid, add):
         else:
             part = 'D'
         part = moved.get(str(r.get('lot')), part)
+        b = bids.get(str(r['cdid'])) or {}
+        bid, nbids = num(b.get('current_bid')) or 0, num(b.get('bid_count')) or 0
+        hot = bid >= HOT_BID or nbids >= HOT_BIDS or r['cdid'] in smart
+        if hot and part == 'D':
+            part = 'C'
+        bidding = None
+        if nbids:
+            bidding = f"${bid:,.0f} with {nbids:.0f} bid{'s' if nbids != 1 else ''} when packed ({b.get('checked') or 'time unknown'})"
+            if r['cdid'] in smart:
+                bidding += '; a bidder on it is tagged: ' + ', '.join(smart[r['cdid']])
         # quick = the scan was confident this is an ordinary low-value lot: one look, one sold search (Part D only).
         # Of 793 such lots in the two 27-28 Nov runs, 10 ended with a max of $50 or more, and in every one the scan's
         # identification was right: the sold search found the value, not a second look at the photos.
         scan_text = ' '.join(str(o.get(k) or '') for k in ('identification', 'findings', 'marks_read'))
-        quick = (part == 'D' and o.get('verdict') == 'SKIP' and (num(o.get('strength')) or 0) <= 2
+        quick = (part == 'D' and not hot and o.get('verdict') == 'SKIP' and (num(o.get('strength')) or 0) <= 2
                  and r.get('cls') != 'always_look' and not DOUBT.search(scan_text))
-        b = bids.get(str(r['cdid'])) or {}
         n, pid = r.get('photo_count') or 0, r.get('photo_id')
         keep.append({
             'chid': chid, 'cdid': r['cdid'], 'lot': r.get('lot'), 'part': part, 'model': PARTS[part][1],
             'depth': 'quick' if quick else 'full',
             'title': title, 'catalogue': desc[:700], 'closes': r.get('close'),
             'estimate': b.get('estimate') or None, 'bid_when_packed': b.get('current_bid') or None,
+            'bidding': bidding, 'hot': hot,
             'lot_page': f"{BASE}/catalogue_detail.aspx?cdid={r['cdid']}&chid={chid}&category=ALL&style=group",
             'photos': [f"{BASE}/images/products/{pid}_{i}.jpg" for i in range(1, n + 1)] if pid and n else [],
             'cloud_scan': {k: o.get(k) for k in ('identification', 'findings', 'marks_read', 'condition', 'verdict', 'strength',
@@ -136,6 +155,19 @@ def sale_lots(chid, add):
             '_strength': strength,
         })
     return keep, left, cat
+
+
+def chunks_of(group, part):
+    """Up to CHUNK lots each; a book chunk also closes once it holds PHOTO_CAP photos."""
+    cap, out, cur, photos = PHOTO_CAP.get(part), [], [], 0
+    for x in group:
+        n = len(x.get('photos') or [])
+        if cur and (len(cur) >= CHUNK or (cap and photos + n > cap)):
+            out.append(cur)
+            cur, photos = [], 0
+        cur.append(x)
+        photos += n
+    return out + ([cur] if cur else [])
 
 
 def fill(template, name, cats, index, counts, left_n, results_dir):
@@ -179,13 +211,13 @@ def main():
     for part in PARTS:
         group = [x for x in lots if x['part'] == part]
         counts[part] = len(group)
-        for i in range(0, len(group), CHUNK):
-            cid = f'{part}{i // CHUNK + 1:03d}'
-            chunk = [{k: v for k, v in x.items() if not k.startswith('_')} | {'chunk': cid} for x in group[i:i + CHUNK]]
+        for n, members in enumerate(chunks_of(group, part), 1):
+            cid = f'{part}{n:03d}'
+            chunk = [{k: v for k, v in x.items() if not k.startswith('_')} | {'chunk': cid} for x in members]
             json.dump(chunk, open(os.path.join(P, 'chunks', f'{cid}.json'), 'w'), indent=1)
             index.append({'chunk': cid, 'part': f'{part} ({PARTS[part][0]})', 'model': PARTS[part][1], 'file': f'chunks/{cid}.json',
                           'results': f'{results_dir}/{cid}.json',
-                          'lots': [f"{x['lot']} {x['title'][:50]}" for x in group[i:i + CHUNK]]})
+                          'lots': [f"{x['lot']} {x['title'][:50]}" for x in members]})
     json.dump(index, open(os.path.join(P, 'index.json'), 'w'), indent=1)
     for template in ('PROMPT.md', 'HELPER.md'):
         open(os.path.join(P, template), 'w').write(fill(template, name, cats, index, counts, len(left), results_dir))
@@ -199,7 +231,7 @@ def main():
     open(os.path.join(P, 'left_out.md'), 'w').write('\n'.join(lo) + '\n')
     z = shutil.make_archive(P, 'zip', P, '.')  # unzips in place: PROMPT.md, HELPER.md, index.json, left_out.md, chunks/, tools/
     # the text under the note in the "Chrome pack ready" email (pipeline/stage.py --body), one per catalogue
-    email = [f"The Chrome pack covers every lot: {sum(counts.values())} lots in {len(index)} chunks of 5 "
+    email = [f"The Chrome pack covers every lot: {sum(counts.values())} lots in {len(index)} chunks of up to 5 "
              f"(books {counts['A']}, art {counts['B']}, flagged {counts['C']}, everything else {counts['D']}). "
              f"{len(left)} heavy or bulky lots are left out; the list is in left_out.md, and any of them can be put back.", '',
              f"To run it: on your PC, open Claude Desktop with Claude in Chrome on, pick Opus, start a new chat, attach "
@@ -211,7 +243,7 @@ def main():
     for chid in args.chids:
         open(os.path.join(ROOT, 'pipeline', 'sales', chid, 'chrome_email.txt'), 'w').write('\n'.join(email) + '\n')
     print(json.dumps({'pack': P, 'zip': z, 'lots': sum(counts.values()), 'chunks': len(index), 'parts': counts, 'left_out': len(left),
-                      'quick': len([x for x in lots if x.get('depth') == 'quick'])}))
+                      'quick': len([x for x in lots if x.get('depth') == 'quick']), 'hot': len([x for x in lots if x.get('hot')])}))
 
 
 if __name__ == '__main__':
