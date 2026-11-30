@@ -115,6 +115,7 @@ LOTJSON
 ```
 
 - The script fills in the catalogue ids and checks the lot. If it prints `NOT SAVED`, fix exactly what it lists and save again. Save after **every** lot, not at the end.
+- If your shell cannot take the `<<'LOTJSON'` form, write the lot's JSON to a file and run `python3 tools/run.py save <CHUNK> < thatfile.json`. If `python3` is not found, use the name `SITE_NOTES.md` gives (`python` or `py -3`).
 - `kind`: `SOLD` (dated and linked: the only kind that can set a max), `SOLD-UNLINKED` (a sale with no link), `ASKING` (dealer prices, Buy It Now, estimates, new retail), `UNSOLD` (passed in), `PAID LOCALLY` (Armitage or Gowans), `MELT`.
 - `date` is `YYYY-MM-DD` (or `YYYY-MM`). `same_item`: `yes`, `close` or `category guide`. Only `yes` and `close` count toward a max.
 - If a lot truly cannot be done properly (photos won't open, Chrome stops responding), add `"cannot": "<why, in a sentence>"` and save what you have. Never hand back a thin lot dressed up as finished.
@@ -139,6 +140,7 @@ Andy: "we want to know every single title."
 
 ```js
 (async()=>{const books=[["on the beach","shute"],["a history of tasmania","fenton"]];
+if(!/abebooks\./i.test(location.hostname))return window.__r='NOT RUN: open https://www.abebooks.com/ in this tab first, then run this again';
 const s=ms=>new Promise(r=>setTimeout(r,ms)),tx=(n,q)=>{const e=n.querySelector(q);return e?e.textContent.replace(/\s+/g,' ').trim():'';},out=[];
 for(const [t,a] of books){const u=location.origin+'/servlet/SearchResults?tn='+encodeURIComponent(t)+(a?'&an='+encodeURIComponent(a):'')+'&sortby=1',rec={book:t+(a?' / '+a:''),url:u};
 try{const r=await fetch(u),h=await r.text(),d=new DOMParser().parseFromString(h,'text/html');
