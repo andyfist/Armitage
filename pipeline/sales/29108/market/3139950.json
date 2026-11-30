@@ -1,0 +1,122 @@
+{
+ "cdid": 3139950,
+ "lot": 247,
+ "identification": "Hand-made solid timber (looks like pine or similar, honey finish) rocking horse on a trestle glider stand with metal swing brackets, horsehair mane and tail, leather saddle with pink trim, plaited bridle. No maker's plaque or mark visible in the two photos. Likely a modern craft or hobbyist piece, not a named maker (not Collinson, Ayres or similar).",
+ "entries": [
+  {
+   "kind": "SOLD",
+   "price": "A$360",
+   "currency": "AUD",
+   "aud_price": 360,
+   "date": "2021-05-29",
+   "venue": "Leski Auctions, Melbourne (sale 551 lot 551)",
+   "url": "https://auctions.leski.com.au/auctions/print-realized-prices/id/551",
+   "same_item": "category guide",
+   "note": "Australian folk art rocking horse, painted timber, iron, leather, early 20th century, 75cm high; hammer, no premium. Older and folk-art character, so likely above this plain modern-style horse. Database hit, page not opened. Rate 1 AUD=1 AUD."
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$130",
+   "currency": "AUD",
+   "aud_price": 130,
+   "date": "2026-05-27",
+   "venue": "Armitage Auctions, Launceston",
+   "url": "https://armitage.bidsonline.com.au/catalogue_detail.aspx?cdid=2926206&chid=27894&category=ALL&style=group",
+   "same_item": "close",
+   "note": "ROCKING HORSE (sale 27894 lot 2038). PAID LOCALLY, not a resale price. Database hit; condition unknown"
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$140",
+   "currency": "AUD",
+   "aud_price": 140,
+   "date": "2026-05-27",
+   "venue": "Armitage Auctions, Launceston",
+   "url": "https://armitage.bidsonline.com.au/catalogue_detail.aspx?cdid=2926614&chid=27892&category=ALL&style=group",
+   "same_item": "close",
+   "note": "LARGE PLUSH ROCKING HORSE ON TIMBER STAND (sale 27892 lot 1325). PAID LOCALLY, not a resale price. Database hit; plush, not timber carved"
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$70",
+   "currency": "AUD",
+   "aud_price": 70,
+   "date": "2025-07-30",
+   "venue": "Armitage Auctions, Launceston",
+   "url": "https://armitage.bidsonline.com.au/catalogue_detail.aspx?cdid=2583364&chid=25272&category=ALL&style=group",
+   "same_item": "close",
+   "note": "SOLID TIMBER CARVED ROCKING HORSE H-97 CM (sale 25272 lot 1086). PAID LOCALLY, not a resale price. Database hit; carved timber, closest Armitage match, no glider stand noted"
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$110",
+   "currency": "AUD",
+   "aud_price": 110,
+   "date": "2026-04-19",
+   "venue": "Gowans Auctions, Hobart",
+   "url": "gowans lot id 403786",
+   "same_item": "close",
+   "note": "WOODEN ROCKING HORSE. PAID LOCALLY, not a resale price. Database hit, no photo seen; 5 bids"
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$90",
+   "currency": "AUD",
+   "aud_price": 90,
+   "date": "2026-08-05",
+   "venue": "Gowans Auctions, Hobart",
+   "url": "gowans lot id 428874",
+   "same_item": "close",
+   "note": "ROCKING HORSE. PAID LOCALLY, not a resale price. Database hit, no photo seen; 4 bids"
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$80",
+   "currency": "AUD",
+   "aud_price": 80,
+   "date": "2025-11-17",
+   "venue": "Gowans Auctions, Hobart",
+   "url": "gowans lot id 375616",
+   "same_item": "close",
+   "note": "WOODEN ROCKING HORSE. PAID LOCALLY, not a resale price. Database hit, no photo seen; 5 bids"
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$80",
+   "currency": "AUD",
+   "aud_price": 80,
+   "date": "2026-10-11",
+   "venue": "Gowans Auctions, Hobart",
+   "url": "gowans lot id 444729",
+   "same_item": "close",
+   "note": "VINTAGE ROCKING HORSE. PAID LOCALLY, not a resale price. Database hit, no photo seen; 2 bids"
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$360",
+   "currency": "AUD",
+   "aud_price": 360,
+   "date": "2026-03-09",
+   "venue": "Gowans Auctions, Hobart",
+   "url": "gowans lot id 395625",
+   "same_item": "close",
+   "note": "ROCKING HORSE. PAID LOCALLY, not a resale price. Database hit, no photo seen; 8 bids, high outlier, features unknown"
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$35",
+   "currency": "AUD",
+   "aud_price": 35,
+   "date": "2026-09-13",
+   "venue": "Gowans Auctions, Hobart",
+   "url": "gowans lot id 438397",
+   "same_item": "close",
+   "note": "WOODEN ROCKING HORSE. PAID LOCALLY, not a resale price. Database hit, no photo seen; 3 bids (low end of local range)"
+  }
+ ],
+ "searches_tried": "pipeline/comps.py: 'rocking horse' (with --limit 200), 'rocking horse timber', 'glider horse', 'rocking horse leather', 'rocking horse glider stand'; work/comps.py 'rocking horse'. Only one non-local resale comp (Leski 2021, folk art). No glider-stand hits. Local rocking horse hammer prices mostly $10 to $130, median about $48, a few outliers ($360, $420 platform, $620 damaged).",
+ "needs_chrome": true,
+ "chrome_hint": "eBay AU sold listings (Terapeak): 'wooden rocking horse glider stand', 'handmade timber rocking horse', 'vintage wooden rocking horse horsehair'. Also Gumtree/Facebook Marketplace asking for 'wooden rocking horse' Tasmania, and Leski, Lawsons, Theodore Bruce, Mossgreen/Gibson results for 'rocking horse' (sold). Note any glider/trestle stand and maker plaque.",
+ "viewing_check": "Look under the stand, on the head, rockers and inside the saddle area for a maker's plaque, stamp, carved name or date; check the timber type and joinery (hand-made vs factory), glider brackets work smoothly, no splits or woodworm, horsehair and saddle condition. Photograph any mark.",
+ "rate_note": "All figures in AUD, no conversion. Hammer prices exclude buyer's premium."
+}
