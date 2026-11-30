@@ -16,12 +16,27 @@ afterwards for the final maximums. Importing the same file twice adds nothing tw
 import glob
 import json
 import os
+import re
 import sys
 import tempfile
 import zipfile
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SOLD = os.path.join(ROOT, 'pipeline', 'state', 'chrome_sold.json')
+
+
+def number(x):
+    """A price as a number: 650, "650", "A$1,200.50". Anything else is None."""
+    if isinstance(x, bool):
+        return None
+    if isinstance(x, (int, float)):
+        return x
+    m = re.fullmatch(r'\s*(?:A?\$)?\s*(\d[\d,]*(?:\.\d+)?)\s*', str(x or ''))
+    return float(m.group(1).replace(',', '')) if m else None
+
+
+def text(x):
+    return x if isinstance(x, str) else ' ; '.join(str(i) for i in x) if isinstance(x, (list, tuple)) else str(x)
 
 
 def main():
@@ -71,11 +86,14 @@ def main():
         mf = os.path.join(D, 'market', f'{cdid}.json')
         m = json.load(open(mf)) if os.path.exists(mf) else {'cdid': cdid, 'lot': r.get('lot'), 'identification': '', 'entries': [], 'searches_tried': ''}
         have = {(e.get('url'), e.get('aud_price'), e.get('kind')) for e in m['entries']}
-        for e in r.get('entries', []):
+        for e in r.get('entries') or []:
+            if not isinstance(e, dict):
+                continue
+            e = dict(e)
+            e['aud_price'] = number(e.get('aud_price'))   # helpers sometimes write "A$650"; assess.py needs a number
             key = (e.get('url'), e.get('aud_price'), e.get('kind'))
             if key in have or not e.get('url'):
                 continue
-            e = dict(e)
             e['via'] = 'chrome'
             e.setdefault('same_item', 'yes')
             si = str(e.get('same_item') or '').strip().lower()  # assess.py needs exactly yes or close
@@ -93,7 +111,7 @@ def main():
         if r.get('viewing_check'):
             m['viewing_check'] = r['viewing_check']
         if r.get('searches_tried'):
-            m['searches_tried'] = (m.get('searches_tried') or '') + ' | chrome: ' + r['searches_tried']
+            m['searches_tried'] = text(m.get('searches_tried') or '') + ' | chrome: ' + text(r['searches_tried'])
         m['needs_chrome'] = False
         m['chrome_done'] = True
         os.makedirs(os.path.dirname(mf), exist_ok=True)
