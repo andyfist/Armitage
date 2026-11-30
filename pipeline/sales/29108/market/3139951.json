@@ -1,0 +1,44 @@
+{
+ "cdid": 3139951,
+ "lot": 248,
+ "identification": "Mid-century American-style lithographed tin dolls house with plastic roof and windows, two storeys, open back, printed interiors. Strongly resembles Marx (or similar, e.g. Wolverine/Ohio Art) 1950s-60s tin houses; no maker mark visible, maker unconfirmed. Rust spots, stained roof, no furniture.",
+ "entries": [
+  {
+   "kind": "SOLD",
+   "price": "A$115 hammer",
+   "currency": "AUD",
+   "aud_price": 115,
+   "date": "2026-10-21",
+   "venue": "Armitage Auctions, Launceston sale 28838 lot 339 (paid locally)",
+   "url": "https://armitage.bidsonline.com.au/catalogue_detail.aspx?cdid=3090356&chid=28838&category=ALL&style=group",
+   "same_item": "category guide",
+   "note": "1960'S DOLLS HOUSE WITH VARIOUS FURNISHINGS H-76 W-96 D-37 cm. Material unknown, includes furnishings. Local room, shows only what we might pay, not a resale price. Database record only."
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$40 hammer",
+   "currency": "AUD",
+   "aud_price": 40,
+   "date": "2026-10-21",
+   "venue": "Armitage Auctions, Launceston sale 28838 lot 214 (paid locally)",
+   "url": "https://armitage.bidsonline.com.au/catalogue_detail.aspx?cdid=3090231&chid=28838&category=ALL&style=group",
+   "same_item": "category guide",
+   "note": "VINTAGE DOLLS HOUSE H-60 W-46 D-24 cm, smaller, material unknown. Local room, not a resale price. Database record only."
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$50 hammer",
+   "currency": "AUD",
+   "aud_price": 50,
+   "date": "2025-09-28",
+   "venue": "Gowans Auctions, Hobart (paid locally)",
+   "url": "https://www.gowansauctions.com.au/backend/api/v1/lots/364677/",
+   "same_item": "category guide",
+   "note": "OSCILLATING DOLLS HOUSE, lot 364677, not confirmed tin. Local room, not a resale price. Database record only."
+  }
+ ],
+ "searches_tried": "pipeline/comps.py: 'tin dolls house', 'marx dolls house', 'tin dollhouse lithographed', 'tinplate house', 'dolls house', 'dollhouse', 'Marx', 'toy house'; work/comps.py: same first four. No same-item (Marx or other tin house) hits; only generic dolls house results from local rooms. Rate: AUD, no conversion.",
+ "needs_chrome": true,
+ "chrome_hint": "eBay AU and eBay US sold/Terapeak: 'Marx tin dollhouse', 'vintage tin litho dollhouse 1960s plastic roof', 'Marx Suburban Split Level / Colonial tin dollhouse', 'Wolverine tin dollhouse' (sold, last 12 months, note furnished vs unfurnished and condition). Also LiveAuctioneers/Invaluable results for 'Marx tin dollhouse' and Australian auction houses (Leski, Lawsons, Mosgrove) for 'tin dolls house'. Also identify the model by image search against Marx catalogue pictures (red clapboard, bay window, nursery with toy soldiers).",
+ "viewing_check": "Look for a maker mark (Marx, Louis Marx & Co, Wolverine, Ohio Art) stamped on the base, back edges or inside walls; check tabs are intact and the house assembles, extent of rust, roof stain, any missing plastic windows or shutters, and whether any furniture comes with it."
+}

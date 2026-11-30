@@ -1,5 +1,9 @@
 {
+<<<<<<< HEAD
  "checked": "29/11/2026 21:39 AEDT",
+=======
+ "checked": "30/11/2026 07:32 AEDT",
+>>>>>>> origin/main
  "closing_today": 0,
  "all_closed": false,
  "flagged": [
@@ -307,34 +311,34 @@
    "category": "",
    "status": "FAIL",
    "max_hammer": 70,
-   "current_bid": 570.0,
-   "bid_count": 24,
+   "current_bid": 630.0,
+   "bid_count": 31,
    "close": "2/12/2026 5:54:00 PM ADST",
    "score": 1,
    "crowd": true,
-   "leader": "178713 - Port Sorell,",
+   "leader": "76442 - Mowbray, TAS",
    "researched": true,
    "bidders": [
-    {
-     "who": "178713 - Port Sorell,",
-     "no": "178713",
-     "town": "Port Sorell",
-     "state": "TAS",
-     "n": 11,
-     "top": 570.0,
-     "tags": [
-      "seen in 40 sales"
-     ]
-    },
     {
      "who": "76442 - Mowbray, TAS",
      "no": "76442",
      "town": "Mowbray",
      "state": "TAS",
-     "n": 3,
-     "top": 560.0,
+     "n": 7,
+     "top": 630.0,
      "tags": [
       "seen in 21 sales"
+     ]
+    },
+    {
+     "who": "178713 - Port Sorell, - AutoBid",
+     "no": "178713",
+     "town": "Port Sorell",
+     "state": "TAS",
+     "n": 14,
+     "top": 620.0,
+     "tags": [
+      "seen in 40 sales"
      ]
     },
     {
@@ -360,7 +364,7 @@
      ]
     }
    ],
-   "why": "178713 - Port Sorell, (seen in 40 sales); 76442 - Mowbray, TAS (seen in 21 sales); 49257 - Launceston, TAS - AutoBid (seen in 93 sales); 47615 - Launceston, TAS (seen in 110 sales); 4 or more bidders"
+   "why": "76442 - Mowbray, TAS (seen in 21 sales); 178713 - Port Sorell, - AutoBid (seen in 40 sales); 49257 - Launceston, TAS - AutoBid (seen in 93 sales); 47615 - Launceston, TAS (seen in 110 sales); 4 or more bidders"
   },
   {
    "cdid": 3139069,
@@ -649,6 +653,122 @@
     }
    ],
    "why": "49763 - Newstead, TAS (seen in 68 sales); 54777 - Youngtown, TAS - AutoBid (seen in 68 sales); 4 or more bidders"
+<<<<<<< HEAD
+=======
+  },
+  {
+   "cdid": 3138866,
+   "lot": 1102,
+   "title": "DAVID SCHOLES WATERCOLOUR 'OLD...",
+   "category": "art",
+   "status": "CHROME",
+   "max_hammer": 0,
+   "current_bid": 200.0,
+   "bid_count": 13,
+   "close": "2/12/2026 5:23:00 PM ADST",
+   "score": 1,
+   "crowd": true,
+   "leader": "85826 - Launceston, TAS",
+   "researched": true,
+   "bidders": [
+    {
+     "who": "85826 - Launceston, TAS",
+     "no": "85826",
+     "town": "Launceston",
+     "state": "TAS",
+     "n": 7,
+     "top": 200.0,
+     "tags": [
+      "seen in 8 sales"
+     ]
+    },
+    {
+     "who": "142868 - Perth, - AutoBid",
+     "no": "142868",
+     "town": "Perth",
+     "state": "TAS",
+     "n": 5,
+     "top": 190.0,
+     "tags": [
+      "seen in 23 sales"
+     ]
+    },
+    {
+     "who": "135397 - Longford, TAS",
+     "no": "135397",
+     "town": "Longford",
+     "state": "TAS",
+     "n": 1,
+     "top": 50.0,
+     "tags": [
+      "seen in 131 sales"
+     ]
+    }
+   ],
+   "why": "85826 - Launceston, TAS (seen in 8 sales); 142868 - Perth, - AutoBid (seen in 23 sales); 135397 - Longford, TAS (seen in 131 sales); 4 or more bidders"
+  },
+  {
+   "cdid": 3138981,
+   "lot": 1217,
+   "title": "CARVED WALNUT UPHOLSTERED DRES...",
+   "category": "database: 'carved + upholstered' made $2,250 median in 6 of 9 sales",
+   "status": "SKIPPED",
+   "max_hammer": 0,
+   "current_bid": 190.0,
+   "bid_count": 11,
+   "close": "2/12/2026 6:01:20 PM ADST",
+   "score": 1,
+   "crowd": true,
+   "leader": "54777 - Youngtown, TAS - AutoBid",
+   "researched": true,
+   "bidders": [
+    {
+     "who": "54777 - Youngtown, TAS - AutoBid",
+     "no": "54777",
+     "town": "Youngtown",
+     "state": "TAS",
+     "n": 5,
+     "top": 190.0,
+     "tags": [
+      "seen in 68 sales"
+     ]
+    },
+    {
+     "who": "205785 - Launceston, - AutoBid",
+     "no": "205785",
+     "town": "Launceston",
+     "state": "TAS",
+     "n": 2,
+     "top": 180.0,
+     "tags": [
+      "seen in 11 sales"
+     ]
+    },
+    {
+     "who": "298171 - Newstead,",
+     "no": "298171",
+     "town": "Newstead",
+     "state": "TAS",
+     "n": 3,
+     "top": 100.0,
+     "tags": [
+      "seen in 5 sales"
+     ]
+    },
+    {
+     "who": "129906 - BEACONSFIELD,",
+     "no": "129906",
+     "town": "Beaconsfield",
+     "state": "TAS",
+     "n": 1,
+     "top": 40.0,
+     "tags": [
+      "seen in 3 sales"
+     ]
+    }
+   ],
+   "why": "54777 - Youngtown, TAS - AutoBid (seen in 68 sales); 205785 - Launceston, - AutoBid (seen in 11 sales); 298171 - Newstead, (seen in 5 sales); 129906 - BEACONSFIELD, (seen in 3 sales); 4 or more bidders"
+>>>>>>> origin/main
   },
   {
    "cdid": 3139194,
@@ -952,6 +1072,60 @@
     }
    ],
    "why": "126675 - Hobart, (seen in 113 sales); 47764 - Newstead, TAS (seen in 49 sales); 71644 - lilidale, TAS (seen in 12 sales); 135286 - Oatlands, (seen in 35 sales); 142954 - Perth, (seen in 32 sales); 4 or more bidders"
+<<<<<<< HEAD
+=======
+  },
+  {
+   "cdid": 3138976,
+   "lot": 1212,
+   "title": "SET OF 3 CEDAR LEATHER UPHOLST...",
+   "category": "database: 'cedar + chairs' made $600 median in 27 of 40 sales",
+   "status": "SKIPPED",
+   "max_hammer": 0,
+   "current_bid": 120.0,
+   "bid_count": 8,
+   "close": "2/12/2026 5:59:40 PM ADST",
+   "score": 1,
+   "crowd": true,
+   "leader": "302166 - Relbia, - AutoBid",
+   "researched": true,
+   "bidders": [
+    {
+     "who": "302166 - Relbia, - AutoBid",
+     "no": "302166",
+     "town": "Relbia",
+     "state": "TAS",
+     "n": 4,
+     "top": 120.0,
+     "tags": [
+      "seen in 3 sales"
+     ]
+    },
+    {
+     "who": "78556 - Launceston, TAS",
+     "no": "78556",
+     "town": "Launceston",
+     "state": "TAS",
+     "n": 3,
+     "top": 110.0,
+     "tags": [
+      "seen in 12 sales"
+     ]
+    },
+    {
+     "who": "49763 - Newstead, TAS",
+     "no": "49763",
+     "town": "Newstead",
+     "state": "TAS",
+     "n": 1,
+     "top": 70.0,
+     "tags": [
+      "seen in 68 sales"
+     ]
+    }
+   ],
+   "why": "302166 - Relbia, - AutoBid (seen in 3 sales); 78556 - Launceston, TAS (seen in 12 sales); 49763 - Newstead, TAS (seen in 68 sales); 4 or more bidders"
+>>>>>>> origin/main
   },
   {
    "cdid": 3139022,
@@ -1027,21 +1201,22 @@
    "why": "58588 - Launceston, TAS (seen in 77 sales); 302166 - Relbia, (seen in 3 sales); 290140 - Ross, - AutoBid (seen in 2 sales); 166166 - Prospect, TAS (seen in 71 sales); 47341 - Lilydale, TAS (seen in 141 sales); 4 or more bidders"
   },
   {
-   "cdid": 3138981,
-   "lot": 1217,
-   "title": "CARVED WALNUT UPHOLSTERED DRES...",
-   "category": "database: 'carved + upholstered' made $2,250 median in 6 of 9 sales",
+   "cdid": 3139023,
+   "lot": 1259,
+   "title": "LARGE PINE WORKMANS TRAY BOX W...",
+   "category": "",
    "status": "SKIPPED",
    "max_hammer": 0,
-   "current_bid": 110.0,
+   "current_bid": 120.0,
    "bid_count": 8,
-   "close": "2/12/2026 6:01:20 PM ADST",
+   "close": "2/12/2026 6:15:20 PM ADST",
    "score": 1,
    "crowd": true,
-   "leader": "54777 - Youngtown, TAS - AutoBid",
+   "leader": "85955 - South Launceston , TAS",
    "researched": true,
    "bidders": [
     {
+<<<<<<< HEAD
      "who": "54777 - Youngtown, TAS - AutoBid",
      "no": "54777",
      "town": "Youngtown",
@@ -1067,15 +1242,68 @@
      "who": "129906 - BEACONSFIELD,",
      "no": "129906",
      "town": "Beaconsfield",
+=======
+     "who": "85955 - South Launceston , TAS",
+     "no": "85955",
+     "town": "South Launceston",
+>>>>>>> origin/main
      "state": "TAS",
      "n": 1,
-     "top": 40.0,
+     "top": 120.0,
      "tags": [
-      "seen in 3 sales"
+      "seen in 2 sales"
+     ]
+    },
+    {
+     "who": "166166 - Prospect, TAS",
+     "no": "166166",
+     "town": "Prospect",
+     "state": "TAS",
+     "n": 2,
+     "top": 110.0,
+     "tags": [
+      "seen in 71 sales"
+     ]
+    },
+    {
+     "who": "49364 - Trevallyn, TAS",
+     "no": "49364",
+     "town": "Trevallyn",
+     "state": "TAS",
+     "n": 2,
+     "top": 100.0,
+     "tags": [
+      "seen in 129 sales"
+     ]
+    },
+    {
+     "who": "47341 - Lilydale, TAS - AutoBid",
+     "no": "47341",
+     "town": "Lilydale",
+     "state": "TAS",
+     "n": 2,
+     "top": 80.0,
+     "tags": [
+      "seen in 141 sales"
+     ]
+    },
+    {
+     "who": "289082 - Mowbray ,",
+     "no": "289082",
+     "town": "Mowbray",
+     "state": "TAS",
+     "n": 1,
+     "top": 70.0,
+     "tags": [
+      "seen in 11 sales"
      ]
     }
    ],
+<<<<<<< HEAD
    "why": "54777 - Youngtown, TAS - AutoBid (seen in 68 sales); 298171 - Newstead, (seen in 5 sales); 129906 - BEACONSFIELD, (seen in 3 sales); 4 or more bidders"
+=======
+   "why": "85955 - South Launceston , TAS (seen in 2 sales); 166166 - Prospect, TAS (seen in 71 sales); 49364 - Trevallyn, TAS (seen in 129 sales); 47341 - Lilydale, TAS - AutoBid (seen in 141 sales); 289082 - Mowbray , (seen in 11 sales); 4 or more bidders"
+>>>>>>> origin/main
   },
   {
    "cdid": 3139010,
@@ -1084,14 +1312,25 @@
    "category": "",
    "status": "SKIPPED",
    "max_hammer": 0,
-   "current_bid": 110.0,
-   "bid_count": 19,
+   "current_bid": 115.0,
+   "bid_count": 20,
    "close": "2/12/2026 6:11:00 PM ADST",
    "score": 1,
    "crowd": true,
-   "leader": "297788 - Boat Harbour,",
+   "leader": "85955 - South Launceston , TAS",
    "researched": true,
    "bidders": [
+    {
+     "who": "85955 - South Launceston , TAS",
+     "no": "85955",
+     "town": "South Launceston",
+     "state": "TAS",
+     "n": 1,
+     "top": 115.0,
+     "tags": [
+      "seen in 2 sales"
+     ]
+    },
     {
      "who": "297788 - Boat Harbour,",
      "no": "297788",
@@ -1203,69 +1442,81 @@
      ]
     }
    ],
+<<<<<<< HEAD
    "why": "297788 - Boat Harbour, (seen in 5 sales); 51701 - Newstead, TAS - AutoBid (seen in 14 sales); 49364 - Trevallyn, TAS (seen in 129 sales); 47341 - Lilydale, TAS (seen in 141 sales); 166166 - Prospect, TAS (seen in 71 sales); 218512 - Kings Meadows , - AutoBid (seen in 27 sales); 241021 - Dynnyrne , (seen in 74 sales); 81791 - Longford , TAS (seen in 69 sales); 55770 - Invermay , TAS (seen in 97 sales); 48872 - Hadspen, TAS (seen in 139 sales); 4 or more bidders"
+=======
+   "why": "85955 - South Launceston , TAS (seen in 2 sales); 297788 - Boat Harbour, (seen in 5 sales); 51701 - Newstead, TAS - AutoBid (seen in 14 sales); 49364 - Trevallyn, TAS (seen in 129 sales); 47341 - Lilydale, TAS (seen in 141 sales); 166166 - Prospect, TAS (seen in 71 sales); 218512 - Kings Meadows , - AutoBid (seen in 27 sales); 241021 - Dynnyrne , (seen in 74 sales); 81791 - Longford , TAS (seen in 69 sales); 55770 - Invermay , TAS (seen in 97 sales); 48872 - Hadspen, TAS (seen in 139 sales); 4 or more bidders"
+>>>>>>> origin/main
   },
   {
-   "cdid": 3139023,
-   "lot": 1259,
-   "title": "LARGE PINE WORKMANS TRAY BOX W...",
+   "cdid": 3138988,
+   "lot": 1224,
+   "title": "SOLID BRASS HAT/COAT STAND H-1...",
    "category": "",
    "status": "SKIPPED",
    "max_hammer": 0,
    "current_bid": 110.0,
    "bid_count": 7,
-   "close": "2/12/2026 6:15:20 PM ADST",
+   "close": "2/12/2026 6:03:40 PM ADST",
    "score": 1,
    "crowd": true,
-   "leader": "166166 - Prospect, TAS",
+   "leader": "266164 - Riverside, - AutoBid",
    "researched": true,
    "bidders": [
     {
-     "who": "166166 - Prospect, TAS",
-     "no": "166166",
-     "town": "Prospect",
+     "who": "266164 - Riverside, - AutoBid",
+     "no": "266164",
+     "town": "Riverside",
      "state": "TAS",
-     "n": 2,
+     "n": 3,
      "top": 110.0,
      "tags": [
+<<<<<<< HEAD
       "seen in 71 sales"
+=======
+      "seen in 28 sales"
+>>>>>>> origin/main
      ]
     },
     {
-     "who": "49364 - Trevallyn, TAS",
-     "no": "49364",
-     "town": "Trevallyn",
+     "who": "258947 - Beauty Point, - AutoBid",
+     "no": "258947",
+     "town": "Beauty Point",
      "state": "TAS",
      "n": 2,
      "top": 100.0,
      "tags": [
-      "seen in 129 sales"
+      "seen in 35 sales"
      ]
     },
     {
-     "who": "47341 - Lilydale, TAS - AutoBid",
-     "no": "47341",
-     "town": "Lilydale",
-     "state": "TAS",
-     "n": 2,
-     "top": 80.0,
-     "tags": [
-      "seen in 141 sales"
-     ]
-    },
-    {
-     "who": "289082 - Mowbray ,",
-     "no": "289082",
-     "town": "Mowbray",
+     "who": "289732 - Bicheno,",
+     "no": "289732",
+     "town": "Bicheno",
      "state": "TAS",
      "n": 1,
-     "top": 70.0,
+     "top": 60.0,
      "tags": [
-      "seen in 11 sales"
+      "seen in 17 sales"
+     ]
+    },
+    {
+     "who": "142954 - Perth,",
+     "no": "142954",
+     "town": "Perth",
+     "state": "TAS",
+     "n": 1,
+     "top": 50.0,
+     "tags": [
+      "seen in 32 sales"
      ]
     }
    ],
+<<<<<<< HEAD
    "why": "166166 - Prospect, TAS (seen in 71 sales); 49364 - Trevallyn, TAS (seen in 129 sales); 47341 - Lilydale, TAS - AutoBid (seen in 141 sales); 289082 - Mowbray , (seen in 11 sales); 4 or more bidders"
+=======
+   "why": "266164 - Riverside, - AutoBid (seen in 28 sales); 258947 - Beauty Point, - AutoBid (seen in 35 sales); 289732 - Bicheno, (seen in 17 sales); 142954 - Perth, (seen in 32 sales); 4 or more bidders"
+>>>>>>> origin/main
   },
   {
    "cdid": 3139137,
@@ -1718,6 +1969,7 @@
    "lot": 2503,
    "title": "INLAID BLACKWOOD LAMP TABLE WI...",
    "category": "database: 'blackwood + inlaid' made $405 median in 18 of 24 sales",
+<<<<<<< HEAD
    "status": "SKIPPED",
    "max_hammer": 0,
    "current_bid": 85.0,
@@ -1780,62 +2032,72 @@
    "lot": 1224,
    "title": "SOLID BRASS HAT/COAT STAND H-1...",
    "category": "",
+=======
+>>>>>>> origin/main
    "status": "SKIPPED",
    "max_hammer": 0,
-   "current_bid": 80.0,
-   "bid_count": 4,
-   "close": "2/12/2026 6:03:40 PM ADST",
+   "current_bid": 85.0,
+   "bid_count": 17,
+   "close": "2/12/2026 7:36:20 PM ADST",
    "score": 1,
    "crowd": true,
-   "leader": "258947 - Beauty Point,",
+   "leader": "119997 - Riverside,",
    "researched": true,
    "bidders": [
     {
-     "who": "258947 - Beauty Point,",
-     "no": "258947",
-     "town": "Beauty Point",
-     "state": "TAS",
-     "n": 1,
-     "top": 80.0,
-     "tags": [
-      "seen in 35 sales"
-     ]
-    },
-    {
-     "who": "266164 - Riverside,",
-     "no": "266164",
+     "who": "119997 - Riverside,",
+     "no": "119997",
      "town": "Riverside",
      "state": "TAS",
-     "n": 1,
-     "top": 70.0,
+     "n": 5,
+     "top": 85.0,
      "tags": [
+<<<<<<< HEAD
       "seen in 28 sales"
+=======
+      "seen in 6 sales"
+>>>>>>> origin/main
      ]
     },
     {
-     "who": "289732 - Bicheno,",
-     "no": "289732",
-     "town": "Bicheno",
+     "who": "297916 - Longford , - AutoBid",
+     "no": "297916",
+     "town": "Longford",
      "state": "TAS",
-     "n": 1,
-     "top": 60.0,
+     "n": 7,
+     "top": 80.0,
      "tags": [
-      "seen in 17 sales"
+      "seen in 5 sales"
      ]
     },
     {
-     "who": "142954 - Perth,",
-     "no": "142954",
-     "town": "Perth",
+     "who": "49638 - Legana, TAS",
+     "no": "49638",
+     "town": "Legana",
      "state": "TAS",
-     "n": 1,
+     "n": 4,
      "top": 50.0,
      "tags": [
-      "seen in 32 sales"
+      "seen in 106 sales"
+     ]
+    },
+    {
+     "who": "182338 - Launceston,",
+     "no": "182338",
+     "town": "Launceston",
+     "state": "TAS",
+     "n": 1,
+     "top": 15.0,
+     "tags": [
+      "seen in 33 sales"
      ]
     }
    ],
+<<<<<<< HEAD
    "why": "258947 - Beauty Point, (seen in 35 sales); 266164 - Riverside, (seen in 28 sales); 289732 - Bicheno, (seen in 17 sales); 142954 - Perth, (seen in 32 sales); 4 or more bidders"
+=======
+   "why": "119997 - Riverside, (seen in 6 sales); 297916 - Longford , - AutoBid (seen in 5 sales); 49638 - Legana, TAS (seen in 106 sales); 182338 - Launceston, (seen in 33 sales); 4 or more bidders"
+>>>>>>> origin/main
   },
   {
    "cdid": 3139001,
@@ -1949,6 +2211,60 @@
     }
    ],
    "why": "218512 - Kings Meadows , - AutoBid (seen in 27 sales); 129906 - BEACONSFIELD, - AutoBid (seen in 3 sales); 301196 - Bracknell , (seen in 4 sales); 4 or more bidders"
+<<<<<<< HEAD
+=======
+  },
+  {
+   "cdid": 3139037,
+   "lot": 1273,
+   "title": "UPHOLSTERED WINGBACK ARM CHAIR...",
+   "category": "",
+   "status": "SKIPPED",
+   "max_hammer": 0,
+   "current_bid": 75.0,
+   "bid_count": 8,
+   "close": "2/12/2026 6:20:00 PM ADST",
+   "score": 1,
+   "crowd": true,
+   "leader": "205785 - Launceston, - AutoBid",
+   "researched": true,
+   "bidders": [
+    {
+     "who": "205785 - Launceston, - AutoBid",
+     "no": "205785",
+     "town": "Launceston",
+     "state": "TAS",
+     "n": 2,
+     "top": 75.0,
+     "tags": [
+      "seen in 11 sales"
+     ]
+    },
+    {
+     "who": "271416 - Ravenswood, - AutoBid",
+     "no": "271416",
+     "town": "Ravenswood",
+     "state": "TAS",
+     "n": 4,
+     "top": 70.0,
+     "tags": [
+      "seen in 27 sales"
+     ]
+    },
+    {
+     "who": "47937 - Sorell, TAS",
+     "no": "47937",
+     "town": "Sorell",
+     "state": "TAS",
+     "n": 2,
+     "top": 45.0,
+     "tags": [
+      "seen in 34 sales"
+     ]
+    }
+   ],
+   "why": "205785 - Launceston, - AutoBid (seen in 11 sales); 271416 - Ravenswood, - AutoBid (seen in 27 sales); 47937 - Sorell, TAS (seen in 34 sales); 4 or more bidders"
+>>>>>>> origin/main
   },
   {
    "cdid": 3138872,
@@ -2075,6 +2391,60 @@
    "why": "47341 - Lilydale, TAS - AutoBid (seen in 141 sales); 122213 - Westbury, TAS (seen in 145 sales); 48872 - Hadspen, TAS (seen in 139 sales); 4 or more bidders"
   },
   {
+<<<<<<< HEAD
+=======
+   "cdid": 3139231,
+   "lot": 2468,
+   "title": "HORN SEWING CABINET H-77 W-95 ...",
+   "category": "",
+   "status": "FAIL",
+   "max_hammer": 0,
+   "current_bid": 65.0,
+   "bid_count": 10,
+   "close": "2/12/2026 7:24:40 PM ADST",
+   "score": 1,
+   "crowd": true,
+   "leader": "74227 - Ravenswood, TAS",
+   "researched": true,
+   "bidders": [
+    {
+     "who": "74227 - Ravenswood, TAS",
+     "no": "74227",
+     "town": "Ravenswood",
+     "state": "TAS",
+     "n": 5,
+     "top": 65.0,
+     "tags": [
+      "seen in 107 sales"
+     ]
+    },
+    {
+     "who": "218512 - Kings Meadows , - AutoBid",
+     "no": "218512",
+     "town": "Kings Meadows",
+     "state": "TAS",
+     "n": 4,
+     "top": 60.0,
+     "tags": [
+      "seen in 27 sales"
+     ]
+    },
+    {
+     "who": "90573 - Newnham, TAS",
+     "no": "90573",
+     "town": "Newnham",
+     "state": "TAS",
+     "n": 1,
+     "top": 25.0,
+     "tags": [
+      "seen in 137 sales"
+     ]
+    }
+   ],
+   "why": "74227 - Ravenswood, TAS (seen in 107 sales); 218512 - Kings Meadows , - AutoBid (seen in 27 sales); 90573 - Newnham, TAS (seen in 137 sales); 4 or more bidders"
+  },
+  {
+>>>>>>> origin/main
    "cdid": 3138914,
    "lot": 1150,
    "title": "CAST IRON UMBRELLA STAND ON ST...",
@@ -3377,6 +3747,68 @@
     }
    ],
    "why": "54487 - Ross, TAS (seen in 24 sales); 151223 - st leonards, (seen in 24 sales); 51281 - Deloraine , TAS (seen in 80 sales); 142954 - Perth, (seen in 32 sales); 4 or more bidders"
+  },
+  {
+   "cdid": 3139117,
+   "lot": 2352,
+   "title": "BEURER LR 500 AIR PURIFIER - G...",
+   "category": "",
+   "status": "SKIPPED",
+   "max_hammer": 0,
+   "current_bid": 35.0,
+   "bid_count": 4,
+   "close": "2/12/2026 6:46:40 PM ADST",
+   "score": 1,
+   "crowd": true,
+   "leader": "49909 - Launceston, TAS",
+   "researched": true,
+   "bidders": [
+    {
+     "who": "49909 - Launceston, TAS",
+     "no": "49909",
+     "town": "Launceston",
+     "state": "TAS",
+     "n": 1,
+     "top": 35.0,
+     "tags": [
+      "seen in 33 sales"
+     ]
+    },
+    {
+     "who": "285299 - East Launceston ,",
+     "no": "285299",
+     "town": "East Launceston",
+     "state": "TAS",
+     "n": 1,
+     "top": 30.0,
+     "tags": [
+      "seen in 6 sales"
+     ]
+    },
+    {
+     "who": "51414 - Newnham , TAS",
+     "no": "51414",
+     "town": "Newnham",
+     "state": "TAS",
+     "n": 1,
+     "top": 25.0,
+     "tags": [
+      "seen in 33 sales"
+     ]
+    },
+    {
+     "who": "59488 - Longford , TAS",
+     "no": "59488",
+     "town": "Longford",
+     "state": "TAS",
+     "n": 1,
+     "top": 20.0,
+     "tags": [
+      "seen in 54 sales"
+     ]
+    }
+   ],
+   "why": "49909 - Launceston, TAS (seen in 33 sales); 285299 - East Launceston , (seen in 6 sales); 51414 - Newnham , TAS (seen in 33 sales); 59488 - Longford , TAS (seen in 54 sales); 4 or more bidders"
   },
   {
    "cdid": 3139140,
