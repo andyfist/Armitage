@@ -37,7 +37,7 @@ Run in this order by `routines/armitage-new-sale.md`; each stage writes under `p
 | `wf_funnel.js` | The Workflow: title pass, photo scan, rescore, cloud price research. The photo scan runs on Opus at high effort (`scanModel`, `scanEffort` in the args override it); every other stage on Sonnet |
 | `merge_scan.py` | Checks a scan batch (every photo viewed) and writes `scans/<tag>.json` |
 | `assess.py <chid>` | The bid check in code: the $200 rule, provisional maximums, the Chrome list, the "first pass" email |
-| `chrome_brief.py <chid>` | The hand-over for the Chrome research on the home computer (run on Sonnet): rules, output format, one section per lot with its photos |
+| `chrome_brief.py <chid> [<chid> ...]` | The Chrome pack for the every-lot price check on the home computer: `PROMPT.md` and `HELPER.md` (from `pack_tools/`), chunks of up to 5 lots, and `tools/run.py`, the bookkeeping script the run uses. Books and art first; `sales/<chid>/parts.json` moves lots between parts by hand |
 | `chrome_import.py <chid> <results.json>` | Merges what the Chrome session found back into the market files and `state/chrome_sold.json`; run `assess.py` again after it |
 | `photo_list.py <chid>` | The viewing list: what to look at or photograph for every lot worth bidding on, and the email that points Andy to it |
 | `bidders.py <chid> [--refresh]` | Who is bidding: flags interstate, specialist and strong bidders (history in `state/bidders.json`, built from `databases/armitage.json` and past sales), sends flagged lots the funnel has not valued back through the scan (`wfargs_bidders.json`, `force.json`), prints the "bidder scan" email |
