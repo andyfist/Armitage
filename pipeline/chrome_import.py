@@ -61,7 +61,8 @@ def main():
                 got = got.get('lots') or got.get('results') or [got]
             results += [r for r in got if isinstance(r, dict)]
     results = [r for r in results if str(r.get('chid') or chid) == str(chid)]
-    results.sort(key=lambda r: 1 if 'opus' in str(r.get('model_used') or '').lower() else 0)  # Opus last, so it wins
+    rank = lambda r: max([i for i, m in enumerate(('opus', 'fable'), 1) if m in str(r.get('model_used') or '').lower()] or [0])
+    results.sort(key=rank)  # the strongest model last, so its identification wins (Sonnet, then Opus, then Fable)
     sold_db = json.load(open(SOLD)) if os.path.exists(SOLD) else []
     known = {(s.get('url'), s.get('aud_hammer')) for s in sold_db}
     # a results file with no cdids (the brief once left them out) is matched on lot number:

@@ -49,6 +49,7 @@ NAMES = {'A': 'books', 'B': 'art', 'C': 'flagged', 'D': 'the rest', 'E': 'hand-b
 QUIET_MIN = {'A': 60, 'B': 60}   # minutes with no save and no eBay page before a started chunk is called quiet
 QUIET_DEFAULT = 40               # (book and art lots can take a long time each, so they get longer)
 UPDATE_MIN = 10       # minutes between updates to Andy
+STRONG = ('opus', 'fable')       # a result from one of these models is final: it is never handed back
 WEIGHT = {'A': 3.0, 'B': 2.0, 'C': 1.5, 'E': 1.5}   # rough time a lot takes against an ordinary lot (1.0); quick lots 0.4
 GAP = 6.0             # seconds between eBay page loads across ALL helpers
 OWN_GAP = 10.0        # and between two loads by the same helper
@@ -381,7 +382,8 @@ def chunk_state():
 def pending_handbacks():
     in_e = {(str(x.get('chid')), str(x.get('lot'))) for f in glob.glob(os.path.join(PACK, 'chunks', 'E*.json')) for x in load(f, [])}
     first, _ = all_results()
-    return [r for k, r in first.items() if r.get('escalate') and k not in in_e and 'opus' not in str(r.get('model_used') or '').lower()]
+    return [r for k, r in first.items() if r.get('escalate') and k not in in_e
+            and not any(m in str(r.get('model_used') or '').lower() for m in STRONG)]
 
 
 def cmd_next(args):
