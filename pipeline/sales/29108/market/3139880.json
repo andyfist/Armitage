@@ -1,7 +1,7 @@
 {
  "cdid": 3139880,
  "lot": 177,
- "identification": "Mixed box of Tasmaniana and Australian natural-science pamphlets. Named: W.H.C. Eddy, Orr (Jacaranda, 1965); Secret Tasmania; Gateway to Progress; Water - Facts, Fables and Problems; Snug Cove portrait; Tasmanian Women in Agriculture; French Natural Remedies from Tasmania; CSIR Bulletin 43 (Clunies Ross and McKay, Fasciola hepatica, 1929); two Ralph Tate Adelaide offprints (marine Mollusca); a QVMAG pamphlet. About 30 further pamphlets unread. Book rule: the identified books are common modern titles worth little; only the Tate offprints and CSIR bulletin are of modest niche interest, and the unread pamphlets are the unknown.",
+ "identification": "Box of Tasmanian books and natural-science pamphlets: Eddy Orr 1961 in jacket, 1929 CSIR bulletin, Ralph Tate mollusca offprints, QVMAG pamphlet and more",
  "entries": [
   {
    "kind": "SOLD",
@@ -35,11 +35,24 @@
    "url": "https://auctions.leski.com.au/auctions/print-realized-prices/id/586",
    "same_item": "category guide",
    "note": "Local database hit, not opened. Accumulation of mining, geology and zoology society reports and pamphlets. Rough guide to a bundle of natural-science pamphlets; hammer, premium extra."
+  },
+  {
+   "kind": "ASKING",
+   "price": "US$34.24",
+   "currency": "USD",
+   "aud_price": 52,
+   "date": "2026-11-30",
+   "venue": "AbeBooks",
+   "url": "https://www.abebooks.com/servlet/SearchResults?tn=orr&an=eddy&sortby=1",
+   "same_item": "yes",
+   "note": "Orr 1961 first edition, dearest copy",
+   "via": "chrome"
   }
  ],
- "searches_tried": "pipeline/comps.py: Ralph Tate mollusca; Tasmaniana Tate Australian marine; Clunies Ross Fasciola hepatica; Secret Tasmania Blake; Snug Cove pioneer; Tate; Tasmaniana; CSIR bulletin; Eddy Orr; Queen Victoria Museum. work/comps.py: same words. No hits for Tate offprints, CSIR bulletin or other titles.",
- "needs_chrome": true,
+ "searches_tried": "pipeline/comps.py: Ralph Tate mollusca; Tasmaniana Tate Australian marine; Clunies Ross Fasciola hepatica; Secret Tasmania Blake; Snug Cove pioneer; Tate; Tasmaniana; CSIR bulletin; Eddy Orr; Queen Victoria Museum. work/comps.py: same words. No hits for Tate offprints, CSIR bulletin or other titles. | chrome: AbeBooks: Orr/Eddy (US$20-34), Tate mollusca (no match), Fasciola hepatica bulletin (no match), Secret Tasmania (no dear copies)",
+ "needs_chrome": false,
  "chrome_hint": "eBay AU sold: 'Ralph Tate Mollusca offprint', 'Tate Palliobranchiata Australia Transactions Royal Society South Australia'; 'CSIR Bulletin 43 Fasciola hepatica Clunies Ross'; 'Clunies Ross McKay Limnea brazieri'. Trove/Antiquarian: AbeBooks and Rare Book Hub for Tate separates and CSIR bulletins; Australian Book Auctions, Leski and Tasmanian dealers (Hobart antiquarian) for 'Tasmaniana pamphlets lot'. eBay sold 'Secret Tasmania Blake' only if the edition looks scarce.",
- "viewing_check": "Lift out and read the flat stack of about 30 pamphlets (titles, dates, authors; look for pre-1900 Tasmanian or Australian natural history, Royal Society of Tasmania papers, Gould or Tate separates). Check the two Tate offprints for full title, date and condition, the CSIR bulletin cover, and the top dark folio title. Orr: copyright page for edition and jacket condition. Look for library marks and the ink signatures (a notable naturalist's ownership would add value).",
- "rate_note": "All figures AUD, no conversion used."
+ "viewing_check": "Flick the pamphlet stack for any 19th c Tasmanian Royal Society papers or early Launceston imprints.",
+ "rate_note": "All figures AUD, no conversion used.",
+ "chrome_done": true
 }

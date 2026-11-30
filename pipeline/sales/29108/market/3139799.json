@@ -1,7 +1,7 @@
 {
  "cdid": 3139799,
  "lot": 96,
- "identification": "Unstretched acrylic/ochre-style canvas, 97 x 73 cm, 'Gerald Lemibanda'. Arnhem Land style long-necked bird with rarrk crosshatching on orange ochre ground. No signature, certificate or provenance visible. Lemibanda appears repeatedly in Armitage's own sales at $30-$90, which points to decorative tourist-grade work, not a recognised art-centre artist.",
+ "identification": "Aboriginal acrylic on unstretched canvas, Arnhem Land style with rarrk cross-hatching, long-necked bird (jabiru/emu) and figures on red-ochre ground, attributed in the catalogue to Gerald Lemibanda, about 97 x 73 cm; no certificate seen",
  "entries": [
   {
    "kind": "SOLD",
@@ -70,9 +70,10 @@
    "note": "Mid-20th century Arnhem Land bark paintings by named Milingimbi/Elcho artists, mostly multi-lot groups. Different medium and age, much better provenance; ceiling for genuine mission-era work only, not for this lot. Database record only (not opened). AUD, no conversion."
   }
  ],
- "searches_tried": "pipeline comps.py: Lemibanda; Arnhem Land bark painting; Aboriginal painting canvas unstretched (no hits); Aboriginal painting acrylic canvas. work/comps.py: Aboriginal canvas rarrk (no hits); Lemibanda (no hits).",
- "needs_chrome": true,
+ "searches_tried": "pipeline comps.py: Lemibanda; Arnhem Land bark painting; Aboriginal painting canvas unstretched (no hits); Aboriginal painting acrylic canvas. work/comps.py: Aboriginal canvas rarrk (no hits); Lemibanda (no hits). | chrome: Terapeak AU 'gerald lemibanda' (0); database hints are Armitage paid-locally",
+ "needs_chrome": false,
  "chrome_hint": "eBay AU sold + Terapeak: 'Gerald Lemibanda'; 'Lemibanda painting canvas'; 'Aboriginal rarrk painting unstretched canvas Arnhem Land'. Also Google Lens/search 'Gerald Lemibanda' and check Aboriginal Art Directory / Design & Art Australia Online; Mossenson, Lawson-Menzies, Gaffer, Deutscher and Hackett (Aboriginal art) results for unsigned Arnhem Land canvases. Check if sold as 'Lemibanda' resales on eBay sold.",
- "viewing_check": "Turn the canvas over and photograph the back and any edges: artist name, art centre label, certificate number, community, date. Look at front corners for a signature. If there is an art-centre label or certificate (e.g. Maningrida, Injalak, Buku-Larrnggay), value changes completely; otherwise treat as tourist grade.",
- "rate_note": "All prices already AUD; no conversion."
+ "viewing_check": "Check the back for a signature or art-centre certificate number.",
+ "rate_note": "All prices already AUD; no conversion.",
+ "chrome_done": true
 }

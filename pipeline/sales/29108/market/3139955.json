@@ -1,7 +1,7 @@
 {
  "cdid": 3139955,
  "lot": 252,
- "identification": "Mixed decorative box: Japanese red ginbari cloisonne vase with roses and white metal rims (likely Showa, unsigned in photos); Bohemian-style amber flashed cut glass decanter with stopper on wooden stand; small mid-century desk globe on timber base with aluminium meridian (probably German school globe, no maker seen); modern resin knot sculpture; blue and green modern vases; red resin sleeping monk. Value sits in the ginbari vase, decanter and globe; the rest is modern decor.",
+ "identification": "Mixed box: Japanese pigeon-blood red ginbari cloisonne vase with pink and white roses (Showa), amber-flashed cut-glass perfume bottle/decanter with stopper, mid-century small terrestrial desk globe on timber base, modern black/silver loop sculpture, glass vases, red and black ceramic pieces",
  "entries": [
   {
    "kind": "SOLD",
@@ -134,10 +134,35 @@
    "url": "https://armitage.bidsonline.com.au/catalogue_detail.aspx?cdid=2619822&chid=25570&category=ALL&style=group",
    "same_item": "category guide",
    "note": "Vintage terrestrial globe. Paid locally: shows what we might pay, not a resale price. From local database only (page not opened)."
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$147.15",
+   "currency": "AUD",
+   "aud_price": 147.15,
+   "date": "2026-05-14",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/235583512541",
+   "same_item": "close",
+   "note": "Japanese ginbari pigeon-blood cloisonne vase with pink roses, 18 cm",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$137.43",
+   "currency": "AUD",
+   "aud_price": 137.43,
+   "date": "2024-03-06",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/235446688734",
+   "same_item": "close",
+   "note": "Akasuke ginbari cloisonne vase",
+   "via": "chrome"
   }
  ],
- "searches_tried": "pipeline/comps.py: 'ginbari cloisonne vase' (none), 'cloisonne vase', 'Japanese cloisonne', 'cloisonne vase Japanese', 'Bohemian amber glass decanter' (none), 'Bohemian decanter' (none), 'amber glass decanter', 'terrestrial globe', 'vintage globe German'. work/comps.py: 'ginbari cloisonne' (none). No same-item resale comps for ginbari vase, Bohemian decanter or this globe; local hits show cost only. Rate: all AUD, no conversion.",
- "needs_chrome": true,
+ "searches_tried": "pipeline/comps.py: 'ginbari cloisonne vase' (none), 'cloisonne vase', 'Japanese cloisonne', 'cloisonne vase Japanese', 'Bohemian amber glass decanter' (none), 'Bohemian decanter' (none), 'amber glass decanter', 'terrestrial globe', 'vintage globe German'. work/comps.py: 'ginbari cloisonne' (none). No same-item resale comps for ginbari vase, Bohemian decanter or this globe; local hits show cost only. Rate: all AUD, no conversion. | chrome: Terapeak AU 'japanese cloisonne red vase roses ginbari' (2 sales A$137-147, filter on)",
+ "needs_chrome": false,
  "chrome_hint": "eBay AU sold + Terapeak: 'ginbari cloisonne vase' ; 'Japanese pigeon blood red cloisonne vase roses' ; 'Bohemian amber flashed cut glass decanter' ; 'vintage German desk globe 20cm wooden base' (also Columbus / Paul Oestergaard / Dr Stieler). LiveAuctioneers and Invaluable results: 'ginbari cloisonne vase' (last 2 years). Australian houses (Leski, Mossgreen, Davidson) for Japanese cloisonne and Bohemian glass.",
- "viewing_check": "Check the base of the ginbari vase for a silver or maker mark (Ando, Sato) and the rims for foil/wire and dents; check the globe for a maker or publisher name, date and country at the base or meridian; check decanter stopper fits and for chips on the cut edges and stopper rim."
+ "viewing_check": "Check cloisonne vase for dents/enamel loss and measure height; check globe maker label.",
+ "chrome_done": true
 }

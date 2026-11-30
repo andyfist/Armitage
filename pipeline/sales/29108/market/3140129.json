@@ -1,7 +1,7 @@
 {
  "cdid": 3140129,
  "lot": 426,
- "identification": "Mixed modern Pokemon TCG lot: 2 Celebrations 25th ETBs (appear opened/empty), Celebrations Knock Out Collection, Poke Ball tin, mini tins, large tin, Perfect Order box, dice, Celebrations holos (Pikachu, Ho-Oh, Eevee, Solgaleo), Chinese simplified booster display with cards, many loose commons and holos. No chase cards seen.",
+ "identification": "Pokemon TCG lot: two Pokemon 30th Celebration Elite Trainer Boxes (white Pikachu boxes, sealing not visible, loose cards spread in front suggest at least some opened), Pokemon 30th Celebration collection box, Poke Ball tin, Perfect Order booster box, 4 mini tins, Chinese-language box of cards, pile of loose holo and common cards.",
  "entries": [
   {
    "kind": "SOLD",
@@ -123,11 +123,36 @@
    "url": "https://armitage.bidsonline.com.au/catalogue_detail.aspx?cdid=2947861&chid=28012&category=ALL&style=group",
    "same_item": "category guide",
    "note": "Box of Pokemon collectables. Paid locally, not resale."
+  },
+  {
+   "kind": "SOLD",
+   "price": 269,
+   "currency": "AUD",
+   "aud_price": 269,
+   "date": "2026-09-30",
+   "venue": "eBay AU",
+   "url": "https://www.ebay.com.au/itm/820113375185",
+   "same_item": "close",
+   "note": "SEALED 30th Celebration ETB. Only same item if Armitage boxes are sealed.",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": 249.46,
+   "currency": "AUD",
+   "aud_price": 249.46,
+   "date": "2026-09-25",
+   "venue": "eBay AU",
+   "url": "https://www.ebay.com.au/itm/336794518099",
+   "same_item": "close",
+   "note": "Sealed ETB presale",
+   "via": "chrome"
   }
  ],
- "searches_tried": "pipeline/comps.py: pokemon celebrations (none); pokemon elite trainer box; pokemon cards lot; pokemon box. work/comps.py: pokemon; pokemon tin; celebrations; pokemon chinese.",
- "needs_chrome": true,
+ "searches_tried": "pipeline/comps.py: pokemon celebrations (none); pokemon elite trainer box; pokemon cards lot; pokemon box. work/comps.py: pokemon; pokemon tin; celebrations; pokemon chinese. | chrome: Terapeak AU pokemon 30th celebration elite trainer box (365d) ; Terapeak AU ... empty elite trainer box: 0",
+ "needs_chrome": false,
  "chrome_hint": "eBay AU sold + Terapeak: 'pokemon celebrations elite trainer box empty'; 'pokemon celebrations 25th holo bulk lot'; 'pokemon bulk lot tins empty boxes'; 'pokemon chinese simplified booster box'. Also look for any Celebrations Pikachu/Ho-Oh/Eevee/Solgaleo single sold prices and any sleeved or graded cards in the pile.",
- "viewing_check": "Check whether the ETBs and Knock Out box hold sealed packs or cards, any sealed packs in the tins, any ex/VMAX/full-art or older cards in the loose pile, and whether the Chinese box has sealed packs.",
- "rate_note": "All database prices already in AUD; no conversion applied."
+ "viewing_check": "Are the two 30th Celebration ETBs still shrink-wrapped? Any sealed packs in the Perfect Order box?",
+ "rate_note": "All database prices already in AUD; no conversion applied.",
+ "chrome_done": true
 }

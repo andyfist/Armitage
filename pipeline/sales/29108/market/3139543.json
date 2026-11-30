@@ -1,7 +1,7 @@
 {
  "cdid": 3139543,
  "lot": 489,
- "identification": "Three unsigned Italian (Murano) art glass pieces: reticello (latticino net) lamp base/vase with gold aventurine collars, drilled at top; zanfirico swirl bowl with brown/aventurine ribbons; teal and white striped butterfly-form dish. Mid 20th century likely; no labels seen.",
+ "identification": "Murano glass: white reticello (net) baluster lamp base / bottle form with aventurine-flecked collars, a zanfirico ribbon bowl in white and copper-aventurine, and a green/white striped butterfly-form dish. Unsigned in photos.",
  "entries": [
   {
    "kind": "SOLD",
@@ -90,11 +90,48 @@
    "url": "https://armitage.bidsonline.com.au/catalogue_detail.aspx?cdid=3088286&chid=28839&category=ALL&style=group",
    "same_item": "category guide",
    "note": "Venetian glass brass-based lamp, 90 cm. Paid locally, not a resale price. AUD already, no conversion. Database record, page not opened."
+  },
+  {
+   "kind": "SOLD",
+   "price": 203.25,
+   "currency": "AUD",
+   "aud_price": 203.25,
+   "date": "2026-04-20",
+   "venue": "eBay US",
+   "url": "https://www.ebay.com/itm/376383580932",
+   "same_item": "close",
+   "note": "Murano blue/white latticino lamp 17in. Condition filter was on for this search.",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": 75.28,
+   "currency": "AUD",
+   "aud_price": 75.28,
+   "date": "2024-04-23",
+   "venue": "eBay US",
+   "url": "https://www.ebay.com/itm/285398089859",
+   "same_item": "close",
+   "note": "Murano latticino lamp base",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": 271.0,
+   "currency": "AUD",
+   "aud_price": 271,
+   "date": "2025-05-24",
+   "venue": "eBay US",
+   "url": "https://www.ebay.com/itm/286070390330",
+   "same_item": "category guide",
+   "note": "Pair of latticino swirl lamps",
+   "via": "chrome"
   }
  ],
- "searches_tried": "pipeline/comps.py and work/comps.py: murano reticello (none); zanfirico (3 eBay AU sold); venetian glass lamp; latticino aventurine (none); murano filigree (none); murano ashtray (9 hits); latticino (4 hits).",
- "needs_chrome": true,
+ "searches_tried": "pipeline/comps.py and work/comps.py: murano reticello (none); zanfirico (3 eBay AU sold); venetian glass lamp; latticino aventurine (none); murano filigree (none); murano ashtray (9 hits); latticino (4 hits). | chrome: Terapeak US murano reticello lamp (pendants only) ; Terapeak US murano latticino lamp base (filter on) ; Terapeak US venetian reticello glass table lamp: 0",
+ "needs_chrome": false,
  "chrome_hint": "eBay AU sold + Terapeak: 'murano reticello vase', 'reticello glass lamp base', 'venetian reticello latticino', 'zanfirico bowl murano', 'murano striped ashtray teal'. Also LiveAuctioneers and Invaluable results for 'reticello Murano vase' and 'zanfirico bowl'. Check whether reticello vase is a Fratelli Toso/Barovier-type piece (higher value) versus modern tourist glass.",
- "viewing_check": "Look under bases for labels, pontil marks or signatures. Check whether the reticello piece is thin hand-blown with fine even net (better) and the drilling/ any chips or cracks at rims and collars. Photograph base of each piece.",
- "rate_note": "All database prices already AUD; no conversion used."
+ "viewing_check": "Look for acid-etched Venini/Murano mark on base; check rims for chips; is the reticello piece drilled for a lamp?",
+ "rate_note": "All database prices already AUD; no conversion used.",
+ "chrome_done": true
 }

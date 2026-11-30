@@ -1,7 +1,7 @@
 {
  "cdid": 3139580,
  "lot": 5,
- "identification": "About 15 pieces of green Depression and uranium glass: etched cocktail and wine glasses, two lidded powder/trinket boxes, white opaque custard glass bird dish and small vase, silver-banded shot glasses. UV photos confirm strong fluorescence. Common, low-value decorative glass; no maker marks or rare pieces seen.",
+ "identification": "About 15 pieces green Depression/uranium glass (UV photos show strong glow): etched cocktail and wine glasses, two lidded boxes, custard-glass bird dish, frosted vase, footed bowl.",
  "entries": [
   {
    "kind": "SOLD",
@@ -167,11 +167,48 @@
    "url": "gowans lot id 387101",
    "same_item": "category guide",
    "note": "PAID LOCALLY: uranium glass juicer and depression jug; not resale."
+  },
+  {
+   "kind": "SOLD",
+   "price": 73.97,
+   "currency": "AUD",
+   "aud_price": 73.97,
+   "date": "2026-09-20",
+   "venue": "eBay AU",
+   "url": "https://www.ebay.com.au/itm/168530692256",
+   "same_item": "close",
+   "note": "Uranium depression glass etched tumblers set",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": 128.76,
+   "currency": "AUD",
+   "aud_price": 128.76,
+   "date": "2026-06-29",
+   "venue": "eBay AU",
+   "url": "https://www.ebay.com.au/itm/267706125679",
+   "same_item": "close",
+   "note": "Uranium glass bundle x3",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": 57.24,
+   "currency": "AUD",
+   "aud_price": 57.24,
+   "date": "2026-04-19",
+   "venue": "eBay AU",
+   "url": "https://www.ebay.com.au/itm/267636759472",
+   "same_item": "close",
+   "note": "Carnival and uranium glass bundle",
+   "via": "chrome"
   }
  ],
- "searches_tried": "pipeline/comps.py: 'uranium glass' (88 sold hits, median $85, high $918); 'depression glass' (50 sold hits, median $48); 'vaseline custard glass' (none); 'etched cocktail glasses' (none); 'custard glass' (irrelevant); 'powder bowl green glass' (none); work/comps.py 'uranium glass' (Gowans only, median $70). Closest resale evidence is the eBay AU 17-piece lot records, $20 to $175 (median about $64).",
- "needs_chrome": true,
+ "searches_tried": "pipeline/comps.py: 'uranium glass' (88 sold hits, median $85, high $918); 'depression glass' (50 sold hits, median $48); 'vaseline custard glass' (none); 'etched cocktail glasses' (none); 'custard glass' (irrelevant); 'powder bowl green glass' (none); work/comps.py 'uranium glass' (Gowans only, median $70). Closest resale evidence is the eBay AU 17-piece lot records, $20 to $175 (median about $64). | chrome: Terapeak AU uranium glass depression lot (filter on) ; Terapeak AU uranium glass bundle (filter on)",
+ "needs_chrome": false,
  "chrome_hint": "eBay AU sold + Terapeak: 'uranium glass lot', 'depression glass green lot', 'vaseline glass bird dish', 'uranium glass cocktail glasses etched', 'green depression glass lidded powder bowl'; also Australian auction houses (Lawsons, Leski, Theodore Bruce, LiveAuctioneers AU) sold: 'uranium glass quantity'. Filter sold, Australia, last 12 months, quantity lots of 10 to 20 pieces.",
  "rate_note": "All prices already in AUD; no conversion used.",
- "viewing_check": "Check for chips or cracks on glass rims and lid seats, confirm the lidded boxes have matching lids, check for any pieces marked Fenton, Davidson or other makers (custard bird dish base), and count how many pieces actually glow."
+ "viewing_check": "Chips on rims.",
+ "chrome_done": true
 }

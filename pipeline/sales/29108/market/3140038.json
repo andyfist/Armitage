@@ -1,7 +1,7 @@
 {
  "cdid": 3140038,
  "lot": 335,
- "identification": "Pendant light shade, metallic bronze lustre over orange/brown drip glaze with cut-out figure-eight apertures, ceiling rose and cord. Attributed to Ellis Pottery (Melbourne) c1970s by catalogue; no mark visible in photos, so attribution unconfirmed. Photos checked: contact sheet shows two views, no mark on exterior or interior, small tag on cord illegible.",
+ "identification": "1970s Australian ceramic pendant light shade, bronze-lustre glaze with orange-glazed pierced bands, pierced dome, white ceiling rose and fitting; attributed Ellis Pottery (no mark seen)",
  "entries": [
   {
    "kind": "SOLD",
@@ -90,11 +90,48 @@
    "url": "gowans lot id 429553",
    "same_item": "close",
    "note": "Database hit: ELLIS TABLE LAMP & SHADE. Paid locally, shows what we might pay, not a resale price. Not a pendant."
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$144.26",
+   "currency": "AUD",
+   "aud_price": 144.26,
+   "date": "2025-02-07",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/226574509699",
+   "same_item": "category guide",
+   "note": "signed pierced Ellis pottery lamp base",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$98.06",
+   "currency": "AUD",
+   "aud_price": 98.06,
+   "date": "2025-01-04",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/126835445935",
+   "same_item": "category guide",
+   "note": "Ellis pottery table lamp with shade",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$68.08",
+   "currency": "AUD",
+   "aud_price": 68.08,
+   "date": "2024-06-03",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/326145109289",
+   "same_item": "category guide",
+   "note": "1970s Ellis table lamp, iridescent",
+   "via": "chrome"
   }
  ],
- "searches_tried": "pipeline/comps.py: 'ellis pottery' (65 sold hits, median $140, mostly Leski figures); 'ellis lamp' (lamp hits listed); 'ellis lustre shade' (no hits); work/comps.py 'ellis pottery' (only Gowans $5 job lot, paid locally, not recorded as comp). No pendant shade or lustre-glaze Ellis comp in databases; lamp comps are table lamps/bases, and signed examples only. Ellis lamps $100-500 at Leski; unsigned/unconfirmed would sit at the low end or below.",
- "needs_chrome": true,
+ "searches_tried": "pipeline/comps.py: 'ellis pottery' (65 sold hits, median $140, mostly Leski figures); 'ellis lamp' (lamp hits listed); 'ellis lustre shade' (no hits); work/comps.py 'ellis pottery' (only Gowans $5 job lot, paid locally, not recorded as comp). No pendant shade or lustre-glaze Ellis comp in databases; lamp comps are table lamps/bases, and signed examples only. Ellis lamps $100-500 at Leski; unsigned/unconfirmed would sit at the low end or below. | chrome: Terapeak AU 'ellis pottery lamp shade' (14 rows, table lamps A$68-161)",
+ "needs_chrome": false,
  "chrome_hint": "eBay AU sold + Terapeak: 'Ellis pottery pendant light', 'Ellis pottery lamp shade', 'Ellis pottery hanging lamp', 'retro ceramic pendant shade bronze lustre orange glaze 1970s' (unmarked comparison; also check Australian pottery pendant lights such as Martin Boyd/Pates/Diana). Leski Auctions realized prices and Invaluable/LiveAuctioneers: 'Ellis pottery pendant', 'Ellis pottery light shade'. Check Ellis marks and whether Ellis ever made lustre bronze glaze pendants, plus Mid-century Modern Australia dealers (Retro-active, Cathedral Antiques) for ASKING.",
- "viewing_check": "Turn the shade over and look inside the rim, the top cap and base for an impressed or incised 'Ellis' (or other mark/number); read the swing tag; confirm no chips or cracks to the rim and apertures and no hairlines; note wiring is old and not to be used untested.",
- "rate_note": "All AUD, no conversion."
+ "viewing_check": "Look inside the rim for an incised Ellis mark.",
+ "rate_note": "All AUD, no conversion.",
+ "chrome_done": true
 }

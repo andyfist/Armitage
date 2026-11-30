@@ -1,7 +1,7 @@
 {
  "cdid": 3139830,
  "lot": 127,
- "identification": "Large (84 cm) Sepik style clay-over-board mask (Middle or Lower Sepik, Iatmul/Murik type, mai/swai tradition) with woven cane rim, white, ochre and black curvilinear painting, cowrie inlay, boar tusk nose and mouth ornaments, cassowary plume. Photos show a well made, fairly heavy piece with good scale, but a clay loss at both eyes and forehead, a wire-stitched split in the backing board, and flaking pigment. Age uncertain: could be mid 20th century field-collected or a later made-for-sale piece; the quality of the painting and the tusks favour a genuine-use or high-grade trade piece.",
+ "identification": "Large Papua New Guinea (Sepik/Gulf style) oval mask, carved and painted face with white-and-ochre scroll design, boar tusks through the nose, cowrie shells, cassowary feather fringe on a woven cane rim, 84 x 55 cm, plain dark back; likely mid-late 20th c trade piece, sold as is",
  "entries": [
   {
    "kind": "SOLD",
@@ -134,11 +134,72 @@
    "url": "https://www.gowansauctions.com.au/backend/api/v1/lots/392285/",
    "same_item": "category guide",
    "note": "Database record only (snippet only, page not opened); price as printed in AUD, rate 1.00. Painted board-type face mask with cowrie eyes, Sepik; local price only."
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$319.95",
+   "currency": "AUD",
+   "aud_price": 319.95,
+   "date": "2026-10-20",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/157909307518",
+   "same_item": "close",
+   "note": "large 58 cm vintage Sepik painted mask",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$135.28",
+   "currency": "AUD",
+   "aud_price": 135.28,
+   "date": "2026-05-10",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/127828423866",
+   "same_item": "close",
+   "note": "large PNG carved tribal mask",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$120.75",
+   "currency": "AUD",
+   "aud_price": 120.75,
+   "date": "2026-01-19",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/127631547184",
+   "same_item": "close",
+   "note": "vintage Sepik ancestor spirit large mask",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$88.90",
+   "currency": "AUD",
+   "aud_price": 88.9,
+   "date": "2025-01-05",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/156570424043",
+   "same_item": "close",
+   "note": "large vintage PNG mask 90 cm",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$81.18",
+   "currency": "AUD",
+   "aud_price": 81.18,
+   "date": "2025-02-27",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/116482702458",
+   "same_item": "close",
+   "note": "PNG ritual mask with cowries",
+   "via": "chrome"
   }
  ],
- "searches_tried": "pipeline/comps.py: 'papua new guinea mask'; 'sepik mask'; 'new guinea mask cowrie'. work/comps.py: 'sepik mask' (only Gowans paid-locally hits).",
- "needs_chrome": true,
+ "searches_tried": "pipeline/comps.py: 'papua new guinea mask'; 'sepik mask'; 'new guinea mask cowrie'. work/comps.py: 'sepik mask' (only Gowans paid-locally hits). | chrome: Terapeak AU 'sepik mask large boar tusk' (0); 'papua new guinea mask large' (27 rows A$25-320, filter on)",
+ "needs_chrome": false,
  "chrome_hint": "eBay AU and eBay.com sold + Terapeak: 'Sepik mask clay cowrie boar tusk', 'Iatmul mai mask', 'Murik mask', 'Papua New Guinea Sepik ancestor mask large'. LiveAuctioneers and Invaluable results: 'Sepik clay mask cowrie tusk', 'Iatmul mask woven rim'. Australian houses (Leski, Mossgreen, Theodore Bruce, Davidson, Lawsons, Noble Numismatics tribal sales): 'Sepik mask clay painted cowrie' and 'mai mask Middle Sepik'. Also WorthPoint 'Sepik clay mask 80cm'. Need sold prices of undamaged and damaged large clay masks of 70 to 90 cm.",
- "viewing_check": "Check the clay at eyes and forehead (original loss or fresh?), whether the clay and paint are genuinely aged and layered or fresh over-paint, cowries and tusks original and tied on old fibre, any collection labels or tags (a tag is visible on the rim in photo 3), wire stitching on the back, weight, smell of smoke or age, and any holes or insect damage. Photograph the tag and the back.",
- "rate_note": "All database prices are AUD as printed; no conversion applied (rate 1.00). Hammer prices exclude buyer's premium."
+ "viewing_check": "Look at the back for wear, old collection labels or museum numbers; tool marks.",
+ "rate_note": "All database prices are AUD as printed; no conversion applied (rate 1.00). Hammer prices exclude buyer's premium.",
+ "chrome_done": true
 }

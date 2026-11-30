@@ -1,7 +1,7 @@
 {
  "cdid": 3139879,
  "lot": 176,
- "identification": "Mixed children's building toy box: boxed LEGO DREAMZzz set, boxed LEGO City set, boxed LEGO Botanical Orchid (black box, likely 10311, not confirmed), Anko miniblocks Dessert Shop and Flower Pot, Damo Egg, Qman/Cogo-type girls sets, bags of loose minifigures and parts, plus wooden nutcracker soldier and Santa figures. Boxes appear unopened but unconfirmed.",
+ "identification": "Box of building sets: LEGO 10311 Orchid (box, seal not visible), LEGO DREAMZzz set, LEGO City set, Anko miniblock sets (Dessert Shop, Flower Pot, Daisy Egg), two pink compatible-brick sets, bags of loose minifigures and parts, and a bag of large red/white vinyl/plastic figure parts",
  "entries": [
   {
    "kind": "SOLD",
@@ -90,11 +90,48 @@
    "url": "gowans lot id 413650",
    "same_item": "category guide",
    "note": "3 boxed LEGO sets, models unknown. Paid locally: shows what we might pay, not a resale price. AUD, no conversion. Database record only, no page opened."
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$77.33",
+   "currency": "AUD",
+   "aud_price": 77.33,
+   "date": "2026-11-30",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/186674816467",
+   "same_item": "close",
+   "note": "LEGO 10311 Orchid BNIB (average of 8 sold)",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$62.20",
+   "currency": "AUD",
+   "aud_price": 62.2,
+   "date": "2026-10-23",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/267085175376",
+   "same_item": "close",
+   "note": "LEGO 10311 Orchid (average of 8 sold)",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$30.59",
+   "currency": "AUD",
+   "aud_price": 30.59,
+   "date": "2026-04-29",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/167724249396",
+   "same_item": "close",
+   "note": "Orchid sealed (average of 10 sold)",
+   "via": "chrome"
   }
  ],
- "searches_tried": "pipeline comps.py: lego botanical orchid (none), lego dreamzzz (none), lego city, lego sets, lego orchid (none), lego botanical, lego minifigures (none), nutcracker; work comps.py: lego orchid (none), lego. No local resale (eBay) comp for the Orchid 10311, DREAMZzz or Anko sets. Local rooms only show what we might pay.",
- "needs_chrome": true,
+ "searches_tried": "pipeline comps.py: lego botanical orchid (none), lego dreamzzz (none), lego city, lego sets, lego orchid (none), lego botanical, lego minifigures (none), nutcracker; work comps.py: lego orchid (none), lego. No local resale (eBay) comp for the Orchid 10311, DREAMZzz or Anko sets. Local rooms only show what we might pay. | chrome: Terapeak AU 'lego 10311 orchid' (sealed A$30-77 avg); 'lego minifigures bulk lot' (mixed)",
+ "needs_chrome": false,
  "chrome_hint": "eBay AU sold + Terapeak: 'LEGO 10311 Botanical Orchid' (new sealed vs opened, last 90 days); 'LEGO DREAMZzz' (read the set number off the box, sold, new sealed); 'LEGO City' set number from box; 'Anko miniblocks Dessert Shop', 'Anko miniblocks Flower Pot', 'Damo Egg'; 'LEGO minifigures bulk lot' sold. Also new retail: LEGO.com AU and Big W for 10311 (ASKING, new retail price), and Kmart AU for the Anko sets.",
- "viewing_check": "Read the set numbers on every box (Orchid 10311? DREAMZzz and City numbers), check seals are intact and boxes are not crushed, and see whether the Orchid box is really sealed. Check the loose minifigure bags for any rare or collectible series figures and the nutcrackers for maker marks.",
- "rate_note": "All figures AUD, no conversion used."
+ "viewing_check": "Check LEGO boxes are sealed and read the DREAMZzz/City set numbers; tip out the minifigure bags.",
+ "rate_note": "All figures AUD, no conversion used.",
+ "chrome_done": true
 }

@@ -1,11 +1,47 @@
-{"cdid":3139980,"lot":277,
-"identification":"Four unframed canvases. Photo 8 confirms a signature reading 'Peter Russell-Clarke' on the green foreground of the chef-and-fish acrylic (photo 2/7), with a handwritten verse on the sky (photo 3). The chef holds a fish with an onion-like head, a typical Russell-Clarke cartoon motif; signature looks genuine in style but is unverified. Seascape signed 'G T Smith' (photo 4), plus two unsigned amateur canvases (neoclassical house, Mediterranean courtyard), low value. Value is almost all in the Russell-Clarke.",
-"entries":[
-{"kind":"SOLD","price":"$45 hammer","currency":"AUD","aud_price":45,"date":"2026-08-03","venue":"Gowans Auctions, Hobart (lot id 427678, 6 bids)","url":"gowans lot id 427678","same_item":"category guide","note":"Paid locally, shows what we might pay, not a resale price. Peter Russell-Clarke limited edition PRINT, not an original painting. Database record only, no page opened. AUD, no conversion."},
-{"kind":"SOLD","price":"$35 hammer","currency":"AUD","aud_price":35,"date":"2026-09-09","venue":"Armitage Auctions, Launceston sale 28587 lot 758","url":"https://armitage.bidsonline.com.au/catalogue_detail.aspx?cdid=3044628&chid=28587&category=ALL&style=group","same_item":"category guide","note":"Paid locally, shows what we might pay, not a resale price. Signed limited edition PRINT by Peter Russell Clarke, H41 x W28 cm. Database record only, no page opened. AUD, no conversion."}
-],
-"searches_tried":"pipeline/comps.py: 'Russell-Clarke'; 'Peter Russell-Clarke painting'; 'Russell Clarke'; 'G T Smith'. work/comps.py: 'Russell-Clarke'. Only two local prints found (both paid-locally rooms); one unrelated Noble token hit ignored. No original-painting comps and no resale comps in any database.",
-"needs_chrome":true,
-"chrome_hint":"1) eBay AU sold listings: 'Peter Russell-Clarke painting', 'Peter Russell-Clarke original acrylic canvas', 'Russell Clarke chef painting signed'. 2) Terapeak: 'Peter Russell-Clarke' (last 12 months, sold). 3) Invaluable and LiveAuctioneers results: 'Peter Russell-Clarke' (original paintings vs prints). 4) Australian auction results: Leonard Joel, Lawsons, Theodore Bruce, Mossgreen/Gibson, Davidson and Gowans archive for 'Russell-Clarke' acrylic/oil. 5) artprice or Design and Art Australia Online for 'Peter Russell-Clarke' auction records. 6) Minor: eBay sold 'G T Smith seascape oil canvas' (expect low).",
-"viewing_check":"Photograph the Russell-Clarke signature and the back of the canvas (any label, date, title, gallery or dealer stamp, provenance note); confirm it is paint on canvas, not a print or giclee over canvas (look for brushwork texture and impasto on the chef). Check the verse is in marker pen on the paint and whether it is dated. Check G T Smith signature and canvas edges for damage.",
-"rate_note":"All entries AUD, no conversion."}
+{
+ "cdid": 3139980,
+ "lot": 277,
+ "identification": "Four unframed canvases: a signed Peter Russell-Clarke (TV chef and cartoonist) original acrylic of a chef with fish and handwritten verse, plus three amateur canvases (seascape by G T Smith, villa, courtyard)",
+ "entries": [
+  {
+   "kind": "SOLD",
+   "price": "$45 hammer",
+   "currency": "AUD",
+   "aud_price": 45,
+   "date": "2026-08-03",
+   "venue": "Gowans Auctions, Hobart (lot id 427678, 6 bids)",
+   "url": "gowans lot id 427678",
+   "same_item": "category guide",
+   "note": "Paid locally, shows what we might pay, not a resale price. Peter Russell-Clarke limited edition PRINT, not an original painting. Database record only, no page opened. AUD, no conversion."
+  },
+  {
+   "kind": "SOLD",
+   "price": "$35 hammer",
+   "currency": "AUD",
+   "aud_price": 35,
+   "date": "2026-09-09",
+   "venue": "Armitage Auctions, Launceston sale 28587 lot 758",
+   "url": "https://armitage.bidsonline.com.au/catalogue_detail.aspx?cdid=3044628&chid=28587&category=ALL&style=group",
+   "same_item": "category guide",
+   "note": "Paid locally, shows what we might pay, not a resale price. Signed limited edition PRINT by Peter Russell Clarke, H41 x W28 cm. Database record only, no page opened. AUD, no conversion."
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$568.38",
+   "currency": "AUD",
+   "aud_price": 568.38,
+   "date": "2025-07-21",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/326685711217",
+   "same_item": "close",
+   "note": "Peter Russell-Clarke original signed artwork, fixed price, size and medium unknown",
+   "via": "chrome"
+  }
+ ],
+ "searches_tried": "pipeline/comps.py: 'Russell-Clarke'; 'Peter Russell-Clarke painting'; 'Russell Clarke'; 'G T Smith'. work/comps.py: 'Russell-Clarke'. Only two local prints found (both paid-locally rooms); one unrelated Noble token hit ignored. No original-painting comps and no resale comps in any database. | chrome: Terapeak AU 'peter russell clarke original painting' (1 sale A$568, condition filter showing); 'peter russell-clarke signed' (4 rows, books A$15-29 plus the A$568 artwork); web search for auction results (nothing relevant)",
+ "needs_chrome": false,
+ "chrome_hint": "1) eBay AU sold listings: 'Peter Russell-Clarke painting', 'Peter Russell-Clarke original acrylic canvas', 'Russell Clarke chef painting signed'. 2) Terapeak: 'Peter Russell-Clarke' (last 12 months, sold). 3) Invaluable and LiveAuctioneers results: 'Peter Russell-Clarke' (original paintings vs prints). 4) Australian auction results: Leonard Joel, Lawsons, Theodore Bruce, Mossgreen/Gibson, Davidson and Gowans archive for 'Russell-Clarke' acrylic/oil. 5) artprice or Design and Art Australia Online for 'Peter Russell-Clarke' auction records. 6) Minor: eBay sold 'G T Smith seascape oil canvas' (expect low).",
+ "viewing_check": "Russell-Clarke: check the back for a title, date or gallery label; check the canvas surface for cracking.",
+ "rate_note": "All entries AUD, no conversion.",
+ "chrome_done": true
+}

@@ -1,7 +1,7 @@
 {
  "cdid": 3139674,
  "lot": 567,
- "identification": "Four boxes of mid-century Australian advertising tins (Arnott's Famous Family Assorted Biscuits parrot tin, Bonlac, Akta-Vite, Pasha, Economilk, Faulding Lactose, Nugget, KFF, Selleys, Horolene, MacRobertson's butterscotch, Johnson & Johnson Autokit, Elastoplast, Dunlop, Bovril wooden crate, Throat tins) mostly 1940s to 1960s, plus a box of 1950s paper ephemera and a worn leather Gladstone bag with rusted frame. Photos confirm the scan notes. Mostly common household tins; the Arnott's parrot tin (rusty, front legible) and the early lithographed biscuit and butterscotch tins are the best pieces.",
+ "identification": "Four boxes of mid-century Australian advertising tins and packets (Arnott's Biscuits tin, Akta-Vite, Bonlac, Economy, Glaxo/Lactose, Nugget, Dunlop, MacRobertson's, first-aid and tobacco tins), a box of 1950s Tasmanian paper ephemera (receipts, forms), and a brown leather Gladstone bag of papers.",
  "entries": [
   {
    "kind": "SOLD",
@@ -57,11 +57,36 @@
    "url": "https://www.noble.com.au/auctions/lot/?id=350211",
    "same_item": "category guide",
    "note": "Arnotts card advertising fan c1930s-40s. Not a tin; only shows Arnott's advertising ephemera has some demand. Database listing only, page not opened. Over 8 years old."
+  },
+  {
+   "kind": "SOLD",
+   "price": 32.34,
+   "currency": "AUD",
+   "aud_price": 32.34,
+   "date": "2026-04-24",
+   "venue": "eBay AU",
+   "url": "https://www.ebay.com.au/itm/177568398281",
+   "same_item": "category guide",
+   "note": "Arnott's red parrot biscuit tin 1990 (later than this one)",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": 26.33,
+   "currency": "AUD",
+   "aud_price": 26.33,
+   "date": "2026-07-24",
+   "venue": "eBay AU",
+   "url": "https://www.ebay.com.au/itm/147371084093",
+   "same_item": "category guide",
+   "note": "Arnott's parrot tin 1987",
+   "via": "chrome"
   }
  ],
- "searches_tried": "pipeline/comps.py: Arnott's parrot tin; advertising tin; MacRobertson tin; Gladstone bag; Arnotts biscuit tin; Nugget boot polish tin; Bovril; Akta-Vite; Elastoplast tin; old tins box. work/comps.py: Arnott parrot tin (no hits). No same-item resale hits (no sold eBay or auction results for the parrot tin or these tins); only paid-locally Armitage/Gowans context.",
- "needs_chrome": true,
+ "searches_tried": "pipeline/comps.py: Arnott's parrot tin; advertising tin; MacRobertson tin; Gladstone bag; Arnotts biscuit tin; Nugget boot polish tin; Bovril; Akta-Vite; Elastoplast tin; old tins box. work/comps.py: Arnott parrot tin (no hits). No same-item resale hits (no sold eBay or auction results for the parrot tin or these tins); only paid-locally Armitage/Gowans context. | chrome: Terapeak AU vintage arnotts biscuit tin parrot",
+ "needs_chrome": false,
  "chrome_hint": "eBay AU sold + Terapeak: 'Arnotts Famous Family Assorted Biscuits parrot tin'; 'Arnotts parrot biscuit tin vintage'; 'MacRobertson Old Style Butter Scotch tin'; 'Johnson & Johnson Autokit tin'; 'Bovril wooden crate'; 'Akta-Vite tin'; 'Pasha instant coffee catering tin'; 'Nugget boot polish tin'; 'Dunlop Midget cycle repair outfit tin'; 'Horolene tin'. Also 'vintage Australian advertising tins job lot' sold. Check Leski, Lawsons, Mossgreen, Carter's price guide for Arnott's parrot tin hammer results. Record sold only, with date.",
- "viewing_check": "Photograph the Arnott's parrot tin lid and sides (rust, paint loss, size 7 lb marking), the Bovril crate, and the MacRobertson, Autokit and Dunlop tins for lid condition; check for any older pre-1930 tins (Throat tins, Fadley Ring Travellers) under the top layer and dig for hidden pieces in the paper box (passenger tickets, early Tasmanian documents).",
- "rate_note": "All AUD, no conversion needed."
+ "viewing_check": "Pick out any pre-war tins in good condition (Arnott's, MacRobertson's) - those carry the value.",
+ "rate_note": "All AUD, no conversion needed.",
+ "chrome_done": true
 }

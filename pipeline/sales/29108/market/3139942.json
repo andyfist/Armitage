@@ -1,7 +1,7 @@
 {
  "cdid": 3139942,
  "lot": 239,
- "identification": "Commodore 64 breadbin (beige, original blue 'NEW' box with polystyrene insert), PSU brick, Commodore 1541 disk drive (original beige case, label legible 'commodore 1541 DISK DRIVE'), two joysticks (one Quickshot-style), bag of 5.25in floppies. Untested, yellowed, dusty, box worn.",
+ "identification": "Commodore 64C (later slim case) in original box with power supply, Commodore 1541 disk drive (original beige breadbin-style drive), 2 joysticks (one Quickshot-type), bag of 5.25in floppy disks; untested",
  "entries": [
   {
    "kind": "SOLD",
@@ -79,10 +79,71 @@
    "url": "https://armitage.bidsonline.com.au/catalogue_detail.aspx?cdid=2672721&chid=26380&category=ALL&style=group",
    "same_item": "category guide",
    "note": "Parts only. Paid locally (not a competitive resale price). Database record only, no web page opened. Rate: AUD, no conversion."
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$441.87",
+   "currency": "AUD",
+   "aud_price": 441.87,
+   "date": "2025-08-09",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/116716179034",
+   "same_item": "close",
+   "note": "boxed C64C Test Pilot set with boxed 1541-II, tested working",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$452.83",
+   "currency": "AUD",
+   "aud_price": 452.83,
+   "date": "2026-03-14",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/277788638662",
+   "same_item": "close",
+   "note": "C64C original box set plus spare 1541-II",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$153.09",
+   "currency": "AUD",
+   "aud_price": 153.09,
+   "date": "2025-04-27",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/116568806945",
+   "same_item": "close",
+   "note": "1541 disk drive alone with manual",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$70.57",
+   "currency": "AUD",
+   "aud_price": 70.57,
+   "date": "2025-03-13",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/116517673854",
+   "same_item": "close",
+   "note": "1541 disk drive alone",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$271.23",
+   "currency": "AUD",
+   "aud_price": 271.23,
+   "date": "2025-05-04",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/116577978080",
+   "same_item": "close",
+   "note": "boxed 1541-II drive alone, auction 5 bids",
+   "via": "chrome"
   }
  ],
- "searches_tried": "pipeline comps.py: 'commodore 64'; '1541 disk drive'; 'c64 breadbin' (no hits); 'commodore computer'. work comps.py: 'commodore 64'. No resale (eBay/auction) comps in the databases; only paid-locally Armitage/Gowans hits.",
- "needs_chrome": true,
+ "searches_tried": "pipeline comps.py: 'commodore 64'; '1541 disk drive'; 'c64 breadbin' (no hits); 'commodore computer'. work comps.py: 'commodore 64'. No resale (eBay/auction) comps in the databases; only paid-locally Armitage/Gowans hits. | chrome: Terapeak AU 'commodore 64c boxed 1541' (2 sales A$442-453); 'commodore 64c disk drive bundle' (0); 'commodore 64 1541 disk drive' (drives A$71-271)",
+ "needs_chrome": false,
  "chrome_hint": "eBay AU sold+completed: 'commodore 64 boxed 1541' and 'commodore 64 breadbin 1541 disk drive' (also 'commodore 1541 untested'); Terapeak last 12 months for 'Commodore 64 computer' and 'Commodore 1541 disk drive'; eBay UK/US sold for 'boxed commodore 64 breadbin' converted to AUD; also check Mighty Ape/Gumtree/Cash Converters AU asking for C64 and 1541 as ASKING; LiveAuctioneers/Invaluable results for 'Commodore 64 1541'. Note whether sold items were tested and boxed with PSU.",
- "viewing_check": "Check the rear label/serial on the C64 board (breadbin, early 326298 vs later), motherboard revision if possible, that the PSU matches (original brick), that the 1541 has its power cable/data cable and the drive door and head are intact, any leaky or swollen parts, yellowing and cracks in the case, keys all present, and whether the floppies are labelled software or blanks. Ask if it can be powered on."
+ "viewing_check": "Check the box contents (power supply model, RF lead), drive for a 1541 label and any rattles; look through the floppy disks for labelled games.",
+ "chrome_done": true
 }

@@ -44,6 +44,7 @@ UPDATED = os.path.join(RES, 'last_update.txt')
 ANNOUNCED = os.path.join(RES, 'announced.txt')
 EBAY = os.path.join(RES, 'ebay.state')
 LOCK = os.path.join(RES, 'ebay.lock')
+GATELOG = os.path.join(RES, 'ebay_calls.txt')   # one line per eBay page a helper was cleared to load
 ORDER = {'A': 0, 'B': 1, 'C': 2, 'E': 3, 'D': 4}      # books, art, flagged, hand-backs, then the rest
 NAMES = {'A': 'books', 'B': 'art', 'C': 'flagged', 'D': 'the rest', 'E': 'hand-backs'}
 QUIET_MIN = {'A': 60, 'B': 60}   # minutes with no save and no eBay page before a started chunk is called quiet
@@ -293,12 +294,25 @@ def cmd_save(args):
     items = data if isinstance(data, list) else [data]
     os.makedirs(RES, exist_ok=True)
     out, bad = saved(cid), 0
+    # Andy (27 Nov 2026): every lot gets at least one sold search. On 30 Nov 428 lots were saved with no search at all,
+    # so a lot is only saved when this chunk has been cleared for an eBay page since its previous save.
+    last = max([unstamp(str(o.get('saved_at') or '')) or 0 for o in out] + [0])
+    calls = [l.split() for l in lines(GATELOG)]
+    credit = sum(1 for c in calls if len(c) >= 2 and c[1] == cid and (unstamp(c[0]) or 0) > last)
     for r in items:
         if not isinstance(r, dict):
             bad += 1
             print('NOT SAVED: each lot must be a JSON object')
             continue
         errs, warns = validate(r, lots, cid)
+        if not str(r.get('cannot') or '').strip():
+            st = str(r.get('searches_tried') or '').strip().lower()
+            if re.match(r'(none|no search|no price search|n/?a\b|cloud scan)', st):
+                errs.append('searches_tried says no search was made: every lot needs at least one sold search (Terapeak), however cheap it looks')
+            elif credit < 1:
+                errs.append(f'no eBay search was made for this lot: run "python3 tools/run.py ebay {cid}", search Terapeak for it, then save')
+            else:
+                credit -= 1
         if errs:
             bad += 1
             print(f"NOT SAVED lot {r.get('lot')}: fix these and save again")
@@ -492,6 +506,7 @@ def cmd_ebay(args):
               'Carry on with photos, identification, Google and auction-house sites; come back to the eBay searches after that.')
         return
     time.sleep(max(0, t - now()))
+    append(GATELOG, f'{stamp()} {who}')
     print('GO: load one eBay or Terapeak page now.')
 
 

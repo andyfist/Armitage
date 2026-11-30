@@ -1,7 +1,7 @@
 {
  "cdid": 3139575,
  "lot": 521,
- "identification": "About 45 boxed die-cast models in 2 boxes: mostly Matchbox Models of Yesteryear (1980s red/maroon window boxes: Y-12 Model T vans, Y-21 BMW 328 type, Y-13 Crossley, Y-6 Rolls type, Harrods van, Y-3 style), Lledo Days Gone (City of London Police, Hats-Gone etc), plus Vanguards and a Trophy box. Common 1980s-90s production, not rare; value is per-piece low single dollars, mostly boxed so slightly above loose.",
+ "identification": "About 45 boxed die-cast models: Matchbox Models of Yesteryear (maroon/cream boxes) and Lledo Days Gone, 1980s-90s",
  "entries": [
   {
    "kind": "SOLD",
@@ -134,11 +134,60 @@
    "url": "gowans lot id 427566",
    "same_item": "category guide",
    "note": "Single Yesteryear. PAID LOCALLY, not resale. Database record only, page not opened. AUD already, no conversion."
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$41.52",
+   "currency": "AUD",
+   "aud_price": 41.52,
+   "date": "2026-06-29",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/127935521234",
+   "same_item": "yes",
+   "note": "8 Yesteryear boxed",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$59.62",
+   "currency": "AUD",
+   "aud_price": 59.62,
+   "date": "2024-04-10",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/115923269622",
+   "same_item": "yes",
+   "note": "6 Yesteryear Great Beers",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$22.82",
+   "currency": "AUD",
+   "aud_price": 22.82,
+   "date": "2026-07-03",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/127949308762",
+   "same_item": "yes",
+   "note": "3 Yesteryear boxed",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$36.78",
+   "currency": "AUD",
+   "aud_price": 36.78,
+   "date": "2026-07-26",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/127982620764",
+   "same_item": "yes",
+   "note": "3 Yesteryear boxed",
+   "via": "chrome"
   }
  ],
- "searches_tried": "pipeline/comps.py: matchbox yesteryear; lledo days gone; yesteryear Y-12 Ford Model T (nothing); vanguards die-cast (nothing). work/comps.py: matchbox yesteryear (Gowans only).",
- "needs_chrome": true,
+ "searches_tried": "pipeline/comps.py: matchbox yesteryear; lledo days gone; yesteryear Y-12 Ford Model T (nothing); vanguards die-cast (nothing). work/comps.py: matchbox yesteryear (Gowans only). | chrome: Terapeak AU 'matchbox models of yesteryear boxed lot' (50 rows, A$7-10 per model)",
+ "needs_chrome": false,
  "chrome_hint": "eBay AU sold + Terapeak: 'matchbox models of yesteryear job lot boxed', 'lledo days gone job lot boxed', 'lledo vanguards joblot'; also 'yesteryear Y-12 Ford Model T boxed' and 'Y-21 BMW 328' for any single higher-value pieces; compare 40+ piece lots. Also Noble Numismatics and Carter's/Lawsons 'Models of Yesteryear' lots since 2022.",
- "viewing_check": "Check box lids/bases for any rarer Yesteryear (Y-12 Model T variants, Y-3, early 'Y' with Superfast-era boxes, promotional or limited-edition vans), confirm all models are present and unbroken in boxes, and count the pieces. Photograph any less common Harrods/promo variants.",
- "rate_note": "All comps already in AUD; no conversion."
+ "viewing_check": "none",
+ "rate_note": "All comps already in AUD; no conversion.",
+ "chrome_done": true
 }

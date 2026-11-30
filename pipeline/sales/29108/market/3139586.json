@@ -1,7 +1,7 @@
 {
  "cdid": 3139586,
  "lot": 11,
- "identification": "Mixed plated lot: boxed German Wellner 'Wello-Bestecke' rustproof stainless cutlery (knives, forks, spoons, c.1930s, original boxes), cased 3-piece carving set with faux tortoiseshell handles, plated two-branch candelabrum, plated two-handled sugar urn, repousse plated pepper, mustard and open salt with blue glass liner, shell dish. Photos show no hallmarks on the repousse pieces; assume plated.",
+ "identification": "Boxed vintage Wellner 'Wello-Bestecke' German stainless/plated cutlery (3+ boxes), cased 3-piece carving set with faux-tortoiseshell handles, plated three-light candelabrum, plated sugar bowl, repouss\u00e9 condiment set with blue glass liners, pierced dish",
  "entries": [
   {
    "kind": "SOLD",
@@ -92,9 +92,10 @@
    "note": "Australian silver plated emu condiment dish c.1900. A different, collectable Australian design; only shows plated condiments can reach this when themed. Real competitive auction, older than 5 years but within 10. Database hit, no rate conversion needed (AUD)."
   }
  ],
- "searches_tried": "work/comps.py and pipeline/comps.py: 'Wellner', 'Wellner Bestecke', 'wello' (no hits); 'carving set'; 'candelabrum plated' (none), 'plated candelabra'; 'silver plate condiment'; 'repousse' (irrelevant hits dropped). No same-item comps found; all entries are category guides, mostly paid-locally rooms.",
+ "searches_tried": "work/comps.py and pipeline/comps.py: 'Wellner', 'Wellner Bestecke', 'wello' (no hits); 'carving set'; 'candelabrum plated' (none), 'plated candelabra'; 'silver plate condiment'; 'repousse' (irrelevant hits dropped). No same-item comps found; all entries are category guides, mostly paid-locally rooms. | chrome: Terapeak AU 'wellner cutlery' (1 unrelated row, filter on)",
  "rate_note": "All entries AUD in the databases, no conversion.",
- "needs_chrome": true,
+ "needs_chrome": false,
  "chrome_hint": "eBay AU/DE sold (Terapeak): 'Wellner Wello Bestecke boxed' ; 'Wellner Bestecke rostfrei Karton'; 'WMF Wellner Aue cutlery boxed set'. eBay AU sold: 'silver plate repousse pepper mustard salt blue glass liner'; 'plated two branch candelabrum'; 'cased carving set faux tortoiseshell handles'. Auction results (Leski, Theodore Bruce, Mossgreen, Lawsons, LiveAuctioneers): 'plated condiment set blue liner', 'plated candelabrum'. Check completed sales only, record date and URL.",
- "viewing_check": "Turn the repousse pepper, mustard and salt over for a hallmark or EPNS/maker mark (sterling would change the value a lot); check the Wellner knife blades and box ends for set counts and any WMF or Aue mark; check carving set blade maker; note plate loss on the sugar urn and candelabrum base."
+ "viewing_check": "Check the repouss\u00e9 salt and pepper bases for silver marks.",
+ "chrome_done": true
 }

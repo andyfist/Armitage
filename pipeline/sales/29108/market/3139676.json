@@ -1,7 +1,7 @@
 {
  "cdid": 3139676,
  "lot": 569,
- "identification": "Two boxes of about 30 carded or boxed VW diecast and toy models plus a VW Beetle tin sign. Photos show Cararama boxed Kombi and Beetle, Jada Toys style carded Beetles, Chubby/Bubble 'Cab and City' and monster-wheel Beetles, Funline/Hippie-style Kombis, Welly/Maisto-type boxed 1:43 cars in black boxes. Mostly budget brands, modern, appear sealed.",
+ "identification": "Two boxes of about 40 blister-packed VW Beetle and Kombi diecast models (Cararama and similar budget makers) plus a VW tin sign.",
  "entries": [
   {
    "kind": "SOLD",
@@ -167,11 +167,24 @@
    "url": "gowans lot id 383997",
    "same_item": "category guide",
    "note": "MAISTO VOLKSWAGEN DIECAST CAR (2 bids). Paid locally: shows what we might pay, not a resale price. Single car, not a group. Database record only."
+  },
+  {
+   "kind": "SOLD",
+   "price": 160.45,
+   "currency": "AUD",
+   "aud_price": 160.45,
+   "date": "2026-03-19",
+   "venue": "eBay AU",
+   "url": "https://www.ebay.com.au/itm/317988675605",
+   "same_item": "category guide",
+   "note": "Diecast VW Kombi/Beetle lot Matchbox Hot Wheels Siku",
+   "via": "chrome"
   }
  ],
- "searches_tried": "pipeline comps.py: 'VW Beetle diecast', 'Cararama', 'Volkswagen Kombi model', 'Maisto Volkswagen'; work comps.py: 'Volkswagen diecast'. No hit for Jada, Funline, Chubby or VW tin sign. No web searches.",
- "needs_chrome": true,
+ "searches_tried": "pipeline comps.py: 'VW Beetle diecast', 'Cararama', 'Volkswagen Kombi model', 'Maisto Volkswagen'; work comps.py: 'Volkswagen diecast'. No hit for Jada, Funline, Chubby or VW tin sign. No web searches. | chrome: Terapeak AU vw diecast lot beetle kombi (filter on)",
+ "needs_chrome": false,
  "chrome_hint": "eBay AU sold (Terapeak): 'VW Beetle Kombi diecast job lot carded', 'Volkswagen diecast collection lot 30', 'Cararama VW Kombi boxed', 'Jada Punch Buggy Hippie VW carded', 'Funline VW bus carded', 'Chubby Cab and City VW', 'VW Beetle tin sign'; also sold 'Maisto VW Kombi 1:24'. Price each brand singly (likely $5-15 each) and compare against lot sales; check Noble and other AU toy auctions for VW job lots.",
- "viewing_check": "Count the models and confirm all are sealed on cards or in boxes; read brand and model names (any Jada Punch Buggy or limited Kombi, any Corgi or older Welly worth more); check the tin sign condition; check card bends and yellowing of blisters.",
- "rate_note": "All hits already in AUD, no conversion. Hammer prices exclude premium."
+ "viewing_check": "Count models; any older Corgi/Dinky or Schuco among them?",
+ "rate_note": "All hits already in AUD, no conversion. Hammer prices exclude premium.",
+ "chrome_done": true
 }

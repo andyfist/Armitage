@@ -1,7 +1,7 @@
 {
  "cdid": 3139721,
  "lot": 614,
- "identification": "Small portable guitar or practice amp cabinet (or extension speaker) in tan crackle covering with brown edging, carry handle, round speaker opening with diagonal bar grille. Mid-century (1940s-50s) style. No brand, badge, control panel or back shown, so maker and whether it holds a speaker or chassis is unknown. Could be a valve combo amp with chassis removed or an empty cabinet.",
+ "identification": "1950s-60s Australian guitar amp style speaker cabinet in tan cork/tweed covering with diagonal-bar grille cutout and leather handle. Maker not visible; catalogued as speaker box only.",
  "entries": [
   {
    "kind": "SOLD",
@@ -59,9 +59,10 @@
    "note": "Phillips reel to reel, JVC speakers and Ekco extension speakers; local cost guide only. Snippet only. AUD as shown, rate 1.0."
   }
  ],
- "searches_tried": "pipeline/comps.py: speaker cabinet; vintage speaker box; extension speaker; guitar amplifier; valve amp; practice amp. work/comps.py: speaker cabinet. No same-item hits; only category guides.",
- "needs_chrome": true,
+ "searches_tried": "pipeline/comps.py: speaker cabinet; vintage speaker box; extension speaker; guitar amplifier; valve amp; practice amp. work/comps.py: speaker cabinet. No same-item hits; only category guides. | chrome: Terapeak AU vintage australian valve guitar amp 1960s: 0",
+ "needs_chrome": false,
  "chrome_hint": "eBay AU sold (Terapeak): 'vintage guitar amp cabinet crackle tan', '1950s tweed practice amp', 'vintage valve guitar amplifier combo small', 'vintage extension speaker cabinet handle'. eBay sold 'vintage speaker cabinet empty 10 inch'. Reverb sold: 'vintage 1950s small combo amp cabinet only'. Also try Google Lens/image search on the photo for the maker (diagonal bar grille, tan crackle covering, possibly Australian: Truetone, Kriesler, Radiomaster, Fender Champ style).",
- "viewing_check": "Look at back and inside: any maker badge, chassis plate, valve sockets, speaker magnet code (RETMA codes like 220-xxx give maker and year), handwriting or serial number, input jacks and control panel, whether a speaker is fitted and its condition. A chassis or original valve amp raises value; an empty cabinet is likely under $30.",
- "rate_note": "All sources AUD, rate 1.0."
+ "viewing_check": "Look in the back: is there a valve chassis or just a speaker? Read speaker label (Rola, Magnavox, Jensen) and any maker plate (Goldentone, Eminar, Moody).",
+ "rate_note": "All sources AUD, rate 1.0.",
+ "chrome_done": true
 }

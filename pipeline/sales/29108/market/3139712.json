@@ -1,7 +1,7 @@
 {
  "cdid": 3139712,
  "lot": 605,
- "identification": "Four oak cased magneto wall telephones (early 1900s, Ericsson/Western Electric style) with twin bells, crank sides and writing shelves, one in poor condition with damaged cabinet, plus a box of loose parts (magneto armatures/coils, bell parts, bakelite receivers, mouthpieces, brass horn). Maker not legible in photos.",
+ "identification": "Four early 20th c oak-cased magneto/crank wall telephones (Ericsson / PMG type, with bells, writing shelves, receivers), various condition, plus a box of spare parts (receivers, mouthpieces, bells, brass trumpet, cradles)",
  "entries": [
   {
    "kind": "SOLD",
@@ -123,11 +123,84 @@
    "url": "gowans id 367417",
    "same_item": "category guide",
    "note": "Vintage wall telephone; paid locally, not resale. Database record, no page opened; AUD hammer, no conversion."
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$221.74",
+   "currency": "AUD",
+   "aud_price": 221.74,
+   "date": "2024-11-01",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/186713227325",
+   "same_item": "close",
+   "note": "wooden hand-crank wall telephone, Australian PMG",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$210.52",
+   "currency": "AUD",
+   "aud_price": 210.52,
+   "date": "2026-07-29",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/188679135507",
+   "same_item": "close",
+   "note": "wooden Ericsson wall phone, 3 bids",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$247.11",
+   "currency": "AUD",
+   "aud_price": 247.11,
+   "date": "2026-01-17",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/147057773390",
+   "same_item": "close",
+   "note": "Stromberg Carlson oak wall phone",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$145.90",
+   "currency": "AUD",
+   "aud_price": 145.9,
+   "date": "2026-04-27",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/178069641475",
+   "same_item": "close",
+   "note": "oak wall dial telephone Stromberg Carlson, 8 bids",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$121.64",
+   "currency": "AUD",
+   "aud_price": 121.64,
+   "date": "2026-04-29",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/178074890851",
+   "same_item": "close",
+   "note": "oak wall telephone British Ericsson, 3 bids",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$270.67",
+   "currency": "AUD",
+   "aud_price": 270.67,
+   "date": "2024-06-29",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/204852187757",
+   "same_item": "close",
+   "note": "restored working oak wall telephone",
+   "via": "chrome"
   }
  ],
- "searches_tried": "pipeline/comps.py: 'magneto wall telephone' (nil), 'wall phone oak', 'telephone Ericsson', 'crank telephone', 'antique wall telephone'; work/comps.py: 'magneto telephone', 'wall phone'.",
- "needs_chrome": true,
+ "searches_tried": "pipeline/comps.py: 'magneto wall telephone' (nil), 'wall phone oak', 'telephone Ericsson', 'crank telephone', 'antique wall telephone'; work/comps.py: 'magneto telephone', 'wall phone'. | chrome: Terapeak AU 'antique oak wall telephone magneto' (0); 'antique wall telephone wooden' (13 sales A$122-525, filter on)",
+ "needs_chrome": false,
  "chrome_hint": "eBay AU sold + Terapeak: 'magneto wall telephone oak', 'Ericsson wall phone oak', 'antique oak wall telephone crank', 'Western Electric wall telephone'; also eBay sold for 'magneto telephone parts lot'. Check Noble Numismatics, Leski, Lawsons and Mossgreen/Theodore Bruce results for 'wall telephone'. Need sold prices per unit for working-condition vs cabinet-only.",
- "viewing_check": "Look for maker plates/stamps inside the doors and on bells (Ericsson, Western Electric, Kellogg, Siemens, PMG), whether each has its receiver, mouthpiece and crank; check cabinet cracks, missing doors, and whether bells and magnetos are complete. Photograph the interior of each.",
- "rate_note": "All entries AUD; no conversion. Armitage and Gowans entries are paid locally, not resale. Only one competitive-auction comp (Noble 2024, $110, single unit)."
+ "viewing_check": "Check each phone for magneto crank, bells, receiver and mouthpiece present; read maker plates (Ericsson, PMG, Stromberg-Carlson); count how many are complete.",
+ "rate_note": "All entries AUD; no conversion. Armitage and Gowans entries are paid locally, not resale. Only one competitive-auction comp (Noble 2024, $110, single unit).",
+ "chrome_done": true
 }
