@@ -1,7 +1,7 @@
 {
  "cdid": 3140134,
  "lot": 431,
- "identification": "Mixed decorative lot: cracked, stapled blue and white transfer platter (illegible cartouche mark, late Victorian likely, little value), Imari-style German/Dutch ginger jar (modern), EPNS fern-engraved entree dish, two anniversary dome clocks, Citizen quartz clock, mid-century gilt cruet set, cherub frame, Nippon-style bowl in plated stand, Johnnie Walker ceramic ad dish, Moet top hat ashtray. Photos confirm generic mixed lot, low value, nothing stands out.",
+ "identification": "Mixed lot: cracked and stapled blue and white transfer meat platter (late Victorian, as is), modern Imari-style lidded ginger jar, EPNS engraved entree dish, two anniversary (torsion/dome) clocks, wall clock, plated cruet stand, ashtrays, small brass items, cherub mirror trinket, rectangular dish",
  "entries": [
   {
    "kind": "SOLD",
@@ -134,11 +134,48 @@
    "url": "gowans lot id 432286",
    "same_item": "category guide",
    "note": "Mixed; paid locally only."
+  },
+  {
+   "kind": "SOLD",
+   "price": 127.3,
+   "currency": "AUD",
+   "aud_price": 127.3,
+   "date": "2026-08-06",
+   "venue": "eBay AU",
+   "url": "https://www.ebay.com.au/itm/137587468985",
+   "same_item": "category guide",
+   "note": "vintage Kein 400 day anniversary clock",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": 90.44,
+   "currency": "AUD",
+   "aud_price": 90.44,
+   "date": "2026-08-11",
+   "venue": "eBay AU",
+   "url": "https://www.ebay.com.au/itm/147483903042",
+   "same_item": "category guide",
+   "note": "Schatz German 8 day clock with dome",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": 133.27,
+   "currency": "AUD",
+   "aud_price": 133.27,
+   "date": "2025-09-09",
+   "venue": "eBay AU",
+   "url": "https://www.ebay.com.au/itm/126937163438",
+   "same_item": "category guide",
+   "note": "German brass anniversary clock, parts or repair",
+   "via": "chrome"
   }
  ],
- "searches_tried": "pipeline comps.py: anniversary clock; Nippon bowl; Johnnie Walker; ginger jar Imari; Moet Chandon ashtray; blue white meat platter; entree dish plated; Citizen clock. work/comps.py: anniversary clock. Generic mixed lot, stopped early. Only the entree dish has resale-type (eBay AU sold, $23-68) comps; clocks and platter only local-room prices; no hits for ginger jar or Moet ashtray.",
- "needs_chrome": true,
+ "searches_tried": "pipeline comps.py: anniversary clock; Nippon bowl; Johnnie Walker; ginger jar Imari; Moet Chandon ashtray; blue white meat platter; entree dish plated; Citizen clock. work/comps.py: anniversary clock. Generic mixed lot, stopped early. Only the entree dish has resale-type (eBay AU sold, $23-68) comps; clocks and platter only local-room prices; no hits for ginger jar or Moet ashtray. | chrome: Terapeak AU sold 3y: anniversary clock glass dome 400 day (50)",
+ "needs_chrome": false,
  "chrome_hint": "eBay AU sold: 'Kundo anniversary clock glass dome', 'Schatz 400 day clock dome'; 'Johnnie Walker ceramic ashtray dish advertising' and 'Moet Chandon top hat ashtray'; 'Imari style ginger jar Germany Dutch lidded' sold; 'Nippon hand painted bowl stand' sold. Low priority: lot is mostly low value, check only if bidders push it up.",
- "viewing_check": "Turn over the platter for the backstamp (maker and pattern) and check crack extent; look at the base of the ginger jar for a mark; check the anniversary clocks for maker (Kundo, Schatz, Haller) and whether the domes are intact and keys present; check entree dish for EPNS mark and silver wear on the lid (photo shows a dull patch).",
- "rate_note": "All prices AUD, no conversion. Gowans and Armitage entries are paid-locally prices, not resale."
+ "viewing_check": "Check if anniversary clocks are mechanical (Kundo, Schatz)",
+ "rate_note": "All prices AUD, no conversion. Gowans and Armitage entries are paid-locally prices, not resale.",
+ "chrome_done": true
 }

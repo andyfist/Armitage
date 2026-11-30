@@ -1,7 +1,7 @@
 {
  "cdid": 3139985,
  "lot": 282,
- "identification": "Wooden Sunlight Soap (Lever Bros) dovetailed shipping crate with printed sun logo, a small clear glass finger lamp, an amber glass kerosene lamp with chimney, and a red transfer-printed floral ironstone chamber pot. Photos show a worn but sound crate and intact-looking lamps and pot. Common household bric-a-brac; no maker marks legible.",
+ "identification": "Sunlight Soap dovetailed timber shipping crate with stencilled SUNLIGHT SOAP side, holding a small clear glass finger kerosene lamp with chimney, an amber glass kerosene lamp with chimney, and a red floral transfer-printed chamber pot",
  "entries": [
   {
    "kind": "SOLD",
@@ -79,11 +79,24 @@
    "url": "gowans lot id 434272",
    "same_item": "category guide",
    "note": "Ceramic wash bowl and chamber pot; local room, cost guide only."
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$33.89",
+   "currency": "AUD",
+   "aud_price": 34,
+   "date": "2025",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/167464217641",
+   "same_item": "close",
+   "note": "Lux toilet soap timber crate, auction",
+   "via": "chrome"
   }
  ],
- "searches_tried": "comps.py (pipeline): 'sunlight soap', 'soap crate', 'kerosene lamp', 'chamber pot'; work/comps.py: 'sunlight soap crate' (no hits).",
- "needs_chrome": true,
+ "searches_tried": "comps.py (pipeline): 'sunlight soap', 'soap crate', 'kerosene lamp', 'chamber pot'; work/comps.py: 'sunlight soap crate' (no hits). | chrome: Terapeak AU 'sunlight soap crate': no results. Terapeak AU 'wooden soap box advertising' (filter on: Used): 3 rows, Lux crate $34.",
+ "needs_chrome": false,
  "chrome_hint": "eBay AU sold + Terapeak: 'Sunlight Soap crate', 'Sunlight Soap timber box vintage', 'Lever Bros soap crate wooden'; also sold 'amber glass kerosene lamp finger lamp' and 'red transfer print chamber pot'. Also check Facebook Marketplace/dealer asking for Sunlight Soap crates and Pickles/Leski/Carter's sold results for advertising crates.",
  "viewing_check": "Check crate end markings (Sunlight Soap, Lever Bros, any Australian/Port Sunlight text), dovetail condition, splits and missing slats; check lamp burners and chimneys for chips; check chamber pot for cracks, hairlines, maker mark underneath.",
- "rate_note": "All prices already in AUD in the databases; no conversion. No same-item SOLD for a Sunlight Soap crate was found in the local databases. Gowans and Armitage entries are paid-locally only and never set resale."
+ "rate_note": "All prices already in AUD in the databases; no conversion. No same-item SOLD for a Sunlight Soap crate was found in the local databases. Gowans and Armitage entries are paid-locally only and never set resale.",
+ "chrome_done": true
 }

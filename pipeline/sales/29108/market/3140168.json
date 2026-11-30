@@ -1,7 +1,7 @@
 {
  "cdid": 3140168,
  "lot": 465,
- "identification": "Two hand-pump copper/brass extinguishers: Junior Pyrene (printed label, Made in England) and Simplex Auto-Type (embossed brass plate, Wormald-type), both corroded with verdigris. Plus a nest of anodised aluminium cups and a small amber bottle (minor).",
+ "identification": "Two brass and copper hand-pump fire extinguishers: Junior Pyrene (printed label, Made in England) and Simplex Auto-Type (embossed brass plate), both tarnished and unpolished; plus a nest of anodised aluminium travel cups and a small amber medicine bottle",
  "entries": [
   {
    "kind": "SOLD",
@@ -211,11 +211,36 @@
    "url": "gowans lot id 434442",
    "same_item": "close",
    "note": "Two vintage brass and copper extinguishers, 9 bids; best match for a pair. Paid-locally price only. Database record only. AUD, no conversion."
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$47.23",
+   "currency": "AUD",
+   "aud_price": 47,
+   "date": "2025-02-10",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/167290739118",
+   "same_item": "close",
+   "note": "Pyrene brass extinguisher, auction",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$61.38",
+   "currency": "AUD",
+   "aud_price": 61,
+   "date": "2025",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/126987100430",
+   "same_item": "close",
+   "note": "Pyrene England with good label",
+   "via": "chrome"
   }
  ],
- "searches_tried": "pipeline/comps.py: 'pyrene extinguisher', 'simplex fire extinguisher', 'brass fire extinguisher'; work/comps.py same three terms (same eBay Terapeak records).",
- "needs_chrome": true,
+ "searches_tried": "pipeline/comps.py: 'pyrene extinguisher', 'simplex fire extinguisher', 'brass fire extinguisher'; work/comps.py same three terms (same eBay Terapeak records). | chrome: Terapeak AU 'pyrene fire extinguisher' 3 yrs: 50 rows, mostly $44-83, best $150.",
+ "needs_chrome": false,
  "chrome_hint": "eBay AU sold+completed: 'Junior Pyrene fire extinguisher' and 'Simplex auto type fire extinguisher copper brass' (single items, corroded/unpolished condition); Terapeak same terms last 12 months; also 'vintage brass fire extinguisher lot' on Gowans/Lawsons/Leonard Joel results via LiveAuctioneers.",
  "viewing_check": "Check condition of each: dents, splits at seams, missing nozzle, handle and ring, complete label on the Pyrene. Photograph any maker/date stamp on the base. Confirm cups are anodised aluminium (low value).",
- "rate_note": "All figures AUD, no conversion."
+ "rate_note": "All figures AUD, no conversion.",
+ "chrome_done": true
 }

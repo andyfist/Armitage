@@ -1,7 +1,7 @@
 {
  "cdid": 3139711,
  "lot": 604,
- "identification": "Scalextric 400 Electric Model Racing set (UK, early 1980s) with Renault Elf and green March style F1 cars, bridge, controller and lap counter, boxed, plus a separate carton of loose straight and curved track. Photos show box worn, contents look complete-ish but untested.",
+ "identification": "Scalextric 400 Electric Model Racing set, UK c.1980, original box with two F1 cars (Renault Elf yellow and a green March/Arrows type), track, bridge supports, controllers and lap counter, plus a separate carton of extra Scalextric track",
  "entries": [
   {
    "kind": "SOLD",
@@ -145,11 +145,48 @@
    "url": "gowans lot id 379494",
    "same_item": "category guide",
    "note": "database record only, page not opened. AUD already, no conversion. Two boxes of Scalextric track and controllers; what we might pay."
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$137.64",
+   "currency": "AUD",
+   "aud_price": 138,
+   "date": "2025-07-10",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/326671840491",
+   "same_item": "yes",
+   "note": "Scalextric 400 vintage set VGC with C212 and C126 cars, auction",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$71.41",
+   "currency": "AUD",
+   "aud_price": 71,
+   "date": "2025",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/306834710104",
+   "same_item": "yes",
+   "note": "Scalextric 400 set, untested, cars faulty, pickup",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$9.83",
+   "currency": "AUD",
+   "aud_price": 10,
+   "date": "2025-06-29",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/157119216397",
+   "same_item": "yes",
+   "note": "Scalextric 400 set, pickup only, 2 bids",
+   "via": "chrome"
   }
  ],
- "searches_tried": "pipeline/comps.py: 'scalextric 400' (no hits), 'scalextric set', 'scalextric'; work/comps.py: 'scalextric'. No exact Scalextric 400 set comp in any database.",
- "needs_chrome": true,
+ "searches_tried": "pipeline/comps.py: 'scalextric 400' (no hits), 'scalextric set', 'scalextric'; work/comps.py: 'scalextric'. No exact Scalextric 400 set comp in any database. | chrome: Terapeak AU 'scalextric 400' 3 yrs: 6 rows, the set $10-138.",
+ "needs_chrome": false,
  "chrome_hint": "eBay AU sold: 'Scalextric 400 set' and 'Scalextric 400 Renault Elf March' (Terapeak, last 12 months); eBay AU sold 'Scalextric C.400' and 'vintage Scalextric track job lot'; eBay UK sold 'Scalextric 400 boxed set' for the model; check whether the Renault/March cars are the C.400 set cars (Scalextric C402/C404 era).",
  "viewing_check": "Check cars run and have intact guide blades and pickup braids, controller wiring and plugs, power pack present and safe, box contents against the set list, and count the loose track pieces in the second carton (look for boxed Scalextric Sport or Classic track, bridges, accessories). Photograph car underside for maker and number.",
- "rate_note": "All figures already AUD in the databases; no conversion. Gowans and Armitage rows are paid-locally only. No exact-set SOLD comp found; closest are F1 set plus track and track-only lots."
+ "rate_note": "All figures already AUD in the databases; no conversion. Gowans and Armitage rows are paid-locally only. No exact-set SOLD comp found; closest are F1 set plus track and track-only lots.",
+ "chrome_done": true
 }

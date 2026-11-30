@@ -1,7 +1,7 @@
 {
  "cdid": 3139690,
  "lot": 583,
- "identification": "Mixed box and red case lot. Glass soda syphon with acid-etched crest ending NORWOOD, probably G. Hall & Co / Hall & Sons, Norwood (local common maker, plastic head so a later syphon). Stone's Original Green Ginger Wine 1L, modern label, sealed. Plus mortar and pestle, retro coffee pot, crackle jug, pottery, cut glass bowl of costume beads, marquetry box, picnic case. Mostly low value.",
+ "identification": "Red vanity/picnic case and box of sundries: acid-etched glass soda syphon with plastic head (Norwood maker, probably Woodroofe of Norwood SA), Stone's Original Green Ginger Wine 1 L (modern), lidded cut-glass bowl of blue and white glass marbles/beads, retro white coffee pot with brown pattern, mortar and pestle, large white bowl, plates, blue enamel coffee pot, small jars",
  "entries": [
   {
    "kind": "SOLD",
@@ -101,11 +101,48 @@
    "url": "gowans lot id 440456",
    "same_item": "close",
    "note": "G Hall & Sons soda syphon, single; Hall is the Norwood maker. Paid locally, not a resale price. Database hit, no web page opened. AUD, no conversion."
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$34.54",
+   "currency": "AUD",
+   "aud_price": 35,
+   "date": "2025",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/196132567220",
+   "same_item": "yes",
+   "note": "Woodroofe Norwood SA acid-etched soda syphon",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$39.27",
+   "currency": "AUD",
+   "aud_price": 39,
+   "date": "2025",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/325112839957",
+   "same_item": "close",
+   "note": "Boon Spa Melbourne etched syphon",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$19.29",
+   "currency": "AUD",
+   "aud_price": 19,
+   "date": "2024-04-22",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/266770174803",
+   "same_item": "close",
+   "note": "Schweppes etched syphon 1948, auction",
+   "via": "chrome"
   }
  ],
- "searches_tried": "pipeline/comps.py: 'soda syphon'; 'syphon Norwood'; (via Stone's ginger wine) only an irrelevant Noble hit; work/comps.py: 'soda syphon'. No resale comps in the databases. Hall Norwood syphons sit at $5 to $15 each locally, so lot value likely small (about $20 to $40 overall).",
- "needs_chrome": true,
+ "searches_tried": "pipeline/comps.py: 'soda syphon'; 'syphon Norwood'; (via Stone's ginger wine) only an irrelevant Noble hit; work/comps.py: 'soda syphon'. No resale comps in the databases. Hall Norwood syphons sit at $5 to $15 each locally, so lot value likely small (about $20 to $40 overall). | chrome: Terapeak AU 'vintage soda syphon etched' 3 yrs: 7 rows $19-157.",
+ "needs_chrome": false,
  "chrome_hint": "eBay AU sold: 'G Hall Norwood soda syphon'; 'Hall & Sons Norwood syphon etched'; 'soda syphon etched Australia plastic head'. Also check whether the Norwood is Norwood SA or Tasmania and whether the maker is Hall. Optional: Stone's Original Green Ginger Wine 1L sold/retail price.",
  "viewing_check": "Read the full etched crest (maker name before NORWOOD, any Launceston wording) and check head type and cracks or chips. Photos otherwise settle it.",
- "rate_note": "All AUD, no conversion."
+ "rate_note": "All AUD, no conversion.",
+ "chrome_done": true
 }

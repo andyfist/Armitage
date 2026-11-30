@@ -1,7 +1,7 @@
 {
  "cdid": 3139706,
  "lot": 599,
- "identification": "JVC JA-S11 stereo integrated amplifier, 1970s, silver face, wood-grain top. Title says JAS11, face reads JA-S11. Untested, worn top cover. Mains plug has a cut/loose lead visible.",
+ "identification": "JVC JA-S11 stereo integrated amplifier, mid 1970s, silver face, wood-grain cover; mains lead looks cut or loose at the plug end",
  "entries": [
   {
    "kind": "SOLD",
@@ -57,11 +57,72 @@
    "url": "https://www.ebay.com.au/itm/326654717310",
    "same_item": "category guide",
    "note": "Four-piece 1970s hifi including Pioneer SA-7300 amp, dusty. Multi-item set. Database record, page not opened."
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$44.07",
+   "currency": "AUD",
+   "aud_price": 44,
+   "date": "2025-11-07",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/146867815954",
+   "same_item": "yes",
+   "note": "JA-S11, untested",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$95.00",
+   "currency": "AUD",
+   "aud_price": 95,
+   "date": "2025",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/236602905874",
+   "same_item": "yes",
+   "note": "JA-S11 parts or repair",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$147.12",
+   "currency": "AUD",
+   "aud_price": 147,
+   "date": "2025",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/307202367234",
+   "same_item": "yes",
+   "note": "JA-S11 for parts",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$182.54",
+   "currency": "AUD",
+   "aud_price": 183,
+   "date": "2025",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/154674631399",
+   "same_item": "yes",
+   "note": "JA-S11 serviced, faulty phono",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$282.70",
+   "currency": "AUD",
+   "aud_price": 283,
+   "date": "2025-11-28",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/266906073614",
+   "same_item": "yes",
+   "note": "JA-S11 working with phono",
+   "via": "chrome"
   }
  ],
- "searches_tried": "pipeline/comps.py: 'JVC JA-S11', 'JVC amplifier', 'JVC JAS11 amplifier', 'JVC', 'vintage stereo integrated amplifier'; work/comps.py: 'JVC amplifier', 'JVC JA-S'. No same-model hit anywhere.",
- "needs_chrome": true,
+ "searches_tried": "pipeline/comps.py: 'JVC JA-S11', 'JVC amplifier', 'JVC JAS11 amplifier', 'JVC', 'vintage stereo integrated amplifier'; work/comps.py: 'JVC amplifier', 'JVC JA-S'. No same-model hit anywhere. | chrome: Terapeak AU 'jvc ja-s11' 3 yrs: 8 rows $44-283.",
+ "needs_chrome": false,
  "chrome_hint": "eBay AU sold+completed: 'JVC JA-S11', 'JVC JA-S11 amplifier', 'JVC JAS11'; Terapeak 12 months 'JVC JA-S11'; also 'JVC JA-S11' on eBay US/UK sold, Reverb, hifishark.com (sold archive), Gumtree AU, Carousell. Compare with JVC JA-S22/JA-S31 sold.",
- "viewing_check": "Check it powers on and both channels give sound with no crackle or hum; look at the mains cord and plug (looks cut or loose), the cabinet condition, and the rear for model plate and serial. Confirm knobs are all present and switches work.",
- "rate_note": "All prices AUD, no conversion used."
+ "viewing_check": "Check the mains lead and whether the case and knobs are complete.",
+ "rate_note": "All prices AUD, no conversion used.",
+ "chrome_done": true
 }

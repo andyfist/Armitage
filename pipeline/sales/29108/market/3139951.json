@@ -1,7 +1,7 @@
 {
  "cdid": 3139951,
  "lot": 248,
- "identification": "Mid-century American-style lithographed tin dolls house with plastic roof and windows, two storeys, open back, printed interiors. Strongly resembles Marx (or similar, e.g. Wolverine/Ohio Art) 1950s-60s tin houses; no maker mark visible, maker unconfirmed. Rust spots, stained roof, no furniture.",
+ "identification": "1950s-60s lithographed tin two-storey dolls house, 35 x 49 cm, red weatherboard upper and white brick lower with bay window, grey plastic roof, open back with printed rooms (nursery with toy soldiers, bathroom, lounge, kitchen). Marx-style, maker mark not seen. No furniture.",
  "entries": [
   {
    "kind": "SOLD",
@@ -35,10 +35,47 @@
    "url": "https://www.gowansauctions.com.au/backend/api/v1/lots/364677/",
    "same_item": "category guide",
    "note": "OSCILLATING DOLLS HOUSE, lot 364677, not confirmed tin. Local room, not a resale price. Database record only."
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$25.49",
+   "currency": "AUD",
+   "aud_price": 25,
+   "date": "2025",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/147496763550",
+   "same_item": "close",
+   "note": "Louis Marx colonial-style tin dollhouse 1950s-60s",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$88.89",
+   "currency": "AUD",
+   "aud_price": 89,
+   "date": "2025",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/177232764605",
+   "same_item": "close",
+   "note": "Marx tin doll house with wood furniture",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$137.44",
+   "currency": "AUD",
+   "aud_price": 137,
+   "date": "2024-03-07",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/186330385841",
+   "same_item": "category guide",
+   "note": "Mettoy GB tin play house",
+   "via": "chrome"
   }
  ],
- "searches_tried": "pipeline/comps.py: 'tin dolls house', 'marx dolls house', 'tin dollhouse lithographed', 'tinplate house', 'dolls house', 'dollhouse', 'Marx', 'toy house'; work/comps.py: same first four. No same-item (Marx or other tin house) hits; only generic dolls house results from local rooms. Rate: AUD, no conversion.",
- "needs_chrome": true,
+ "searches_tried": "pipeline/comps.py: 'tin dolls house', 'marx dolls house', 'tin dollhouse lithographed', 'tinplate house', 'dolls house', 'dollhouse', 'Marx', 'toy house'; work/comps.py: same first four. No same-item (Marx or other tin house) hits; only generic dolls house results from local rooms. Rate: AUD, no conversion. | chrome: Terapeak AU 'tin dolls house vintage' 3 yrs (filter on: Used): 20 rows, whole houses $25-178.",
+ "needs_chrome": false,
  "chrome_hint": "eBay AU and eBay US sold/Terapeak: 'Marx tin dollhouse', 'vintage tin litho dollhouse 1960s plastic roof', 'Marx Suburban Split Level / Colonial tin dollhouse', 'Wolverine tin dollhouse' (sold, last 12 months, note furnished vs unfurnished and condition). Also LiveAuctioneers/Invaluable results for 'Marx tin dollhouse' and Australian auction houses (Leski, Lawsons, Mosgrove) for 'tin dolls house'. Also identify the model by image search against Marx catalogue pictures (red clapboard, bay window, nursery with toy soldiers).",
- "viewing_check": "Look for a maker mark (Marx, Louis Marx & Co, Wolverine, Ohio Art) stamped on the base, back edges or inside walls; check tabs are intact and the house assembles, extent of rust, roof stain, any missing plastic windows or shutters, and whether any furniture comes with it."
+ "viewing_check": "Look for a maker mark (Marx, Louis Marx & Co, Wolverine, Ohio Art) stamped on the base, back edges or inside walls; check tabs are intact and the house assembles, extent of rust, roof stain, any missing plastic windows or shutters, and whether any furniture comes with it.",
+ "chrome_done": true
 }

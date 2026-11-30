@@ -1,7 +1,7 @@
 {
  "cdid": 3139984,
  "lot": 281,
- "identification": "Two boxes of mid-century Australian and British games, tins and ephemera: Railway Riot (Australian game), What's Wrong, Chook-Chook, Old Maid, Tiger and other playing cards, Corner game, Tidley Winks, Capstan Navy Cut box, Lucy Hinton tobacco tin, W Brand Dutch cocoa tin, Elizabeth II and ANZ tin money boxes, 1954 Royal Visit tea towels (pair), King George V Beaumont and Co souvenir booklet (Tasmanian printer), Rengall razor, Momag Gio-Top German tin spinners, tin drum with guardsmen, composition doll, checkers and counters, pair of copper vases. Mostly common items, sold as a mixed lot.",
+ "identification": "Two boxes of mid-century toys and ephemera: composition/plastic doll, pair of copper vases with embossed bands, tin drum with guardsmen and tin spinning tops (one a German Lehmann/Momag-type spinner), Railway Riot Australian board game, What's Wrong game, Old Maid and Tiger playing cards, Corner and Checkers games, plastic counters and tiddlywinks, Capstan Navy Cut cigarette box, Lucy Hinton tobacco tin, W Brand Dutch cocoa tin, Elizabeth II and ANZ tin money boxes, 1954 Royal Visit souvenir tea towel, King George souvenir booklet (Beaumont and Co), cut-throat razor, belt buckles",
  "entries": [
   {
    "kind": "SOLD",
@@ -79,10 +79,35 @@
    "url": "gowans lot id 380884",
    "same_item": "category guide",
    "note": "Tin toy child's car, carpet sweeper, spinning top and pocket game. PAID LOCALLY: what we might pay, not a resale price. Database record only."
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$28.76",
+   "currency": "AUD",
+   "aud_price": 29,
+   "date": "2023-12-15",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/126226428446",
+   "same_item": "yes",
+   "note": "original Australian Railway Riot board game",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$10.55",
+   "currency": "AUD",
+   "aud_price": 11,
+   "date": "2024",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/266872609520",
+   "same_item": "yes",
+   "note": "1950s Railway Riot, G.N. Raymond, 2 bids",
+   "via": "chrome"
   }
  ],
- "searches_tried": "pipeline comps.py: 'Momag Gio-Top' (nil), 'tin spinning top' (7 hits, 5 relevant), 'Railway Riot game' (nil), 'Royal Visit 1954 tea towel' (nil), 'Tiger playing cards' (nil); work comps.py: 'tin spinning top' (1 Gowans hit). No same-item comps for this mixed lot; hits are only for single tin spinning tops, in the $23-30 range, one Armitage local $40.",
- "needs_chrome": true,
+ "searches_tried": "pipeline comps.py: 'Momag Gio-Top' (nil), 'tin spinning top' (7 hits, 5 relevant), 'Railway Riot game' (nil), 'Royal Visit 1954 tea towel' (nil), 'Tiger playing cards' (nil); work comps.py: 'tin spinning top' (1 Gowans hit). No same-item comps for this mixed lot; hits are only for single tin spinning tops, in the $23-30 range, one Armitage local $40. | chrome: Terapeak AU 'railway riot game' 3 yrs (filter on: Used): 2 rows $11-29.",
+ "needs_chrome": false,
  "chrome_hint": "eBay AU sold + Terapeak: 'Railway Riot game Australian'; 'Momag Gio-Top'; 'Chook Chook card game vintage'; 'What's Wrong game elephant vintage'; '1954 Royal Visit tea towel souvenir'; 'Lucy Hinton tobacco tin'; 'W Brand Dutch Cocoa tin'; 'Elizabeth II tin money box'; 'German tin spinning top vintage'; 'Beaumont Hobart King George V souvenir'. Also Carters Price Guide and Gowans/Mossgreen sold for Railway Riot and Australian tobacco tins.",
- "viewing_check": "Check Momag Gio-Top spinners and tin drum for maker marks and condition (rust, working mechanisms); Railway Riot box completeness (board, pieces); Lucy Hinton and W Brand tins for rust/dents; whether the doll is marked (maker, material); copper vases for maker marks. Nothing else likely to lift value above a mixed-box price."
+ "viewing_check": "Check the tin spinning top and drum for a Lehmann or other maker mark.",
+ "chrome_done": true
 }

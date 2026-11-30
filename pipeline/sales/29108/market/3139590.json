@@ -1,7 +1,7 @@
 {
  "cdid": 3139590,
  "lot": 15,
- "identification": "Five Portmeirion Botanic Garden pieces (measuring jug, Forget-Me-Not bowl, small dish, two egg cups); common line, light use. Photos not re-examined; per scan notes.",
+ "identification": "Five pieces of Portmeirion Botanic Garden: 850 ml measuring jug with cup/ml markings, Forget-Me-Not bowl, small dish, two egg cups; light use",
  "entries": [
   {
    "kind": "SOLD",
@@ -57,11 +57,36 @@
    "url": "https://armitage.bidsonline.com.au/catalogue_detail.aspx?cdid=3090165&chid=28838&category=ALL&style=group",
    "same_item": "category guide",
    "note": "4 Portmeirion cups, saucers, vase, plates; paid locally, cost guide only. Database record, no web page opened. AUD, rate 1."
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$41.22",
+   "currency": "AUD",
+   "aud_price": 41,
+   "date": "2024-04-27",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/224922426234",
+   "same_item": "yes",
+   "note": "Botanic Garden measuring jug 850 ml, sold 5 times",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$47.15",
+   "currency": "AUD",
+   "aud_price": 47,
+   "date": "2025",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/146870422457",
+   "same_item": "yes",
+   "note": "Botanic Garden large measuring jug 850 ml",
+   "via": "chrome"
   }
  ],
- "searches_tried": "pipeline/comps.py: 'portmeirion botanic garden', 'portmeirion', 'portmeirion jug'; work/comps.py: 'portmeirion botanic'. Only Armitage/Gowans (paid locally) hits; no independent resale comps.",
- "needs_chrome": true,
+ "searches_tried": "pipeline/comps.py: 'portmeirion botanic garden', 'portmeirion', 'portmeirion jug'; work/comps.py: 'portmeirion botanic'. Only Armitage/Gowans (paid locally) hits; no independent resale comps. | chrome: Terapeak AU 'portmeirion botanic garden measuring jug' 3 yrs: 2 rows $41-47.",
+ "needs_chrome": false,
  "chrome_hint": "eBay AU sold listings: 'Portmeirion Botanic Garden egg cup', 'Portmeirion Botanic Garden measuring jug', 'Portmeirion Botanic Garden bowl set' (Sold items, Australia, last 90 days, plus Terapeak). Also Gowans/Mossgreen-style AU auction results and Etsy/Gumtree asking for same pieces; compare per-piece price.",
  "rate_note": "All AUD, rate 1.",
- "viewing_check": "Check bases for Portmeirion marks and any chips, crazing or staining on the jug and bowl; confirm all five pieces are Botanic Garden pattern."
+ "viewing_check": "Check bases for Portmeirion marks and any chips, crazing or staining on the jug and bowl; confirm all five pieces are Botanic Garden pattern.",
+ "chrome_done": true
 }

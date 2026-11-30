@@ -1,7 +1,7 @@
 {
  "cdid": 3139967,
  "lot": 264,
- "identification": "Pair of brass artillery shell case vases (trench art style, badges lost, headstamps possibly Japanese), carved hardwood twist walking stick (likely African tourist ware), boxed set of six modern etched-crest glasses. No Australian-specific or named provenance visible.",
+ "identification": "Pair of brass artillery shell cases used as vases, each with a small applied enamel/brass badge on the side (unread), primers present; carved hardwood walking stick with twist shaft and carved head (tourist ware); boxed set of six etched-crest wine glasses (modern)",
  "entries": [
   {
    "kind": "SOLD",
@@ -123,11 +123,72 @@
    "url": "https://armitage.bidsonline.com.au/catalogue_detail.aspx?cdid=2731238&chid=26635&category=ALL&style=group",
    "same_item": "close",
    "note": "Carved walking stick depicting a snake. PAID LOCALLY: what we might pay, not a resale price. Database record only."
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$67.27",
+   "currency": "AUD",
+   "aud_price": 67,
+   "date": "2025",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/146960289782",
+   "same_item": "close",
+   "note": "WWII era fluted brass shell case vase",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$96.21",
+   "currency": "AUD",
+   "aud_price": 96,
+   "date": "2025",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/167922660825",
+   "same_item": "close",
+   "note": "WW1 shell case trench art with hammered poppy design",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$99.59",
+   "currency": "AUD",
+   "aud_price": 100,
+   "date": "2025",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/167928118743",
+   "same_item": "close",
+   "note": "WW1 75 mm shell case vase, USA 1916, engraved",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$135.38",
+   "currency": "AUD",
+   "aud_price": 135,
+   "date": "2025",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/167891423797",
+   "same_item": "close",
+   "note": "WWI shell case 38 cm",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$64.51",
+   "currency": "AUD",
+   "aud_price": 65,
+   "date": "2025",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/186360231681",
+   "same_item": "category guide",
+   "note": "WW2 1941 shell case ashtray",
+   "via": "chrome"
   }
  ],
- "searches_tried": "pipeline/comps.py: 'trench art shell vase' (19 sold, median $50), 'artillery shell case' (12 sold, median $60, mostly ashtrays), 'walking stick carved' (43 sold, dominated by antique whalebone/Australian sticks, not comparable), 'Japanese shell casing vase', 'African carved walking stick', 'pair shell vases badge' (none). work/comps.py 'trench art shell' (2 Gowans/Armitage). Rates: all AUD, no conversion. Databases only, no web.",
- "needs_chrome": true,
+ "searches_tried": "pipeline/comps.py: 'trench art shell vase' (19 sold, median $50), 'artillery shell case' (12 sold, median $60, mostly ashtrays), 'walking stick carved' (43 sold, dominated by antique whalebone/Australian sticks, not comparable), 'Japanese shell casing vase', 'African carved walking stick', 'pair shell vases badge' (none). work/comps.py 'trench art shell' (2 Gowans/Armitage). Rates: all AUD, no conversion. Databases only, no web. | chrome: Terapeak AU 'trench art shell case vases pair' (filter on: Used): no rows. Terapeak AU 'brass shell case trench art' (filter on: Used): 46 rows $64-135.",
+ "needs_chrome": false,
  "chrome_hint": "eBay AU sold + Terapeak: 'trench art shell vase pair' and 'Japanese shell casing trench art vase'; 'carved African walking stick twist' sold; 'etched crest wine glasses boxed set' sold. Also Noble Numismatics trench art archive and LiveAuctioneers 'trench art shell vases pair' for Australian prices after Dec 2025.",
- "viewing_check": "Photograph shell base headstamps (maker, calibre, year, any Japanese characters) and check the soldered badge remains for any identifiable regimental or AIF badge; confirm shell height. Check glass crest and any maker marks; check stick for carving signature or origin.",
- "rate_note": "All figures AUD hammer, no conversion needed."
+ "viewing_check": "Read the headstamps on the bases (calibre, date, maker) and the small badges on the sides.",
+ "rate_note": "All figures AUD hammer, no conversion needed.",
+ "chrome_done": true
 }

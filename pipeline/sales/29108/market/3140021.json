@@ -1,7 +1,7 @@
 {
  "cdid": 3140021,
  "lot": 318,
- "identification": "Mixed lot of Australian and British advertising and kitchenalia in two carry baskets: C & E Morton Ltd London Epsom Salt timber crate, Lifeguard Milk condensed milk round timber sign, Barrett Bros North Fitzroy Peppermint cordial bottle with paper label, L.L. Sharwood 'green label' curry paste stoneware jar, aqua bottle, etched Elizabeth Arden glass, washboard-style slate frames, rolling pin, tongs, crumb tray, pressed metal stand, timber bases. Photos confirm all named items; no single standout.",
+ "identification": "Two cane carry baskets of mixed kitchenalia and advertising: C & E Morton Ltd London Epsom Salt timber crate with label, round Lifeguard Milk condensed milk timber plaque (pale ply with burnt-look lettering, looks like a modern reproduction), Barrett Bros North Fitzroy Peppermint cordial bottle with paper label, Sharwood 'Green Label' curry paste stoneware jar, aqua glass bottle, etched name glass, small slate in a timber frame, timber picture frames, cotton reel holder, tongs, embossed metal dishes",
  "entries": [
   {
    "kind": "SOLD",
@@ -35,11 +35,24 @@
    "url": "gowans lot id 426686",
    "same_item": "category guide",
    "note": "8 timber crates with stencilling and advertising. Category guide only; shows what we might pay. Database record only. AUD, no conversion."
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$34.45",
+   "currency": "AUD",
+   "aud_price": 34,
+   "date": "2025-02-18",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/285409068682",
+   "same_item": "yes",
+   "note": "vintage Morton Epsom Salts wooden box",
+   "via": "chrome"
   }
  ],
- "searches_tried": "pipeline comps.py and work comps.py: 'Lifeguard Milk', 'Barrett Bros', 'Morton Epsom', 'Sharwood curry', 'advertising bottle', 'cordial bottle', 'advertising timber crate'. No same-item hits for any named piece. Barrett Bros hit was an unrelated Noble Numismatics paper lot, ignored.",
- "needs_chrome": true,
+ "searches_tried": "pipeline comps.py and work comps.py: 'Lifeguard Milk', 'Barrett Bros', 'Morton Epsom', 'Sharwood curry', 'advertising bottle', 'cordial bottle', 'advertising timber crate'. No same-item hits for any named piece. Barrett Bros hit was an unrelated Noble Numismatics paper lot, ignored. | chrome: Terapeak AU 'epsom salt wooden box morton' 3 yrs (filter on: Used): 1 row $34.",
+ "needs_chrome": false,
  "chrome_hint": "eBay AU sold + Terapeak: 'Lifeguard Milk condensed sign'; 'Barrett Bros Peppermint cordial bottle' / 'Barrett Bros North Fitzroy'; 'Morton Epsom Salt crate' (also 'C & E Morton Epsom Salts box'); 'Sharwood green label curry paste jar'. Then Leski, Mossgreen/Theodore Bruce, Gibson's and Seales for Australian advertising lots: 'Barrett Bros Fitzroy cordial'; 'Lifeguard Milk Australia'.",
  "viewing_check": "Check Lifeguard Milk sign: is it timber with printed or transfer graphic, any cracks, and does the full wording read 'Australia's finest and purest'. Check Barrett Bros bottle label condition and whether the label is original or a repro. Check the Morton crate label for loss and the crate for splits. Look at the curry jar for chips and the aqua bottle for embossing.",
- "rate_note": "All database prices AUD, no conversion."
+ "rate_note": "All database prices AUD, no conversion.",
+ "chrome_done": true
 }

@@ -1,1 +1,69 @@
-{"cdid":3139700,"lot":593,"identification":"Three boxed kids kick scooters: Oxbozz Torq scooter (large wheel, ages 6+), Razor AW125 kick scooter (bigger wheels), Razor AW Original kick scooter. All boxed, appear new.","entries":[{"kind":"SOLD","price":"$55","currency":"AUD","aud_price":55,"date":"2026-08-09","venue":"Gowans Auctions, Hobart","url":"gowans lot id 430149","same_item":"category guide","note":"Razor scooter (charger in office, so an electric Razor); paid locally, what we might pay, not a resale price. Local database hit only."},{"kind":"SOLD","price":"$50","currency":"AUD","aud_price":50,"date":"2026-05-31","venue":"Gowans Auctions, Hobart","url":"gowans lot id 414210","same_item":"category guide","note":"Razor scooter (electric, charger in office); paid locally, not a resale price."},{"kind":"SOLD","price":"$15","currency":"AUD","aud_price":15,"date":"2026-03-16","venue":"Gowans Auctions, Hobart","url":"gowans lot id 397357","same_item":"category guide","note":"Razor scooter in a mixed lot with putting green and tripod; paid locally, not a resale price."},{"kind":"SOLD","price":"$85","currency":"AUD","aud_price":85,"date":"2025-11-10","venue":"Gowans Auctions, Hobart","url":"gowans lot id 374788","same_item":"category guide","note":"Razor electric scooter, 4 bids; paid locally, not a resale price. Electric, so not the same as manual kick scooters."}],"searches_tried":"pipeline/comps.py: 'razor scooter' (4 Gowans hits), 'oxbozz scooter' (none), 'kick scooter' (1 unrelated eBay Magic Wheel hit, not used); work/comps.py: 'razor scooter' (same 4 Gowans hits). No resale comps for manual Razor AW kick scooters or Oxbozz Torq in the databases.","needs_chrome":true,"chrome_hint":"eBay AU sold/completed listings (Terapeak): 'Razor A125 kick scooter', 'Razor A kick scooter original', 'Oxbozz Torq scooter', each boxed/new, last 90 days, note sold price and postage. Also check current new retail price in AU for Razor A125 (Kmart, Big W, Amazon AU, Toyworld) as ASKING, and Facebook Marketplace/Gumtree Tasmania asking prices for used ones.","viewing_check":"Confirm all three boxes are sealed or contain complete scooters (no missing parts, no damage), and check the Razor A125 has its original folding mechanism and wheels; photograph box ends for model codes.","rate_note":"All prices AUD, no conversion."}
+{
+ "cdid": 3139700,
+ "lot": 593,
+ "identification": "Three boxed kids kick scooters, appear new: Oxbozz Torq big-wheel scooter, Razor A-series kick scooter (AW125-type), Razor A Original kick scooter",
+ "entries": [
+  {
+   "kind": "SOLD",
+   "price": "$55",
+   "currency": "AUD",
+   "aud_price": 55,
+   "date": "2026-08-09",
+   "venue": "Gowans Auctions, Hobart",
+   "url": "gowans lot id 430149",
+   "same_item": "category guide",
+   "note": "Razor scooter (charger in office, so an electric Razor); paid locally, what we might pay, not a resale price. Local database hit only."
+  },
+  {
+   "kind": "SOLD",
+   "price": "$50",
+   "currency": "AUD",
+   "aud_price": 50,
+   "date": "2026-05-31",
+   "venue": "Gowans Auctions, Hobart",
+   "url": "gowans lot id 414210",
+   "same_item": "category guide",
+   "note": "Razor scooter (electric, charger in office); paid locally, not a resale price."
+  },
+  {
+   "kind": "SOLD",
+   "price": "$15",
+   "currency": "AUD",
+   "aud_price": 15,
+   "date": "2026-03-16",
+   "venue": "Gowans Auctions, Hobart",
+   "url": "gowans lot id 397357",
+   "same_item": "category guide",
+   "note": "Razor scooter in a mixed lot with putting green and tripod; paid locally, not a resale price."
+  },
+  {
+   "kind": "SOLD",
+   "price": "$85",
+   "currency": "AUD",
+   "aud_price": 85,
+   "date": "2025-11-10",
+   "venue": "Gowans Auctions, Hobart",
+   "url": "gowans lot id 374788",
+   "same_item": "category guide",
+   "note": "Razor electric scooter, 4 bids; paid locally, not a resale price. Electric, so not the same as manual kick scooters."
+  },
+  {
+   "kind": "SOLD",
+   "price": 69.98,
+   "currency": "AUD",
+   "aud_price": 69.98,
+   "date": "2025-12-09",
+   "venue": "eBay AU",
+   "url": "https://www.ebay.com.au/itm/389187258664",
+   "same_item": "close",
+   "note": "new in box Razor A kick scooter",
+   "via": "chrome"
+  }
+ ],
+ "searches_tried": "pipeline/comps.py: 'razor scooter' (4 Gowans hits), 'oxbozz scooter' (none), 'kick scooter' (1 unrelated eBay Magic Wheel hit, not used); work/comps.py: 'razor scooter' (same 4 Gowans hits). No resale comps for manual Razor AW kick scooters or Oxbozz Torq in the databases. | chrome: Terapeak AU sold 3y: razor aw125 scooter (0) ; Terapeak AU sold 3y: razor kick scooter new boxed (1)",
+ "needs_chrome": false,
+ "chrome_hint": "eBay AU sold/completed listings (Terapeak): 'Razor A125 kick scooter', 'Razor A kick scooter original', 'Oxbozz Torq scooter', each boxed/new, last 90 days, note sold price and postage. Also check current new retail price in AU for Razor A125 (Kmart, Big W, Amazon AU, Toyworld) as ASKING, and Facebook Marketplace/Gumtree Tasmania asking prices for used ones.",
+ "viewing_check": "Check boxes are sealed",
+ "rate_note": "All prices AUD, no conversion.",
+ "chrome_done": true
+}

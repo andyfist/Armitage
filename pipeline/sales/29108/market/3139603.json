@@ -1,7 +1,7 @@
 {
  "cdid": 3139603,
  "lot": 28,
- "identification": "Modern gilt composition (resin/gesso) starburst wall mirror with leaf-shaped rays and a small round, possibly convex, mirror plate. Looks like a 1960s-80s decorative piece in the Italian/Syroco style, no maker mark visible. Appears sound, roughly 50 to 60 cm across.",
+ "identification": "Gilt composition/resin starburst wall mirror, 66 cm, flame-shaped leaf rays around a small round (possibly convex) mirror; 1960s-80s Italian/Syroco style decorative piece, unmarked",
  "entries": [
   {
    "kind": "SOLD",
@@ -79,11 +79,24 @@
    "url": "https://www.ebay.com.au/itm/287572327366",
    "same_item": "category guide",
    "note": "Art Deco style fan/scalloped bevelled mirror with gilt cartouche. Different item, guide only. Database entry, page not opened, not verified."
+  },
+  {
+   "kind": "ASKING",
+   "price": "A$123-158",
+   "currency": "AUD",
+   "aud_price": 135,
+   "date": "2025",
+   "venue": "eBay AU (Terapeak, new reproduction sunburst mirrors sold)",
+   "url": "https://www.ebay.com.au/itm/224516042325",
+   "same_item": "category guide",
+   "note": "new 90 cm-1 m sunburst gold mirrors sell for $123-158 delivered; sets the ceiling for decorative ones",
+   "via": "chrome"
   }
  ],
- "searches_tried": "pipeline/comps.py: starburst mirror; sunburst mirror; gilt mirror; convex mirror. work/comps.py: starburst mirror. Gowans $32-$55 for starburst mirrors; Armitage $150-$260 for sunburst types. No competitive-auction or retail resale comp for a gilt composition starburst in the databases.",
- "needs_chrome": true,
+ "searches_tried": "pipeline/comps.py: starburst mirror; sunburst mirror; gilt mirror; convex mirror. work/comps.py: starburst mirror. Gowans $32-$55 for starburst mirrors; Armitage $150-$260 for sunburst types. No competitive-auction or retail resale comp for a gilt composition starburst in the databases. | chrome: Terapeak AU 'gilt starburst mirror vintage': no results. Terapeak AU 'sunburst mirror gold' 3 yrs: 22 rows, mostly new reproductions $124-158.",
+ "needs_chrome": false,
  "chrome_hint": "eBay AU sold + Terapeak: 'gilt starburst mirror', 'sunburst wall mirror gold resin', 'vintage Syroco starburst mirror', 'Italian gilt composition sunburst mirror convex'. Also eBay UK/US sold 'starburst convex mirror gilt 1970s'. LiveAuctioneers/Invaluable sold 'sunburst mirror gilt wood' to separate carved wood (worth more) from resin. Retail asking prices (Etsy, dealers) as ASKING.",
  "viewing_check": "Lift or tap the frame: light and hollow means resin/gesso (modest value), heavy carved giltwood means more. Check the back for a label or stamp (Syroco, Italy, maker) and measure the diameter. Check whether the mirror plate is convex and for chips or repairs to the rays.",
- "rate_note": "All prices AUD, no conversion."
+ "rate_note": "All prices AUD, no conversion.",
+ "chrome_done": true
 }
