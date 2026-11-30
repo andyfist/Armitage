@@ -1,7 +1,7 @@
 {
  "cdid": 3139869,
  "lot": 166,
- "identification": "About 24 Tasmanian and Launceston local history books, mostly softcovers, incl. Skemp Letters to Anne, Tasmania Yesterday and Today, My Birds, Richards Nyllavert",
+ "identification": "About 24 Tasmanian and Launceston local history books and booklets laid out with their covers showing, 1950s to 2000s. Three are by John Rowland Skemp in jackets (My Birds; Letters to Anne, MUP 1956; Tasmania Yesterday and Today, 1958). The rest are local society and newspaper publications. No title here has an edition that sells for $100.",
  "entries": [
   {
    "kind": "SOLD",
@@ -60,10 +60,12 @@
    "via": "chrome"
   }
  ],
- "searches_tried": "pipeline/comps.py: 'Skemp Tasmania Yesterday', 'Letters to Anne Skemp', 'Nyllavert', 'Launceston Sketchbook Phillips' (all nil); 'Tasmanian history' (Gowans lots A$25-100, eBay carton A$7-43); 'Skemp' (nil); 'Launceston' (pottery only, irrelevant); 'Tasmania Revisited' (one Gowans book A$30, different title); 'Hodgkinson' (irrelevant). work/comps.py 'Skemp Tasmania' (nil). No web used. | chrome: AbeBooks dearest: Letters to Anne (US$14-41), Tasmania Yesterday and Today (US$16), Nyllavert (US$51), My Birds (US$34-38)",
+ "searches_tried": "pipeline/comps.py: 'Skemp Tasmania Yesterday', 'Letters to Anne Skemp', 'Nyllavert', 'Launceston Sketchbook Phillips' (all nil); 'Tasmanian history' (Gowans lots A$25-100, eBay carton A$7-43); 'Skemp' (nil); 'Launceston' (pottery only, irrelevant); 'Tasmania Revisited' (one Gowans book A$30, different title); 'Hodgkinson' (irrelevant). work/comps.py 'Skemp Tasmania' (nil). No web used. | chrome: AbeBooks dearest: Letters to Anne (US$14-41), Tasmania Yesterday and Today (US$16), Nyllavert (US$51), My Birds (US$34-38) | chrome: None: every readable title is a modern local publication well under $100.",
  "needs_chrome": false,
  "chrome_hint": "eBay AU sold + Terapeak: 'Skemp Tasmania Yesterday and Today', 'Letters to Anne Skemp 1956', 'Nyllavert Barnes Richards', 'Launceston Sketchbook Arthur Phillips Patsy Adam-Smith', 'Women Worth Remembering Veale', 'Lloyd Robson Short History of Tasmania'; also 'Tasmanian history books lot' sold. Check Trove/AbeBooks only for sanity on Skemp titles. Expect A$5-40 per title.",
  "rate_note": "All prices already AUD, no conversion.",
- "viewing_check": "none",
+ "viewing_check": [
+  "Nothing that could change a bid. If passing, look inside the three Skemp books for his signature."
+ ],
  "chrome_done": true
 }

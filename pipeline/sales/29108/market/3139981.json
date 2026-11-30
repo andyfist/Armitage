@@ -1,7 +1,7 @@
 {
  "cdid": 3139981,
  "lot": 278,
- "identification": "Box of modern Tasmaniana: Skemp Memories of Myrtle Bank 1952 1st in jacket, Truchanas, local histories, guides, pamphlets and rolled modern posters",
+ "identification": "Box of about 28 Tasmanian books, some 15 to 20 thin magazines, and five rolled or loose posters. The best book is confirmed from its own pages: John Rowland Skemp, Memories of Myrtle Bank (Melbourne University Press, 'First published 1952'), first edition in its pictorial jacket inside a clear protective cover. No copy is on AbeBooks at all, which fits a locally wanted book and probably explains 8 bids. Everything else is common or modern. None of the rolled items is an old map.",
  "entries": [
   {
    "kind": "SOLD",
@@ -92,12 +92,38 @@
    "same_item": "yes",
    "note": "Myrtle Bank",
    "via": "chrome"
+  },
+  {
+   "kind": "SOLD-UNLINKED",
+   "price": 27,
+   "currency": "AUD",
+   "aud_price": 27,
+   "date": "2025-03-07",
+   "venue": "eBay AU, from our database, page not opened",
+   "url": "https://www.ebay.com.au/itm/387995643110",
+   "same_item": "yes",
+   "note": "The World of Olegas Truchanas, 1975 hardback, free postage.",
+   "via": "chrome"
+  },
+  {
+   "kind": "PAID LOCALLY",
+   "price": 45,
+   "currency": "AUD",
+   "aud_price": 45,
+   "date": "2026-08-09",
+   "venue": "Gowans, Hobart, lot 429535",
+   "url": "gowans lot id 429535",
+   "same_item": "yes",
+   "note": "Truchanas, single book. Not a resale price.",
+   "via": "chrome"
   }
  ],
- "searches_tried": "pipeline comps.py: 'Myrtle Bank Skemp' (none), 'Olegas Truchanas' (9 hits), 'Tasmaniana' (1 irrelevant), 'Skemp' (none), 'Memories of Myrtle Bank' (none), 'Patsy Adam-Smith Rode the Rails' (none), 'Burnie Athletic Club' (none), 'Julian Halls Museum' (none), 'Hand Made in Tasmania' (irrelevant); work/comps.py 'Myrtle Bank Skemp' (none). No local comp exists for Myrtle Bank, so no price for the key title. | chrome: Terapeak AU 'memories of myrtle bank skemp' (2 sales A$29-54); Truchanas from database hints",
+ "searches_tried": "pipeline comps.py: 'Myrtle Bank Skemp' (none), 'Olegas Truchanas' (9 hits), 'Tasmaniana' (1 irrelevant), 'Skemp' (none), 'Memories of Myrtle Bank' (none), 'Patsy Adam-Smith Rode the Rails' (none), 'Burnie Athletic Club' (none), 'Julian Halls Museum' (none), 'Hand Made in Tasmania' (irrelevant); work/comps.py 'Myrtle Bank Skemp' (none). No local comp exists for Myrtle Bank, so no price for the key title. | chrome: Terapeak AU 'memories of myrtle bank skemp' (2 sales A$29-54); Truchanas from database hints | chrome: AbeBooks dearest-copy screen for nine titles (the Skemp returned no copies at all). One web search for the Skemp's prices found nothing relevant. No eBay. Terapeak AU 30 Nov 2026: 'memories of myrtle bank' (2 rows).",
  "needs_chrome": false,
  "chrome_hint": "1) eBay AU sold + Terapeak: 'Memories of Myrtle Bank Skemp' (compare first edition 1952 in jacket vs later). 2) AbeBooks / Trove / Rare Book Hub / Book Auction Records: 'Skemp Memories of Myrtle Bank 1952 first edition dust jacket'. 3) eBay AU sold: 'Pack of Thieves 52 Female Factory'; 'Carnival centenary history Burnie Athletic Club 1887-1987'; 'Dairy Farming in Australia' Tasmanian. 4) Australian Book Auctions, Mossgreen/Leski, Gowans past results for 'Tasmaniana box lot' to see resale-level box prices. 5) Check the green cloth spines and any pre-1950 Tasmanian titles.",
- "viewing_check": "none needed",
+ "viewing_check": [
+  "Nothing that can change a bid."
+ ],
  "rate_note": "All prices AUD, no conversion needed.",
  "chrome_done": true
 }

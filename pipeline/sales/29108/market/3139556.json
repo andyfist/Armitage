@@ -1,7 +1,7 @@
 {
  "cdid": 3139556,
  "lot": 502,
- "identification": "Three boxes, about 60 modern history, art and map books incl. Shapcott The Art of Charles Blackman (1989) and Hapgood Maps of the Ancient Sea Kings (edition unknown)",
+ "identification": "Three boxes, about 62 modern history, map and art books, nearly all common hardbacks in jackets. The Hapgood, Maps of the Ancient Sea Kings, has a glossy black jacket spine with white lettering; a dealer describing the Chilton 1966 first gives its jacket spine as white with black text, so this is not the 1966 first. It matches the 1979 revised edition. The one book with real resale is Thomas Shapcott, The Art of Charles Blackman (Andre Deutsch 1989): the copy shows a blue cloth spine lettered in white with the Andre Deutsch device, so it appears to have lost its jacket.",
  "entries": [
   {
    "kind": "SOLD",
@@ -128,12 +128,38 @@
    "same_item": "close",
    "note": "Hapgood Sea Kings, reprint",
    "via": "chrome"
+  },
+  {
+   "kind": "ASKING",
+   "price": 308,
+   "currency": "USD",
+   "aud_price": 466,
+   "date": "2026-11-30",
+   "venue": "AbeBooks",
+   "url": "https://www.abebooks.com/servlet/SearchResults?tn=maps%20of%20the%20ancient%20sea%20kings&an=hapgood&kn=jacket&sortby=1",
+   "same_item": "category guide",
+   "note": "Hapgood, Chilton 1966 first, described 'spine white with black text'. Used to rule our copy out, not to price it. US$1 = A$1.51.",
+   "via": "chrome"
+  },
+  {
+   "kind": "ASKING",
+   "price": 178,
+   "currency": "USD",
+   "aud_price": 269,
+   "date": "2026-11-30",
+   "venue": "AbeBooks",
+   "url": "https://www.abebooks.com/servlet/SearchResults?tn=art%20of%20charles%20blackman&an=shapcott&sortby=1",
+   "same_item": "close",
+   "note": "Blackman 1989 first in jacket, unsigned; range US$123-273 over five copies, the dearer ones signed.",
+   "via": "chrome"
   }
  ],
- "searches_tried": "pipeline comps.py: Charles Blackman Shapcott; Maps of the Ancient Sea Kings Hapgood; Atlas of Lost Treasures; Sultans in Splendour; Blackman; Hapgood; atlas; Kenneth Clark; Pandani; travel guides history hardbacks; art reference books boxes. work/comps.py: Blackman Shapcott. No same-item book hits; only generic box lots. | chrome: AbeBooks dearest: Hapgood (US$295-1017 for 1966 firsts), Blackman (US$178-274); Terapeak AU 'art of charles blackman shapcott' (7 sales A$39-71); Terapeak US 'maps of the ancient sea kings hapgood' (50 rows, reprints A$20-35)",
+ "searches_tried": "pipeline comps.py: Charles Blackman Shapcott; Maps of the Ancient Sea Kings Hapgood; Atlas of Lost Treasures; Sultans in Splendour; Blackman; Hapgood; atlas; Kenneth Clark; Pandani; travel guides history hardbacks; art reference books boxes. work/comps.py: Blackman Shapcott. No same-item book hits; only generic box lots. | chrome: AbeBooks dearest: Hapgood (US$295-1017 for 1966 firsts), Blackman (US$178-274); Terapeak AU 'art of charles blackman shapcott' (7 sales A$39-71); Terapeak US 'maps of the ancient sea kings hapgood' (50 rows, reprints A$20-35) | chrome: AbeBooks listing descriptions for Hapgood (to find what the Chilton jacket spine looks like) and dearest-copy screen for Blackman, Mansel, Bullough, Clark, Cartographia, Map Tour, Bodell, Levy. No web search, no eBay. Terapeak AU 30 Nov 2026: 'art of charles blackman shapcott' (7 rows).",
  "needs_chrome": false,
  "chrome_hint": "eBay AU sold + Terapeak: 'Hapgood Maps of the Ancient Sea Kings' (note edition/publisher); 'Art of Charles Blackman Shapcott' sold; 'Cartographia Little Brown' sold; 'Atlas of the Renaissance Black Howarth' sold; 'Atlas of Lost Treasures Levy' sold; 'lot of 20 history hardcover books' sold AU. Also AbeBooks/Biblio listings for Hapgood and Blackman (ASKING, label as such).",
- "viewing_check": "Hapgood Maps of the Ancient Sea Kings: check title page and verso. Chilton, Philadelphia 1966 first printing = worth A$300+; anything later = no value.",
+ "viewing_check": [
+  "Nothing that can change a bid. If passing, turn the thick old blue book in the middle box and read its spine."
+ ],
  "rate_note": "All figures AUD, rate 1.",
  "chrome_done": true
 }

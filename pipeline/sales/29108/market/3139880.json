@@ -1,7 +1,7 @@
 {
  "cdid": 3139880,
  "lot": 177,
- "identification": "Box of Tasmanian books and natural-science pamphlets: Eddy Orr 1961 in jacket, 1929 CSIR bulletin, Ralph Tate mollusca offprints, QVMAG pamphlet and more",
+ "identification": "Box with about 25 to 30 pamphlets and card-covered papers lying flat in the top half (edges only visible) and about 15 books and booklets below. Five pamphlets are shown fanned in photo 3: a grey 'Commonwealth ... Research' paper, an orange photocopy-style cover from the Queen Victoria Museum library, a blue one, a pink cover with two Ralph Tate papers on Australian marine Mollusca, and CSIR Bulletin No. 43 (Melbourne 1929). The identified items are worth $10-40 each. The value, if any, is in the unseen stack.",
  "entries": [
   {
    "kind": "SOLD",
@@ -47,12 +47,41 @@
    "same_item": "yes",
    "note": "Orr 1961 first edition, dearest copy",
    "via": "chrome"
+  },
+  {
+   "kind": "ASKING",
+   "price": 34,
+   "currency": "USD",
+   "aud_price": 51,
+   "date": "2026-11-30",
+   "venue": "AbeBooks",
+   "url": "https://www.abebooks.com/servlet/SearchResults?tn=orr&an=eddy&sortby=1",
+   "same_item": "yes",
+   "note": "Orr, Jacaranda 1961 first; five copies US$20-34. US$1 = A$1.51.",
+   "via": "chrome"
+  },
+  {
+   "kind": "PAID LOCALLY",
+   "price": 15,
+   "currency": "AUD",
+   "aud_price": 15,
+   "date": "2026-07-29",
+   "venue": "Armitage, sale 28326, lot 41",
+   "url": "https://armitage.bidsonline.com.au/catalogue_detail.aspx?cdid=2997794&chid=28326&category=ALL&style=group",
+   "same_item": "close",
+   "note": "From our database: law reference lot including a first of Orr. Not a resale price.",
+   "via": "chrome"
   }
  ],
- "searches_tried": "pipeline/comps.py: Ralph Tate mollusca; Tasmaniana Tate Australian marine; Clunies Ross Fasciola hepatica; Secret Tasmania Blake; Snug Cove pioneer; Tate; Tasmaniana; CSIR bulletin; Eddy Orr; Queen Victoria Museum. work/comps.py: same words. No hits for Tate offprints, CSIR bulletin or other titles. | chrome: AbeBooks: Orr/Eddy (US$20-34), Tate mollusca (no match), Fasciola hepatica bulletin (no match), Secret Tasmania (no dear copies)",
+ "searches_tried": "pipeline/comps.py: Ralph Tate mollusca; Tasmaniana Tate Australian marine; Clunies Ross Fasciola hepatica; Secret Tasmania Blake; Snug Cove pioneer; Tate; Tasmaniana; CSIR bulletin; Eddy Orr; Queen Victoria Museum. work/comps.py: same words. No hits for Tate offprints, CSIR bulletin or other titles. | chrome: AbeBooks: Orr/Eddy (US$20-34), Tate mollusca (no match), Fasciola hepatica bulletin (no match), Secret Tasmania (no dear copies) | chrome: AbeBooks dearest-copy screen for Orr, Gateway to Progress, Secret Tasmania, the Tate papers and the CSIR bulletin (the last two have no copies listed). No web search, no eBay.",
  "needs_chrome": false,
  "chrome_hint": "eBay AU sold: 'Ralph Tate Mollusca offprint', 'Tate Palliobranchiata Australia Transactions Royal Society South Australia'; 'CSIR Bulletin 43 Fasciola hepatica Clunies Ross'; 'Clunies Ross McKay Limnea brazieri'. Trove/Antiquarian: AbeBooks and Rare Book Hub for Tate separates and CSIR bulletins; Australian Book Auctions, Leski and Tasmanian dealers (Hobart antiquarian) for 'Tasmaniana pamphlets lot'. eBay sold 'Secret Tasmania Blake' only if the edition looks scarce.",
- "viewing_check": "Flick the pamphlet stack for any 19th c Tasmanian Royal Society papers or early Launceston imprints.",
+ "viewing_check": [
+  "Lift the flat stack out (about 25 to 30 items) and fan it. You are looking for: a date before 1900 on any cover; 'Royal Society of Tasmania'; 'Papers and Proceedings'; names such as Tate, Johnston, Petterd, Legrand, Tenison-Woods, Brazier; anything handwritten; photographs; maps.",
+  "Read the ink name at the top left of the grey CSIR bulletin and of the grey pamphlet, and photograph it. A known Tasmanian naturalist or museum officer's name adds interest.",
+  "Count how many covers carry the 'Library, Queen Victoria Museum and Art Gallery' line or a museum stamp. Stamped museum property is harder to resell.",
+  "If the stack is all typed reports and modern reprints, walk on."
+ ],
  "rate_note": "All figures AUD, no conversion used.",
  "chrome_done": true
 }
