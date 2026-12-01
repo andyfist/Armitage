@@ -1,7 +1,7 @@
 {
  "cdid": 3139717,
  "lot": 610,
- "identification": "Two portable wind-up gramophones, 1920s-30s. Unit one: black case, crank, tone arm, wood-grained turntable board, with a Regal (Regal Zonophone) 78 on the turntable; maker of the machine not readable in photo. Unit two: dismantled case with loose turntable, tone arm and parts in a tub (parts donor). Untested.",
+ "identification": "Two black portable wind-up gramophones, 1920s-30s: one complete with tone arm, crank and timber turntable board (a Regal Zonophone 78 on it); the other a dismantled case with loose turntable, tone arm and parts in a tub (parts donor). Maker not visible.",
  "entries": [
   {
    "kind": "SOLD",
@@ -79,11 +79,48 @@
    "url": "gowans lot id 419965",
    "same_item": "close",
    "note": "1920s HMV record gramophone in original case with records. Database hit, paid locally (what we might pay, not resale). Not a web page."
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$68.26",
+   "currency": "AUD",
+   "aud_price": 68,
+   "date": "2025",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/256924951305",
+   "same_item": "close",
+   "note": "gramophone parts: turntable, sound box, tone arm, winding handle",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$19.53",
+   "currency": "AUD",
+   "aud_price": 20,
+   "date": "2025",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/256713687096",
+   "same_item": "close",
+   "note": "unbranded tone arm and reproducer",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$15.66",
+   "currency": "AUD",
+   "aud_price": 16,
+   "date": "2025",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/257555389736",
+   "same_item": "close",
+   "note": "tone arm and sound box parts",
+   "via": "chrome"
   }
  ],
- "searches_tried": "pipeline/comps.py: gramophone; wind-up gramophone (no hits); portable gramophone; HMV gramophone. work/comps.py: gramophone. All hits are Armitage/Gowans (paid locally); no true resale comps held.",
- "needs_chrome": true,
+ "searches_tried": "pipeline/comps.py: gramophone; wind-up gramophone (no hits); portable gramophone; HMV gramophone. work/comps.py: gramophone. All hits are Armitage/Gowans (paid locally); no true resale comps held. | chrome: Terapeak AU 'gramophone tone arm parts' 3 yrs (filter on: Used): 16 rows, parts $10-112.",
+ "needs_chrome": false,
  "chrome_hint": "eBay AU sold + Terapeak: 'portable wind up gramophone' , 'HMV portable gramophone 101', 'Columbia portable gramophone case', 'gramophone spare parts tone arm turntable' (compare working vs untested, local pickup). Also LiveAuctioneers/Invaluable sold: 'portable gramophone' Australian houses, last 2 years. Check whether the Regal label is Regal Zonophone Australian pressing.",
  "viewing_check": "Look at the lid and motor plate for a maker name (HMV, Columbia, Decca, Peter Pan etc) and model; check the crank turns the motor and the turntable spins; confirm tone arm and soundbox are present and the spring is not broken; check what is in the parts tub (motor, soundbox) and whether the second unit is complete enough to use as a donor.",
- "rate_note": "All prices AUD, no conversion."
+ "rate_note": "All prices AUD, no conversion.",
+ "chrome_done": true
 }

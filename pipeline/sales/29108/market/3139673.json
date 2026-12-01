@@ -1,7 +1,7 @@
 {
  "cdid": 3139673,
  "lot": 566,
- "identification": "Box lot: two 1930s oak/walnut Napoleon hat mantel clocks (unbranded), Melbourne 1956 Olympic Games ribbed pottery jug with crest, gilt dish with Tasmania/Launceston Centenary enamel badges, Solvol Soap tin, koala figure, glasses, flags/tea towels, copper hot water bottle, framed panoramic photo. Modest mix.",
+ "identification": "Two boxes: two 1930s-40s timber mantel clocks (one Napoleon hat, one stepped deco case), Melbourne 1956 Olympic Games ribbed pottery jug with crest, gilt metal dish with Tasmania and Launceston Centenary enamel badges, Solvol soap tin, pottery koala, framed sepia panoramic print, small glasses, souvenir tea towels or flags, copper cylinder (the catalogue's copper hot water bottle)",
  "entries": [
   {
    "kind": "SOLD",
@@ -123,11 +123,60 @@
    "url": "gowans id 426554",
    "same_item": "category guide",
    "note": "PAID LOCALLY, not a resale price: set of 4 Olympic 1956 glasses. (AUD, no conversion; database record, page not opened)"
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$44.79",
+   "currency": "AUD",
+   "aud_price": 45,
+   "date": "2025-08-17",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/267752277898",
+   "same_item": "close",
+   "note": "Anero mid-century Napoleon hat mantel clock, untested, 7 bids",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$41.81",
+   "currency": "AUD",
+   "aud_price": 42,
+   "date": "2025-09-19",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/257734341251",
+   "same_item": "close",
+   "note": "Urgos German Napoleon hat clock, restoration project",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$59.38",
+   "currency": "AUD",
+   "aud_price": 59,
+   "date": "2025",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/327247627159",
+   "same_item": "close",
+   "note": "Muller-Schlenker Napoleon hat, for repair",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$82.79",
+   "currency": "AUD",
+   "aud_price": 83,
+   "date": "2025",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/257430889153",
+   "same_item": "close",
+   "note": "Sessions tambour, running",
+   "via": "chrome"
   }
  ],
- "searches_tried": "pipeline/comps.py: olympic jug 1956; mantel clock oak; solvol; tasmania centenary 1888; 1956 olympic melbourne; napoleon hat clock; olympic games 1956 pottery. work/comps.py: olympic 1956.",
- "needs_chrome": true,
+ "searches_tried": "pipeline/comps.py: olympic jug 1956; mantel clock oak; solvol; tasmania centenary 1888; 1956 olympic melbourne; napoleon hat clock; olympic games 1956 pottery. work/comps.py: olympic 1956. | chrome: Terapeak AU 'napoleon hat mantel clock' 3 yrs: 9 rows $26-126.",
+ "needs_chrome": false,
  "chrome_hint": "eBay AU sold + Terapeak: 'napoleon hat mantel clock' (sold, last 90 days); 'art deco oak mantel clock'; '1956 Melbourne Olympic jug' and '1956 Olympic Games souvenir jug pottery crest'; 'Solvol soap tin'; 'Launceston Centenary 1888-1988 badge'. Also Leski and Noble realised prices for 'Olympic 1956 jug'.",
- "viewing_check": "Check whether the clocks run and strike, any maker name on dial or movement, and whether the Olympic jug is undamaged (chips, crazing) with a clear crest. Look at the enamel badges for age and any hallmark.",
- "rate_note": "All prices AUD; no conversion."
+ "viewing_check": "Open the clock backs for the movement maker.",
+ "rate_note": "All prices AUD; no conversion.",
+ "chrome_done": true
 }

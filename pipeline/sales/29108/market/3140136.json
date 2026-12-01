@@ -1,7 +1,7 @@
 {
  "cdid": 3140136,
  "lot": 433,
- "identification": "Johnson Brothers 'Twas The Night (Christmas pattern, WWRD era, modern) mixed set: dinner and side plates, bowls, four mugs, jug, two tier cake stand, round platters. No damage seen in scan notes.",
+ "identification": "Johnson Brothers 'Twas The Night red Christmas transferware, modern WWRD era, about 25 pieces: two-tier cake stand, milk jug, about 8 dinner plates, about 6 side plates, 4 bowls, 4 mugs, two round platters including the 2014 annual plate",
  "entries": [
   {
    "kind": "SOLD",
@@ -46,11 +46,60 @@
    "url": "https://armitage.bidsonline.com.au/catalogue_detail.aspx?cdid=3069952&chid=28711&category=ALL&style=group",
    "same_item": "category guide",
    "note": "Johnson Brothers dinnerware. Paid locally, not a resale price. Database record only."
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$23.95",
+   "currency": "AUD",
+   "aud_price": 24,
+   "date": "2024-12-15",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/135426113796",
+   "same_item": "yes",
+   "note": "'Twas The Night dinner plate 27 cm",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$17.57",
+   "currency": "AUD",
+   "aud_price": 18,
+   "date": "2024-12-05",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/135419929612",
+   "same_item": "yes",
+   "note": "'Twas The Night mug",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$46.84",
+   "currency": "AUD",
+   "aud_price": 47,
+   "date": "2025",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/146251120346",
+   "same_item": "yes",
+   "note": "round serving plate 31 cm, sold twice",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$14.84",
+   "currency": "AUD",
+   "aud_price": 15,
+   "date": "2024",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/135008356646",
+   "same_item": "yes",
+   "note": "teacup",
+   "via": "chrome"
   }
  ],
- "searches_tried": "pipeline/comps.py: 'johnson bros twas night', 'johnson brothers christmas', 'twas the night before christmas', 'christmas dinner set' (no hits); 'johnson bros', 'johnson brothers', 'johnson' (generic Johnson Bros dinnerware only, local rooms); work/comps.py: 'johnson twas', 'johnson bros'. No same-pattern comp in databases.",
- "needs_chrome": true,
+ "searches_tried": "pipeline/comps.py: 'johnson bros twas night', 'johnson brothers christmas', 'twas the night before christmas', 'christmas dinner set' (no hits); 'johnson bros', 'johnson brothers', 'johnson' (generic Johnson Bros dinnerware only, local rooms); work/comps.py: 'johnson twas', 'johnson bros'. No same-pattern comp in databases. | chrome: Terapeak AU 'johnson brothers twas the night' 3 yrs: 45 rows, pieces $15-64.",
+ "needs_chrome": false,
  "chrome_hint": "eBay AU and eBay US sold/Terapeak: 'Johnson Brothers Twas The Night' (plates, mugs, cake stand, platter, by piece, last 90 days); also 'Johnson Brothers Twas The Night set'; Replacements.com price list for the pattern; Facebook Marketplace/Gumtree AU asking for context. Note which pieces (tiered cake stand, mugs, jug) sell best singly.",
- "viewing_check": "Count pieces by type and check mugs, jug, cake stand and platters for chips, crazing or cutlery marks; confirm the backstamp on a few pieces.",
- "rate_note": "All AUD, no conversion needed."
+ "viewing_check": "Count the pieces and check for chips on the plate rims and cake stand.",
+ "rate_note": "All AUD, no conversion needed.",
+ "chrome_done": true
 }

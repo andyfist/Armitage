@@ -1,7 +1,7 @@
 {
  "cdid": 3140069,
  "lot": 366,
- "identification": "Mixed vintage household linen in a paper bag: crochet doilies, lace-edged linen, embroidered swallow tablecloth, cross stitch lantern cloth, linen with crochet border. Common domestic needlework, no maker or marks visible, some age discolouration. Generic category, low value.",
+ "identification": "Bag of mixed vintage household linen: crochet doilies, lace-edged linens, embroidered swallow tablecloth, cross-stitch lantern cloth, oval linen centre with crochet border, beige crochet piece; common domestic needlework, some ageing",
  "entries": [
   {
    "kind": "SOLD",
@@ -68,11 +68,48 @@
    "url": "gowans lot id 390638",
    "same_item": "close",
    "note": "2 boxes of embroidered linen napkins and tablecloths, hammer price; local room, not a resale comp. Database hit, not opened."
+  },
+  {
+   "kind": "SOLD",
+   "price": 50.27,
+   "currency": "AUD",
+   "aud_price": 50.27,
+   "date": "2024-06-05",
+   "venue": "eBay AU",
+   "url": "https://www.ebay.com.au/itm/166790807564",
+   "same_item": "close",
+   "note": "vintage linen bulk lot tablecloths doilies embroidered crochet",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": 17.74,
+   "currency": "AUD",
+   "aud_price": 17.74,
+   "date": "2024-04-05",
+   "venue": "eBay AU",
+   "url": "https://www.ebay.com.au/itm/145675719557",
+   "same_item": "close",
+   "note": "lot of embroidered doilies and runner",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": 14.12,
+   "currency": "AUD",
+   "aud_price": 14.12,
+   "date": "2024-12-21",
+   "venue": "eBay AU",
+   "url": "https://www.ebay.com.au/itm/167126591073",
+   "same_item": "close",
+   "note": "vintage doilies tablecloth bulk",
+   "via": "chrome"
   }
  ],
- "searches_tried": "pipeline/comps.py: 'vintage doilies lace linen' (5 sold); 'embroidered tablecloth' (5 sold + 1 Gowans); 'swallow tablecloth napery' (none); work/comps.py: 'crochet doilies' (none)",
- "needs_chrome": true,
+ "searches_tried": "pipeline/comps.py: 'vintage doilies lace linen' (5 sold); 'embroidered tablecloth' (5 sold + 1 Gowans); 'swallow tablecloth napery' (none); work/comps.py: 'crochet doilies' (none) | chrome: Terapeak AU sold 3y: vintage embroidered tablecloth doilies lot (35)",
+ "needs_chrome": false,
  "chrome_hint": "eBay AU sold listings: 'vintage crochet doilies lot', 'vintage embroidered tablecloth swallow bird', 'vintage linen lace job lot' (Sold items filter, Terapeak). Check swallow embroidered cloth sold singly.",
  "viewing_check": "Look for stains, holes or mould in the swallow tablecloth and the lace-edged linen; check for any fine Irish or filet lace, a whole large crochet tablecloth, or labelled pieces. Otherwise nothing.",
- "rate_note": "All prices AUD; no conversion."
+ "rate_note": "All prices AUD; no conversion.",
+ "chrome_done": true
 }

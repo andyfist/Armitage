@@ -4,7 +4,11 @@ Since 27 Nov 2026 (Andy) every Armitage lot is priced in Chrome on Andy's PC, fr
 one combined prompt in a Chrome pack (`pipeline/chrome_brief.py`, made by the new-sale
 check). That chat runs on Andy's PC in Claude Desktop with Claude in Chrome: the main
 chat on Opus 5.5, Opus helpers for books, art and flagged lots, Sonnet helpers for the
-rest. It writes `results_<pack name>/` (one `<chunk>.json` per 5 lots) and zips it.
+rest. It writes `results_<pack name>/` (one `<chunk>.json` per chunk of up to 5 lots, `E...`
+files for lots a Sonnet helper handed back to Opus, `SUMMARY.csv`, `progress.txt`) and zips it
+with `python3 tools/run.py finish`. Book and art results carry a `titles` list (every book
+title or artwork with its verdict) and every result has `viewing_check`: the importer does not
+copy `titles`, so read them from the results when you report on books and art.
 
 Start: Andy says "import the Chrome results" in the Auction scans project (or uploads
 the zip). Needs: repo andyfist/armitage (`main`), Andy's PC folder

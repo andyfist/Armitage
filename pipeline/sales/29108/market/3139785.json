@@ -1,12 +1,103 @@
-{"cdid":3139785,"lot":82,
-"identification":"Box of about 30 mainly Tasmaniana and Australiana books, mostly modern (1960s to 2000s) local histories, Osprey and Clune titles, THRA O'Hara Booth Journal, Kiddle Men of Yesterday, Atlas of Tasmania c.1965, Courage Lights and Shadows probably the 1976 reprint. Nothing rare confirmed.",
-"entries":[
-{"kind":"SOLD","price":"$10","aud_price":10,"date":"2025-11-24","venue":"Gowans Auctions, Hobart (paid locally, not a resale price)","url":"gowans lot id 377470","same_item":"close","note":"BOOK - ATLAS OF TASMANIA, probably the same type of book. Local room, shows what we might pay only. Database record, no page opened."},
-{"kind":"SOLD","price":"$25","aud_price":25,"date":"2026-08-03","venue":"Gowans Auctions, Hobart (paid locally, not a resale price)","url":"gowans lot id 427998","same_item":"category guide","note":"Qty of Tasmanian maps and Hobart street atlases 1946-1987. Category guide only, local room. Database record."},
-{"kind":"SOLD","price":"$13","aud_price":13,"date":"2025-11-24","venue":"Gowans Auctions, Hobart (paid locally, not a resale price)","url":"gowans lot id 377070","same_item":"category guide","note":"Tasmanian Regional Planning Atlas and Tasmanian ephemera. Category guide only, local room. Database record."}
-],
-"searches_tried":"pipeline/comps.py: 'Atlas of Tasmania' (3 Gowans hits; other hits were old maps, not relevant), \"Charles O'Hara Booth journal\", 'Men of Yesterday Kiddle', 'Lights and Shadows of Colonial Life Courage' (no relevant hit), \"Tasmania's Forgotten Frontier\", 'Clune Journey to Pitcairn', 'Heard Booth journal', 'Tasmanian history Beswick'; work/comps.py: 'Painted portrait photograph Tasmania McPhee', 'Tasmaniana books lot', 'Port of Promise Pike', 'Colebrook', 'Courage Lights Shadows'. No resale comps for any title in the box. Book rule: titles are modern reprints or common local histories, so most drop out.",
-"needs_chrome":true,
-"chrome_hint":"eBay AU sold + Terapeak: 'O'Hara Booth journal Heard THRA', 'Men of Yesterday Kiddle', 'Atlas of Tasmania 1965 Lands Department', 'Painted portrait photograph in Tasmania McPhee', 'Port of Promise Pike', 'Tasmania's Forgotten Frontier Beswick', 'Against the Tide Pink Vowles'. Also AbeBooks/Trove-linked dealer prices for 'Lights and Shadows of Colonial Life Courage 1976' (Whitcoulls reprint vs 1896 original). Check Mossgreen/Leski/Gibson's results for Tasmaniana box lots.",
-"viewing_check":"Read the copyright and title page of Courage Lights and Shadows (1896 original vs 1976 reprint), copyright page and jacket of O'Hara Booth Journal (THRA, check edition and any signed copy), the pale blue book on top, the marbled-cover book and the thin spines left and right (the 'Grace' one); look for library marks and signatures.",
-"rate_note":"All figures AUD, no conversion."}
+{
+ "cdid": 3139785,
+ "lot": 82,
+ "identification": "Box of about 30 modern Tasmanian and Australian history books",
+ "entries": [
+  {
+   "kind": "SOLD",
+   "price": "$10",
+   "aud_price": 10,
+   "date": "2025-11-24",
+   "venue": "Gowans Auctions, Hobart (paid locally, not a resale price)",
+   "url": "gowans lot id 377470",
+   "same_item": "close",
+   "note": "BOOK - ATLAS OF TASMANIA, probably the same type of book. Local room, shows what we might pay only. Database record, no page opened."
+  },
+  {
+   "kind": "SOLD",
+   "price": "$25",
+   "aud_price": 25,
+   "date": "2026-08-03",
+   "venue": "Gowans Auctions, Hobart (paid locally, not a resale price)",
+   "url": "gowans lot id 427998",
+   "same_item": "category guide",
+   "note": "Qty of Tasmanian maps and Hobart street atlases 1946-1987. Category guide only, local room. Database record."
+  },
+  {
+   "kind": "SOLD",
+   "price": "$13",
+   "aud_price": 13,
+   "date": "2025-11-24",
+   "venue": "Gowans Auctions, Hobart (paid locally, not a resale price)",
+   "url": "gowans lot id 377070",
+   "same_item": "category guide",
+   "note": "Tasmanian Regional Planning Atlas and Tasmanian ephemera. Category guide only, local room. Database record."
+  },
+  {
+   "kind": "ASKING",
+   "price": "US$25.34",
+   "currency": "USD",
+   "aud_price": 39,
+   "date": "2026-11-30",
+   "venue": "AbeBooks",
+   "url": "https://www.abebooks.com/servlet/SearchResults?tn=lights+and+shadows+of+colonial+life&an=courage&sortby=1",
+   "same_item": "close",
+   "note": "Courage 1976 Whitcoulls reprint",
+   "via": "chrome"
+  },
+  {
+   "kind": "ASKING",
+   "price": "US$47.21",
+   "currency": "USD",
+   "aud_price": 72,
+   "date": "2026-11-30",
+   "venue": "AbeBooks",
+   "url": "https://www.abebooks.com/servlet/SearchResults?tn=atlas+of+tasmania&sortby=1",
+   "same_item": "yes",
+   "note": "Atlas of Tasmania 1965",
+   "via": "chrome"
+  },
+  {
+   "kind": "ASKING",
+   "price": 25,
+   "currency": "USD",
+   "aud_price": 38,
+   "date": "2026-11-30",
+   "venue": "AbeBooks",
+   "url": "https://www.abebooks.com/servlet/SearchResults?tn=lights%20and%20shadows%20of%20colonial%20life&an=courage&sortby=1",
+   "same_item": "yes",
+   "note": "Courage, 1976 Whitcoulls reprint; four copies at US$8-25. US$1 = A$1.51.",
+   "via": "chrome"
+  },
+  {
+   "kind": "ASKING",
+   "price": 80,
+   "currency": "USD",
+   "aud_price": 121,
+   "date": "2026-11-30",
+   "venue": "AbeBooks",
+   "url": "https://www.abebooks.com/servlet/SearchResults?tn=men%20of%20yesterday&an=kiddle&sortby=1",
+   "same_item": "yes",
+   "note": "Kiddle, Men of Yesterday, 1961 first. The dearest single title in the box.",
+   "via": "chrome"
+  },
+  {
+   "kind": "PAID LOCALLY",
+   "price": 10,
+   "currency": "AUD",
+   "aud_price": 10,
+   "date": "2025-11-24",
+   "venue": "Gowans, Hobart, lot 377470",
+   "url": "gowans lot id 377470",
+   "same_item": "close",
+   "note": "Atlas of Tasmania. From our database. Not a resale price.",
+   "via": "chrome"
+  }
+ ],
+ "searches_tried": "pipeline/comps.py: 'Atlas of Tasmania' (3 Gowans hits; other hits were old maps, not relevant), \"Charles O'Hara Booth journal\", 'Men of Yesterday Kiddle', 'Lights and Shadows of Colonial Life Courage' (no relevant hit), \"Tasmania's Forgotten Frontier\", 'Clune Journey to Pitcairn', 'Heard Booth journal', 'Tasmanian history Beswick'; work/comps.py: 'Painted portrait photograph Tasmania McPhee', 'Tasmaniana books lot', 'Port of Promise Pike', 'Colebrook', 'Courage Lights Shadows'. No resale comps for any title in the box. Book rule: titles are modern reprints or common local histories, so most drop out. | chrome: AbeBooks dearest: Courage (US$15-25, one US$496 outlier listing), Atlas of Tasmania (US$43-47), O'Hara Booth (US$41) | chrome: AbeBooks dearest-copy screen for 12 titles (Courage, O'Hara Booth, Kiddle, Mackie, Atlas of Tasmania, Wakefield, McPhee, French Exploration, Fassifern Valley, Colebrook, Bungaree, Beswick). No web search and no eBay. | chrome: AbeBooks dearest: Courage (US$15-25, one US$496 outlier listing), Atlas of Tasmania (US$43-47), O'Hara Booth (US$41)",
+ "needs_chrome": false,
+ "chrome_hint": "eBay AU sold + Terapeak: 'O'Hara Booth journal Heard THRA', 'Men of Yesterday Kiddle', 'Atlas of Tasmania 1965 Lands Department', 'Painted portrait photograph in Tasmania McPhee', 'Port of Promise Pike', 'Tasmania's Forgotten Frontier Beswick', 'Against the Tide Pink Vowles'. Also AbeBooks/Trove-linked dealer prices for 'Lights and Shadows of Colonial Life Courage 1976' (Whitcoulls reprint vs 1896 original). Check Mossgreen/Leski/Gibson's results for Tasmaniana box lots.",
+ "viewing_check": "Courage, Lights and Shadows: look at the title page foot and verso. 1976 Whitcoulls = no value; an 1896 Christchurch imprint would be worth several hundred.",
+ "rate_note": "All figures AUD, no conversion.",
+ "chrome_done": true
+}

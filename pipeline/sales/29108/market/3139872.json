@@ -1,7 +1,7 @@
 {
  "cdid": 3139872,
  "lot": 169,
- "identification": "Mixed Murano/Venetian art glass group: aqua bullicante table lighter with gold aventurine, green/blue bullicante ashtray (Barovier-style bubble bowl), red/amber sommerso geode ashtray, two pink glass roses with aventurine leaves, blue teardrop paperweight/bottle, amber bubble dish, clear glass car. Unlabelled, no damage seen.",
+ "identification": "Murano/Venetian glass group, unlabelled: aqua bullicante (controlled bubble) table lighter with gold aventurine and brass top, green and blue bullicante ashtray, red and amber sommerso geode ashtray, small amber bubble dish, blue teardrop bottle, two pink glass roses with gold aventurine leaves, and a clear moulded glass car",
  "entries": [
   {
    "kind": "SOLD",
@@ -211,11 +211,60 @@
    "url": "https://armitage.bidsonline.com.au/catalogue_detail.aspx?cdid=3022356&chid=28445&category=ALL&style=group",
    "same_item": "category guide",
    "note": "Murano-style sommerso layered vase H 22 cm, single larger piece; shows what we might pay, never a resale price. Database record only (comps.py), page not opened; AUD as shown by database, no conversion."
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$57.71",
+   "currency": "AUD",
+   "aud_price": 58,
+   "date": "2025-06-16",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/364937836658",
+   "same_item": "close",
+   "note": "Murano sommerso style table lighter, auction 16 bids",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$124.41",
+   "currency": "AUD",
+   "aud_price": 124,
+   "date": "2026-03-28",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/166667325054",
+   "same_item": "category guide",
+   "note": "pink Murano lighter WITH ashtray",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$161.94",
+   "currency": "AUD",
+   "aud_price": 162,
+   "date": "2026-03-10",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/336408549492",
+   "same_item": "close",
+   "note": "Barbini-attributed aventurine swirl table lighter, better",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$68.82",
+   "currency": "AUD",
+   "aud_price": 69,
+   "date": "2025",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/286388290294",
+   "same_item": "category guide",
+   "note": "1970s Italian amber block lighter",
+   "via": "chrome"
   }
  ],
- "searches_tried": "pipeline comps.py: murano bullicante; murano sommerso; venetian glass ashtray (no hits); murano aventurine. work comps.py: murano sommerso (Gowans guide only, 2 hits, not resale and not same item).",
- "needs_chrome": true,
+ "searches_tried": "pipeline comps.py: murano bullicante; murano sommerso; venetian glass ashtray (no hits); murano aventurine. work comps.py: murano sommerso (Gowans guide only, 2 hits, not resale and not same item). | chrome: Terapeak AU 'murano bullicante lighter': no results. Terapeak AU 'murano glass table lighter': 4 rows $58-162.",
+ "needs_chrome": false,
  "chrome_hint": "eBay AU sold + Terapeak: 'murano sommerso ashtray', 'murano bullicante ashtray', 'murano bullicante lighter aventurine', 'murano glass rose aventurine leaves'; also LiveAuctioneers/Invaluable sold: 'Murano sommerso geode ashtray', 'Barovier bullicante ashtray'. Price each piece alone, since local comps are multi-piece lots only.",
- "viewing_check": "Check bases of the sommerso ashtray, bullicante ashtray and lighter for paper labels, acid stamps or polished pontil marks (Seguso, Barovier, Cenedese would lift value); check lighter works and brass fitting; check rims for chips and roses for broken leaves.",
- "rate_note": "All database prices already in AUD; no conversion applied."
+ "viewing_check": "Look for acid marks or foil label traces on the lighter and ashtrays.",
+ "rate_note": "All database prices already in AUD; no conversion applied.",
+ "chrome_done": true
 }

@@ -1,7 +1,7 @@
 {
  "cdid": 3140132,
  "lot": 429,
- "identification": "Five pieces of green depression-style glass: lidded rectangular butter dish, lidded footed compote, lemon reamer (juicer), round faceted bowl and small dish. UV photos show the reamer and round bowl glowing strongly, so uranium glass; butter dish, compote and small dish not UV tested. Maker and pattern not identified; butter dish and compote look like common 1930s to 1950s pressed glass, possibly Australian or US made.",
+ "identification": "Green Depression glass group: uranium glass lemon reamer and lidded butter dish (UV glow), small bowls and dishes.",
  "entries": [
   {
    "kind": "SOLD",
@@ -233,11 +233,24 @@
    "url": "https://armitage.bidsonline.com.au/catalogue_detail.aspx?cdid=2947772&chid=28012&category=ALL&style=group",
    "same_item": "category guide",
    "note": "Quantity of depression green glass. Local room only. Database record, no web page opened. AUD as printed in database, rate 1.0."
+  },
+  {
+   "kind": "SOLD",
+   "price": 57.24,
+   "currency": "AUD",
+   "aud_price": 57.24,
+   "date": "2026-04-19",
+   "venue": "eBay AU",
+   "url": "https://www.ebay.com.au/itm/267636759472",
+   "same_item": "category guide",
+   "note": "Carnival and uranium glass bundle",
+   "via": "chrome"
   }
  ],
- "searches_tried": "pipeline/comps.py: 'uranium glass reamer'; 'depression green glass'; 'vaseline glass'. work/comps.py: 'uranium glass'. Results are mostly lots of 3 to 17 pieces, so no single-piece comp for a reamer or lidded butter dish.",
- "needs_chrome": true,
+ "searches_tried": "pipeline/comps.py: 'uranium glass reamer'; 'depression green glass'; 'vaseline glass'. work/comps.py: 'uranium glass'. Results are mostly lots of 3 to 17 pieces, so no single-piece comp for a reamer or lidded butter dish. | chrome: see lot 5 searches | chrome: see lot 5 searches",
+ "needs_chrome": false,
  "chrome_hint": "eBay AU sold + Terapeak: 'green depression glass butter dish lidded' ; 'uranium glass lemon reamer' ; 'green depression glass footed lidded compote' ; 'vaseline glass juicer reamer sold'. Also eBay AU sold 'green depression glass lot' (5 to 8 pieces). Check Jeannette / Federal / Crown Crystal pattern names once the butter dish is identified. Check LiveAuctioneers/Invaluable for 'uranium glass reamer'.",
  "viewing_check": "Take a UV torch to the butter dish, compote and small dish (only reamer and bowl confirmed). Check lids for chips and cracks, look at the reamer rim and spout for chips, and look for a maker mark or pattern name on the bases. Photograph the butter dish pattern and the base of the compote.",
- "rate_note": "All database prices already in AUD, rate 1.0. Prices are hammer excluding buyer's premium."
+ "rate_note": "All database prices already in AUD, rate 1.0. Prices are hammer excluding buyer's premium.",
+ "chrome_done": true
 }

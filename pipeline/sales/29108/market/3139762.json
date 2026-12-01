@@ -1,7 +1,7 @@
 {
  "cdid": 3139762,
  "lot": 59,
- "identification": "Rustic bowl hollowed into a bark-on log, colour consistent with huon pine, unsigned, with a crack and flaking bark. No maker or specimen-wood label seen in the single photo. Timber species unverified.",
+ "identification": "Rustic bowl hollowed into a split bark-on log, 36 cm long, timber colour consistent with Huon pine (unverified), unsigned, with a crack and flaking bark",
  "entries": [
   {
    "kind": "SOLD",
@@ -134,11 +134,48 @@
    "url": "https://auctions.leski.com.au/auctions/print-realized-prices/id/509",
    "same_item": "category guide",
    "note": "Birdseye huon pine burl fruit bowl; premium figure, far better than this lot. Database record only, page not opened. AUD, rate 1."
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$29.31",
+   "currency": "AUD",
+   "aud_price": 29,
+   "date": "2025-06-08",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/116625095332",
+   "same_item": "close",
+   "note": "vintage turned Tasmanian Huon pine bowl, auction",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$28.61",
+   "currency": "AUD",
+   "aud_price": 29,
+   "date": "2025",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/115812544738",
+   "same_item": "close",
+   "note": "vintage Huon pine crafted bowl/container",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$47.64",
+   "currency": "AUD",
+   "aud_price": 48,
+   "date": "2025",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/117477601318",
+   "same_item": "category guide",
+   "note": "three turned Huon pine pieces",
+   "via": "chrome"
   }
  ],
- "searches_tried": "pipeline/comps.py: 'huon pine bowl', 'huon pine', 'carved log bowl' (no hits), 'huon pine woodcraft' (no hits); work/comps.py: 'huon pine bowl' (Gowans/Armitage only, no resale comps).",
- "needs_chrome": true,
+ "searches_tried": "pipeline/comps.py: 'huon pine bowl', 'huon pine', 'carved log bowl' (no hits), 'huon pine woodcraft' (no hits); work/comps.py: 'huon pine bowl' (Gowans/Armitage only, no resale comps). | chrome: Terapeak AU 'huon pine bowl' 3 yrs: 50 rows, mostly $18-48.",
+ "needs_chrome": false,
  "chrome_hint": "eBay AU sold/Terapeak: 'huon pine bowl' ; 'huon pine log bowl bark' ; 'Tasmanian huon pine rustic bowl'; 'huon pine carved bowl natural edge'. Also Leski, Theodore Bruce and Lawsons results for 'huon pine bowl', and Etsy/Gumtree asking prices for bark-on huon pine log bowls. Need rustic unsigned examples, not burl or signed turned bowls.",
  "viewing_check": "Smell and cut-face grain for true huon pine (strong sweet scent, fine even grain); check the crack for length and whether it runs through; look under the base for a maker's mark, label or signature; check flaking bark and any borer.",
- "rate_note": "All AUD, rate 1."
+ "rate_note": "All AUD, rate 1.",
+ "chrome_done": true
 }

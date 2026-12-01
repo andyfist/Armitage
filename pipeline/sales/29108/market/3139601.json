@@ -1,7 +1,7 @@
 {
  "cdid": 3139601,
  "lot": 26,
- "identification": "Martin Boyd (Sydney, Australia) pottery: one pale celadon handled ramekin with brown interior, incised Martin Boyd on base (heavy crazing, stain), plus four smaller black-exterior handled ramekins with yellow, blue, pink, pale blue interiors, unmarked in photos (likely same maker, unconfirmed).",
+ "identification": "Five 1950s Australian handled ramekins: one pale celadon-type with incised base (Martin Boyd per catalogue) and four black-exterior harlequin-lined ramekins (yellow, blue, pink, blue) in Martin Boyd style",
  "entries": [
   {
    "kind": "SOLD",
@@ -134,10 +134,47 @@
    "url": "https://armitage.bidsonline.com.au/catalogue_detail.aspx?cdid=2654372&chid=25742&category=ALL&style=group",
    "same_item": "close",
    "note": "Set of 6 signed ramekins with underplates. Paid locally, not resale; better matched set. Database record only (comps.py), page not opened; AUD assumed, no conversion (rate 1.0). Hammer, premium extra."
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$117.96",
+   "currency": "AUD",
+   "aud_price": 117.96,
+   "date": "2025-06-30",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/127035834107",
+   "same_item": "close",
+   "note": "set of 6 black/harlequin Martin Boyd ramekins",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$44.91",
+   "currency": "AUD",
+   "aud_price": 44.91,
+   "date": "2024-05-27",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/116190523217",
+   "same_item": "close",
+   "note": "6 signed Boyd ramekins",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$21.60",
+   "currency": "AUD",
+   "aud_price": 21.6,
+   "date": "2025-08-11",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/116718591736",
+   "same_item": "close",
+   "note": "3 Boyd ramekins, auction",
+   "via": "chrome"
   }
  ],
- "searches_tried": "pipeline comps.py: 'martin boyd'; 'martin boyd ramekin'; 'boyd pottery'. work comps.py: 'martin boyd'. No eBay or web sold data. Ramekin sets sold at Leski $80 to $280 for matched signed sets; mixed or unmarked $20 to $100.",
- "needs_chrome": true,
+ "searches_tried": "pipeline comps.py: 'martin boyd'; 'martin boyd ramekin'; 'boyd pottery'. work comps.py: 'martin boyd'. No eBay or web sold data. Ramekin sets sold at Leski $80 to $280 for matched signed sets; mixed or unmarked $20 to $100. | chrome: Terapeak AU 'martin boyd ramekin' (50 rows A$19-118) | chrome: Terapeak AU 'martin boyd ramekin' (50 rows A$19-118)",
+ "needs_chrome": false,
  "chrome_hint": "eBay Australia sold: 'Martin Boyd ramekin' and 'Martin Boyd pottery black handled ramekins'; Terapeak same; Leski Auctions and Theodore Bruce realised prices 'Martin Boyd ramekin'; LiveAuctioneers/Invaluable 'Martin Boyd pottery'; Etsy/Ruby Lane asking for black exterior coloured interior ramekins.",
- "viewing_check": "Turn over the four small black ramekins and check each base for an incised Martin Boyd signature or other mark (Guy Boyd, Diana etc). Check crazing and chips on the signed one."
+ "viewing_check": "none",
+ "chrome_done": true
 }

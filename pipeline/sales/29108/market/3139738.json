@@ -1,23 +1,34 @@
 {
  "cdid": 3139738,
  "lot": 631,
- "identification": "Large unbranded cat exercise wheel (wood-look laminated board frame, carpeted track, stand base), the generic imported flat-pack style sold online as a cat treadmill. No maker visible in photo.",
+ "identification": "Unbranded cat exercise running wheel, MDF with carpet track, 105 cm.",
  "entries": [
   {
    "kind": "SOLD",
-   "price": "$70",
+   "price": 111.95,
    "currency": "AUD",
-   "aud_price": 70,
-   "date": "2026-08-03",
-   "venue": "Gowans Auctions, Hobart (paid locally)",
-   "url": "Gowans lot id 428343, 'PET EXERCISE WHEEL' (database record, no link)",
-   "same_item": "close",
-   "note": "Database title only, no photos or detail seen, so it may be a small-animal or cat wheel; paid locally, shows what we might pay, not a resale price. Not a page opened."
+   "aud_price": 111.95,
+   "date": "2026-11-24",
+   "venue": "eBay AU",
+   "url": "https://www.ebay.com.au/itm/398055886058",
+   "same_item": "category guide",
+   "note": "i.Pet wooden cat exercise wheel 91cm (new)",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": 163.55,
+   "currency": "AUD",
+   "aud_price": 163.55,
+   "date": "2026-10-04",
+   "venue": "eBay AU",
+   "url": "https://www.ebay.com.au/itm/336390413390",
+   "same_item": "category guide",
+   "note": "Uimoso 120cm wooden cat wheel (new)",
+   "via": "chrome"
   }
  ],
- "searches_tried": "pipeline/comps.py: 'cat exercise wheel' (no hits), 'cat wheel' (only unrelated wheel/toy lots), 'pet cat tree' (unrelated), 'pet wheel', 'hamster wheel' (no relevant hits); work/comps.py same terms: no resale comps. No same-item or close SOLD, UNSOLD or ASKING entries in the databases. Hit: Gowans 'PET EXERCISE WHEEL' $70 on 2026-08-03 from 'pet wheel'.",
- "needs_chrome": true,
- "chrome_hint": "eBay AU sold listings (Terapeak): 'cat exercise wheel', 'cat treadmill wheel wooden', 'cat running wheel large'; Gumtree AU sold/live: 'cat exercise wheel'; also new retail price in AU: Amazon AU, Kmart, Catit/Pet Circle 'cat exercise wheel' (ASKING, new retail). Compare diameter and carpeted-track build.",
- "viewing_check": "Measure the outer diameter (listing says H-105) and check for any brand label or box on the stand, check the carpet track for wear or cat hair and that the wheel spins freely and the frame screws are all present.",
- "rate_note": "AUD price, no conversion."
+ "searches_tried": " | chrome: Terapeak AU cat exercise wheel | chrome: Terapeak AU cat exercise wheel",
+ "needs_chrome": false,
+ "chrome_done": true
 }

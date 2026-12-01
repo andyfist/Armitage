@@ -1,7 +1,7 @@
 {
  "cdid": 3139863,
  "lot": 160,
- "identification": "Two large white oval ceramic platters (modern restaurant ware) plus a tray of mid-century Danish style reeded-handle cutlery with a large number of pieces incl serving pieces. Spoon bowls show a coppery/pinkish tone in photo 3, which points to worn silver plate, not silver. No marks legible.",
+ "identification": "Tray of mid-century Danish-style cutlery with textured (diamond/twist cut) tapering handles: dinner and dessert forks, knives with black-tipped blades, soup and dessert spoons, serving ladle and spoons, cake fork; spoon bowls show copper through worn plating, so silver plate. Plus two large modern white oval ceramic platters.",
  "entries": [
   {
    "kind": "SOLD",
@@ -57,11 +57,24 @@
    "url": "https://www.ebay.com.au/itm/127561713941",
    "same_item": "category guide",
    "note": "Large oval platters (Indian Tree), cheap end for oversized platters. Not same maker. Database hit, page not opened."
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$363.35",
+   "currency": "AUD",
+   "aud_price": 363,
+   "date": "2025",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/317476838708",
+   "same_item": "category guide",
+   "note": "6-person Danish silver plate 'Capri' set by Kr. J. Andersen; pattern looks similar in style but not confirmed as ours",
+   "via": "chrome"
   }
  ],
- "searches_tried": "pipeline comps.py: 'danish cutlery', 'reeded cutlery', 'silver cutlery service', 'ceramic platter', 'danish silver plate', 'cutlery canteen'; work comps.py: 'danish cutlery', 'cutlery'. No same-item resale comps found; only Armitage/Gowans cost guides.",
- "needs_chrome": true,
+ "searches_tried": "pipeline comps.py: 'danish cutlery', 'reeded cutlery', 'silver cutlery service', 'ceramic platter', 'danish silver plate', 'cutlery canteen'; work comps.py: 'danish cutlery', 'cutlery'. No same-item resale comps found; only Armitage/Gowans cost guides. | chrome: Terapeak AU 'danish cutlery set silver plate mid century': 1 row $363 (Capri). Terapeak AU 'danish capri cutlery': same single row.",
+ "needs_chrome": false,
  "chrome_hint": "eBay AU sold + Terapeak: 'danish cutlery reeded silver plate' , 'mid century danish cutlery set stainless' , 'Gense Focus de Luxe cutlery' , 'Dansk reeded cutlery set' ; also 'Danish 830 silver cutlery set sold' to compare silver values. Check LiveAuctioneers/Invaluable for 'Danish silver plate reeded cutlery'. Platters: eBay sold 'large white oval platter restaurant ware swirl'.",
- "viewing_check": "Turn over a knife, fork and spoon and photograph the backs: any hallmark (830S, 925S, 'Sterling', three towers, EPNS, A1, 'Stainless', maker name such as Frigast, Cohr, Georg Jensen, Gense). Magnet test on knife handles and a note of whether copper shows on the spoon bowls (plate). If marked silver, count pieces and weigh.",
- "rate_note": "All entries AUD, no conversion."
+ "viewing_check": "Read the back of a fork handle for a maker and pattern (Kr. J. Andersen, Frigast, Gense) and count the pieces; check plating wear.",
+ "rate_note": "All entries AUD, no conversion.",
+ "chrome_done": true
 }

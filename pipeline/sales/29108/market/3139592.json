@@ -1,7 +1,7 @@
 {
  "cdid": 3139592,
  "lot": 17,
- "identification": "Ten unsigned glass paperweights: two small and one large millefiori, aquarium fish and turtle, controlled bubble, flower, star shape. Souvenir and Murano-style production; no maker marks seen. Photo only checked.",
+ "identification": "Ten unsigned glass paperweights: millefiori (two small, one larger), aquarium fish, turtle, controlled bubble, flower, blue swirl, pink star-shaped glass piece; souvenir and Murano-style production",
  "entries": [
   {
    "kind": "SOLD",
@@ -112,11 +112,36 @@
    "url": "https://www.noble.com.au/auctions/lot/?id=300229",
    "same_item": "category guide",
    "note": "French Baccarat close-packed millefiori paperweight, mid 20th C, very fine; better maker, over 10 years old, only a category guide. Hammer, buyer's premium not included; database record, no web page opened. Hammer, paid locally (not a resale price); database record, no web page opened; no rate needed (AUD)."
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$88.18",
+   "currency": "AUD",
+   "aud_price": 88,
+   "date": "2025",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/158211473461",
+   "same_item": "category guide",
+   "note": "8 Murano-attributed glass egg paperweights",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$30.44",
+   "currency": "AUD",
+   "aud_price": 30,
+   "date": "2025",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/167017010966",
+   "same_item": "close",
+   "note": "4 small art glass paperweights",
+   "via": "chrome"
   }
  ],
- "searches_tried": "pipeline/comps.py: paperweight; millefiori paperweight; murano paperweight glass; art glass paperweights. work/comps.py: paperweight. No competitive-auction resale comps held beyond one 2015 Noble Baccarat lot. Local Gowans/Armitage hits for mixed paperweight lots mostly $25 to $90.",
- "needs_chrome": true,
+ "searches_tried": "pipeline/comps.py: paperweight; millefiori paperweight; murano paperweight glass; art glass paperweights. work/comps.py: paperweight. No competitive-auction resale comps held beyond one 2015 Noble Baccarat lot. Local Gowans/Armitage hits for mixed paperweight lots mostly $25 to $90. | chrome: Terapeak AU 'glass paperweight lot' 3 yrs: 50 rows, small lots $30-89.",
+ "needs_chrome": false,
  "chrome_hint": "eBay AU sold: 'job lot glass paperweights' and 'millefiori paperweight lot'; 'murano aquarium fish paperweight'; 'art glass paperweight turtle fish'. Terapeak 90 days for the same. Also LiveAuctioneers and Invaluable results: 'paperweight collection lot unsigned'. Check base for any maker signature or label (Caithness, Selkirk, Whitefriars, Langham, Stephen Morris, Richard Clements) which would lift value.",
- "viewing_check": "Turn each paperweight over: look for a signature, etched mark, label or date on the base (Caithness, Selkirk, Langham, Baccarat, Murano labels), and check for chips or scratches on the domes. Confirm the large aquarium one is not a signed studio piece.",
- "rate_note": "All prices AUD; no conversion."
+ "viewing_check": "Turn them over for signature canes or etched names.",
+ "rate_note": "All prices AUD; no conversion.",
+ "chrome_done": true
 }

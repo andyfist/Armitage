@@ -1,7 +1,7 @@
 {
  "cdid": 3139558,
  "lot": 504,
- "identification": "Mixed boxes of English bone china trios and cups (rose patterns), Black & White Scotch Whisky (Buchanan's) black pub jug, Country Collection resin rabbit figure, blue gown lady figurine, pink Vieillard-style spill vase, hand painted gilt ewer, milk glass gilt dish, blue and white spoons. Generic mixed china and figurines.",
+ "identification": "Two boxes: English bone china rose trios and cups, Black & White Scotch Whisky (Buchanan's) black pub jug, Country Collection resin rabbit figure, blue gown lady figurine, pink Vieillard-style spill vase, hand-painted ewer, milk glass gilt-rim platter, blue and white spoons, purple ceramic pot",
  "entries": [
   {
    "kind": "SOLD",
@@ -57,11 +57,72 @@
    "url": "https://www.ebay.com.au/itm/116378102381",
    "same_item": "category guide",
    "note": "Two boxes of mixed vintage china and glass (Bunnykins, miniature tea sets, novelties). Different lot, only a guide to mixed-box china. Database record only, page not opened."
+  },
+  {
+   "kind": "SOLD",
+   "price": 38.08,
+   "currency": "AUD",
+   "aud_price": 38.08,
+   "date": "2024-02-22",
+   "venue": "eBay AU",
+   "url": "https://www.ebay.com.au/itm/116062525237",
+   "same_item": "yes",
+   "note": "Buchanan's Black & White jug",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": 34.99,
+   "currency": "AUD",
+   "aud_price": 34.99,
+   "date": "2024-07-24",
+   "venue": "eBay AU",
+   "url": "https://www.ebay.com.au/itm/116133818053",
+   "same_item": "yes",
+   "note": "same",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": 57.74,
+   "currency": "AUD",
+   "aud_price": 57.74,
+   "date": "2024-12-08",
+   "venue": "eBay AU",
+   "url": "https://www.ebay.com.au/itm/116371971591",
+   "same_item": "close",
+   "note": "Black & White water jug",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": 31.27,
+   "currency": "AUD",
+   "aud_price": 31.27,
+   "date": "2026-07-04",
+   "venue": "eBay AU",
+   "url": "https://www.ebay.com.au/itm/117191307406",
+   "same_item": "close",
+   "note": "Black and White whisky jug",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": 35.09,
+   "currency": "AUD",
+   "aud_price": 35.09,
+   "date": "2025-03-28",
+   "venue": "eBay AU",
+   "url": "https://www.ebay.com.au/itm/125980710098",
+   "same_item": "close",
+   "note": "Buchanans jug 16cm",
+   "via": "chrome"
   }
  ],
- "searches_tried": "pipeline/comps.py: Buchanan's jug; Black White Scotch whisky jug; Nippon (only unrelated Gowans/Noble hits plus the Terapeak mixed-box china comps). work/comps.py: Buchanan whisky jug (none). Item is generic mixed china, stopped early.",
- "needs_chrome": true,
+ "searches_tried": "pipeline/comps.py: Buchanan's jug; Black White Scotch whisky jug; Nippon (only unrelated Gowans/Noble hits plus the Terapeak mixed-box china comps). work/comps.py: Buchanan whisky jug (none). Item is generic mixed china, stopped early. | chrome: Terapeak AU sold 3y: black & white scotch whisky jug (50)",
+ "needs_chrome": false,
  "chrome_hint": "eBay AU sold: 'Black & White Scotch Whisky Buchanan's pub jug water jug'; eBay AU sold: 'Country Collection rabbit figurine'; eBay AU sold: 'bone china trio set rose' (check for named makers on trio backstamps, e.g. Paragon, Royal Albert, Aynsley, Shelley); eBay AU sold: 'Victorian style pink gilt spill vase'. Terapeak for the same. Low expected value, only worth it if a trio backstamp is a good maker.",
  "viewing_check": "Turn over the trios and cups and read the backstamps (Shelley, Paragon, Royal Albert, Aynsley would lift the value); check for chips, cracks and gilt wear on the pink spill vase and milk glass dish.",
- "rate_note": "All local database prices are AUD, no conversion."
+ "rate_note": "All local database prices are AUD, no conversion.",
+ "chrome_done": true
 }

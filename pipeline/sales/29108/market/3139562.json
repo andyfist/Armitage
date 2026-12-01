@@ -1,7 +1,7 @@
 {
  "cdid": 3139562,
  "lot": 508,
- "identification": "Mixed vintage alcohol and bric-a-brac lot. Bell's 'Specially Selected' ceramic bell decanter (plain, not commemorative), Penfolds Grandfather Port 750ml (1980s label), Benedictine 'La Bouteille du Couple' twin bottle, plus novelty ceramic decanters (tiki, boot, Munchen flask, Delft jug), violin liqueur bottle, twin oil/vinegar bottle, brass vases, crate, key hook, The Club paperback, clock. Each alcohol item is individually low value.",
+ "identification": "Mixed bar lot: Penfolds Grandfather Rare Tawny Port (appears full, older label), Bell's Old Brown Wade bell decanter (appears sealed), Benedictine twin-neck bottle (contents unclear), Spanish/Portuguese ceramic decanters, tiki-style ceramic decanter, black ceramic jug, plus non-bar items: brass candlesticks, iron key wall hook, pewter mug, wooden tea crate, 'Club' magazine, canvas wallet, frame/clock.",
  "rate_note": "All prices already AUD in the database; no conversion used.",
  "entries": [
   {
@@ -135,10 +135,59 @@
    "url": "https://armitage.bidsonline.com.au/catalogue_detail.aspx?cdid=2995893&chid=28327&category=ALL&style=group",
    "same_item": "category guide",
    "note": "Single vintage DOM Benedictine bottle. PAID LOCALLY, not resale. Database record only (comps.py), page not opened."
+  },
+  {
+   "kind": "SOLD",
+   "price": 128.97,
+   "currency": "AUD",
+   "aud_price": 128.97,
+   "date": "2026-09-21",
+   "venue": "eBay AU",
+   "url": "https://www.ebay.com.au/itm/358402275504",
+   "same_item": "close",
+   "note": "Penfolds Grandfather Rare Tawny 750ml (current-style label?). Condition filter was on.",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": 140.12,
+   "currency": "AUD",
+   "aud_price": 140.12,
+   "date": "2026-01-26",
+   "venue": "eBay AU",
+   "url": "https://www.ebay.com.au/itm/186464692423",
+   "same_item": "close",
+   "note": "Grandfather 20yo Rare Tawny",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": 85.83,
+   "currency": "AUD",
+   "aud_price": 85.83,
+   "date": "2025-12-04",
+   "venue": "eBay AU",
+   "url": "https://www.ebay.com.au/itm/357980568479",
+   "same_item": "close",
+   "note": "Penfolds Grandfather Port 750ml gift",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": 14,
+   "currency": "GBP",
+   "aud_price": 28,
+   "date": "2023-12-05",
+   "venue": "whisky.auction (UK)",
+   "url": "https://whisky.auction/auctions/lot/173487/bell-s-old-brown-decanter",
+   "same_item": "close",
+   "note": "Bell's Old Brown decanter 75cl 1980s, \u00a314",
+   "via": "chrome"
   }
  ],
- "searches_tried": "pipeline comps.py: Bell's Scotch decanter; Benedictine Bouteille du Couple (no hits); Penfolds Grandfather Port; ceramic whisky decanter; Benedictine bottle; Bell's decanter; Wade Bell's; novelty ceramic decanter vintage (no hits). work comps.py: Benedictine decanter (no hits).",
- "needs_chrome": true,
+ "searches_tried": "pipeline comps.py: Bell's Scotch decanter; Benedictine Bouteille du Couple (no hits); Penfolds Grandfather Port; ceramic whisky decanter; Benedictine bottle; Bell's decanter; Wade Bell's; novelty ceramic decanter vintage (no hits). work comps.py: Benedictine decanter (no hits). | chrome: Terapeak AU penfolds grandfather port (filter on) ; Web: australianwhiskyauctions Bell's decanter sold | chrome: Terapeak AU penfolds grandfather port (filter on) ; Web: australianwhiskyauctions Bell's decanter sold",
+ "needs_chrome": false,
  "chrome_hint": "eBay AU sold + Terapeak: \"Bell's Specially Selected decanter bell\" ; \"Benedictine La Bouteille du Couple twin bottle\" ; \"Penfolds Grandfather Port 750ml\" (no box, 1980s); \"Wade Bell's Old Scotch Whisky bell decanter\"; \"Munchen ceramic flask decanter\"; \"tiki ceramic decanter\". Also Australian Whisky Auctions and Lawsons sold results for Bell's bell decanter and DOM Benedictine.",
- "viewing_check": "Check fill levels and seals on Bell's, Penfolds and Benedictine; Bell's base mark and label (Wade, size in ml, any date/commemorative text); Penfolds label wording and ml marking; Benedictine twin bottle intact with seals and not chipped; any cracks or crazing on ceramics."
+ "viewing_check": "Port fill level and seal; is Benedictine twin bottle full?",
+ "chrome_done": true
 }

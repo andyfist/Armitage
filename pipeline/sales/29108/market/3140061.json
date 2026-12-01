@@ -1,7 +1,7 @@
 {
  "cdid": 3140061,
  "lot": 358,
- "identification": "Mixed box: nine 1920s Australian General Electric Co Ltd pin-up style advertising calendars, spelter Art Nouveau bust on wood base, silver plated three-trumpet branch epergne, plated bowl, box and tray, Jasperware-style green vases, copper Art Nouveau drawer handles and plaque, celluloid mirror, Prof. Raimon powder jar, porcelain inkwell, Golden Light devotional book.",
+ "identification": "Mixed box: about nine 1920s Australian General Electric Co Ltd advertising calendars with moonlit lady prints (calendar pads attached), small Art Nouveau spelter bust of a woman on a turned ebonised base, silver plated three-trumpet branch epergne, plated pot, plated round trinket box, embossed plated tray, Art Nouveau cast copper drawer handles and backplates, ceramic inkwell with painted stopper, celluloid hand mirror and brush with monogram, Prof. Raimon powder jar, red leather jewel box, tiled tin, and a 'Golden Light' gilt leather devotional book with chromolitho panel",
  "entries": [
   {
    "kind": "SOLD",
@@ -90,10 +90,35 @@
    "url": "https://armitage.bidsonline.com.au/catalogue_detail.aspx?cdid=2671035&chid=26381&category=ALL&style=group",
    "same_item": "category guide",
    "note": "Plated kangaroo table epergne with cranberry glass. Paid locally: what we might pay, NOT a resale price. Local database record, not opened online."
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$188.14",
+   "currency": "AUD",
+   "aud_price": 188,
+   "date": "2026",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/198796031971",
+   "same_item": "category guide",
+   "note": "pair of gilt spelter Art Nouveau busts (Joan of Arc and St Genevieve); ours is one smaller bust",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$31.83",
+   "currency": "AUD",
+   "aud_price": 32,
+   "date": "2026-06-09",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/358627210818",
+   "same_item": "category guide",
+   "note": "1926 AJC racing calendar; only shows 1920s Australian calendars have modest demand",
+   "via": "chrome"
   }
  ],
- "searches_tried": "pipeline/comps.py: 'Australian General Electric calendar' (none), 'epergne Art Nouveau' (1 eBay hit), 'Art Nouveau spelter bust' (none), 'advertising calendar', 'pin-up calendar', 'silver plated epergne', 'Jasperware', 'bronze bust lady'. work/comps.py 'General Electric calendar' (none). No direct comp for the AGE calendars or the bust.",
- "needs_chrome": true,
+ "searches_tried": "pipeline/comps.py: 'Australian General Electric calendar' (none), 'epergne Art Nouveau' (1 eBay hit), 'Art Nouveau spelter bust' (none), 'advertising calendar', 'pin-up calendar', 'silver plated epergne', 'Jasperware', 'bronze bust lady'. work/comps.py 'General Electric calendar' (none). No direct comp for the AGE calendars or the bust. | chrome: Terapeak AU 'australian general electric calendar': no results. Terapeak AU '1920s advertising calendar lady': no results. Terapeak AU '1920s calendar australian' (filter on: Used): 2 rows, unrelated $18-32. Terapeak AU 'art nouveau spelter bust' (filter on: Used): 1 row $188 pair.",
+ "needs_chrome": false,
  "chrome_hint": "eBay AU sold: 'Australian General Electric calendar 1920s', 'AGE Co Ltd advertising calendar lady print', 'Art Nouveau spelter bust lady wood base', 'silver plated epergne three trumpet branch'. Terapeak for the calendars. Leski, Theodore Bruce, Mossgreen/Lawsons results for 'advertising calendar 1920s Australian'. LiveAuctioneers/Invaluable for the bust: 'Art Nouveau bust lady spelter turned base'.",
- "viewing_check": "Check the AGE calendar years, condition and completeness (nine of them, any with full month pads or tears), the bust for a maker's signature or foundry mark and whether it is spelter or bronze, and plate wear or marks on the epergne."
+ "viewing_check": "Count the calendars, note years and whether each pad is complete and the prints unfaded. Photograph them for a price check before bidding.",
+ "chrome_done": true
 }

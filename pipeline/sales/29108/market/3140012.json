@@ -1,7 +1,7 @@
 {
  "cdid": 3140012,
  "lot": 309,
- "identification": "Mixed decorative china lot: boxed set of 6 blue-floral coffee cans and saucers (Royal Doulton Mosaic type), 8 or so Arzberg white coffee cans and saucers, Royal Albert Old Country Roses chintz sandwich tray, small rectangular lidded porcelain box with bird and butterfly decoration that looks like Herend Rothschild Bird (backstamp not visible, attribution unconfirmed), Wedgwood Clementine-style lidded pot, marbled Rosenthal-style vase, posy box and bell. Photo checked via contact sheet only.",
+ "identification": "Mixed china: boxed set of six blue-floral coffee cans and saucers (Royal Doulton type), about ten Arzberg-style white coffee cans with saucers, Royal Albert Old Country Roses chintz sandwich tray, small rectangular lidded box and a small round lidded pot both painted in the Herend Rothschild Bird pattern (backstamps not shown), Wedgwood-style blue floral lidded pot, pearlised modern vase, porcelain violets posy box and a bell",
  "entries": [
   {
    "kind": "SOLD",
@@ -79,11 +79,72 @@
    "url": "gowans lot id 444160",
    "same_item": "category guide",
    "note": "PAID LOCALLY, not resale: OCR trio, coffee cups, demitasse, jug and one other. Shows cost only."
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$40.65",
+   "currency": "AUD",
+   "aud_price": 41,
+   "date": "2026-11-01",
+   "venue": "eBay US (Terapeak, shown in AUD)",
+   "url": "https://www.ebay.com/itm/206651116111",
+   "same_item": "close",
+   "note": "Herend Rothschild Bird rectangular trinket box, auction 3 bids",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$81.30",
+   "currency": "AUD",
+   "aud_price": 81,
+   "date": "2025",
+   "venue": "eBay US (Terapeak, shown in AUD)",
+   "url": "https://www.ebay.com/itm/257708549436",
+   "same_item": "close",
+   "note": "Herend Rothschild Bird rectangular box 7876",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$24.09",
+   "currency": "AUD",
+   "aud_price": 24,
+   "date": "2025",
+   "venue": "eBay US (Terapeak, shown in AUD)",
+   "url": "https://www.ebay.com/itm/166472940580",
+   "same_item": "close",
+   "note": "Herend Rothschild rectangular box 7876, 3 x 2 in",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$39.14",
+   "currency": "AUD",
+   "aud_price": 39,
+   "date": "2024-12-28",
+   "venue": "eBay US (Terapeak, shown in AUD)",
+   "url": "https://www.ebay.com/itm/196737310684",
+   "same_item": "close",
+   "note": "Herend Rothschild Bird lidded trinket box",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$77.78",
+   "currency": "AUD",
+   "aud_price": 78,
+   "date": "2025",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/235794663365",
+   "same_item": "close",
+   "note": "Herend Rothschild Bird bonbonniere",
+   "via": "chrome"
   }
  ],
- "searches_tried": "pipeline/comps.py: herend rothschild (none); herend (1 Leski); herend bird (none); royal albert old country roses (71 local, 1 eBay Terapeak); royal doulton coffee cans (8 local); royal albert chintz tray (none); rosenthal vase (3 local + Leski). work/comps.py: herend rothschild, herend (none relevant). No Rothschild Bird or Arzberg comps held.",
- "needs_chrome": true,
+ "searches_tried": "pipeline/comps.py: herend rothschild (none); herend (1 Leski); herend bird (none); royal albert old country roses (71 local, 1 eBay Terapeak); royal doulton coffee cans (8 local); royal albert chintz tray (none); rosenthal vase (3 local + Leski). work/comps.py: herend rothschild, herend (none relevant). No Rothschild Bird or Arzberg comps held. | chrome: Terapeak AU 'herend rothschild bird box' (filter on: Used): 2 rows $78-85. Terapeak US 'herend rothschild bird rectangular box' (filter on: Used): 11 rows A$24-98.",
+ "needs_chrome": false,
  "chrome_hint": "eBay AU sold + Terapeak: 'Herend Rothschild Bird box lidded' and 'Herend Rothschild trinket box'; 'Royal Albert Old Country Roses sandwich tray' sold; 'Royal Doulton Mosaic coffee cans boxed set'; 'Arzberg coffee cans saucers'. Also Leski, Theodore Bruce, Lawsons realised prices for Herend Rothschild Bird small boxes. Value hinges on Herend: a genuine Rothschild Bird lidded box typically sells in the tens to low hundreds, so confirm the mark first.",
- "viewing_check": "Turn over the lidded bird box and photograph the backstamp (Herend Hungary, Rothschild Bird pattern number 1xxx/RO, impressed mark) and check for chips or gilt wear. Also check Royal Albert tray backstamp for gilt rim wear, and Doulton set marks.",
- "rate_note": "All prices AUD, no conversion."
+ "viewing_check": "Turn over the small rectangular box and round pot for the blue Herend Hungary backstamp.",
+ "rate_note": "All prices AUD, no conversion.",
+ "chrome_done": true
 }

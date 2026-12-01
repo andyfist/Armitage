@@ -54,13 +54,21 @@ If `pipeline/new_sales.py` is still missing, reply "new-sale check is not on mai
    d. Chrome pack: do this once per run, AFTER steps a to c are done for every new catalogue,
       with all of this run's new catalogues together (Andy wants one combined Chrome prompt,
       not one per catalogue; Friday's and Monday's catalogues each get their own pack):
+      First, for each catalogue, look for book and art lots the title rules missed: read the scan
+      notes (`obs/*.json`) of the lots that are not titled as books or art, and write any lot that
+      is mostly books, or a picture, print or other artwork, into `pipeline/sales/<chid>/parts.json`
+      as `{"A": [book lot numbers], "B": [art lot numbers], "C": [lots with a brand or mark the scan
+      could not read on something that could be valuable]}`. Then
       `python3 pipeline/chrome_brief.py <chid> [<chid> ...]`. It writes the pack folder
-      `pipeline/sales/packs/armitage_<chids>/` (PROMPT.md, index.json, left_out.md, chunks/) and
+      `pipeline/sales/packs/armitage_<chids>/` (PROMPT.md, HELPER.md, index.json, left_out.md, chunks/,
+      tools/run.py; the two .md files come from the templates in `pipeline/pack_tools/`) and
       `armitage_<chids>.zip` next to it, writes `chrome_email.txt` in each sale folder, and prints
       the counts. Every lot that is not left out is in it: Part A books, Part B art, Part C lots
-      the scan flagged as possibly high value (all three on Opus helpers), Part D the rest (Sonnet).
+      the scan flagged as possibly high value or that are already bid up (all three on Opus helpers),
+      Part D the rest (Sonnet). Books and art are done first (Andy, 30 Nov 2026). Rebuild the pack
+      after a bidder scan only if the Chrome run has not started: bid-up lots move to Part C.
       If the `mcp__remote-devices__device_commit_files` tool is available to you, copy PROMPT.md,
-      index.json, left_out.md and the zip (save them under `/mnt/project-files/<pack name>/` first)
+      HELPER.md, index.json, left_out.md and the zip (save them under `/mnt/project-files/<pack name>/` first)
       to `C:\Users\Andy\Documents\claude\<pack name>\` on Andy's PC; if not, the email tells him
       how to get it. Then, for each catalogue, run
       `python3 pipeline/stage.py <chid> chrome_list --note "every lot in the Chrome pack <pack name>" --body pipeline/sales/<chid>/chrome_email.txt`

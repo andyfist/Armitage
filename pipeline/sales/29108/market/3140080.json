@@ -1,7 +1,7 @@
 {
  "cdid": 3140080,
  "lot": 377,
- "identification": "Sanyo orange solid state stereo turntable (1970s, model not legible in photos) with smoked cover, plus pair of Kriesler badged teak veneer box speakers. Photos show Kriesler badges on the speaker grilles. Untested.",
+ "identification": "1970s Sanyo solid state stereo record player in orange with smoked dust cover (model not legible), with a pair of Kriesler badged teak-veneer box speakers",
  "entries": [
   {
    "kind": "SOLD",
@@ -57,11 +57,48 @@
    "url": "gowans lot id 419769",
    "same_item": "category guide",
    "note": "Sanyo CD/cassette player and speakers (database record, AUD so no conversion; paid locally, not a resale price)"
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$94.11",
+   "currency": "AUD",
+   "aud_price": 94,
+   "date": "2025",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/147499702065",
+   "same_item": "close",
+   "note": "pair of Kriesler teak bookshelf speakers",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$58.21",
+   "currency": "AUD",
+   "aud_price": 58,
+   "date": "2026-06-02",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/257187986566",
+   "same_item": "close",
+   "note": "2 vintage Kriesler speakers, working",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$144.63",
+   "currency": "AUD",
+   "aud_price": 145,
+   "date": "2025",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/157412085778",
+   "same_item": "category guide",
+   "note": "Kriesler SS1000 modular system with speakers, works",
+   "via": "chrome"
   }
  ],
- "searches_tried": "pipeline/comps.py: 'sanyo turntable', 'kriesler speakers', 'sanyo', 'kriesler', 'turntable orange', 'record player 1970'; work/comps.py: 'sanyo turntable'. No resale (eBay/competitive auction) comps for this item in the databases; only local Gowans/Armitage hits (cost guide, median about $40-50).",
- "needs_chrome": true,
+ "searches_tried": "pipeline/comps.py: 'sanyo turntable', 'kriesler speakers', 'sanyo', 'kriesler', 'turntable orange', 'record player 1970'; work/comps.py: 'sanyo turntable'. No resale (eBay/competitive auction) comps for this item in the databases; only local Gowans/Armitage hits (cost guide, median about $40-50). | chrome: Terapeak AU 'sanyo orange turntable' (filter on: Used): only styli. Terapeak AU 'kriesler speakers' (filter on: Used): 12 rows, pairs $58-270.",
+ "needs_chrome": false,
  "chrome_hint": "eBay AU sold/Terapeak: 'Sanyo orange turntable' , 'Sanyo turntable 1970s vintage', 'Kriesler speakers pair teak', 'Kriesler box speakers'; also 'Sanyo G-series / TP turntable orange' once the model number is read. Check Australian sold results last 12 months. Also Gumtree/Facebook retro hi-fi asking prices as ASKING only.",
  "viewing_check": "Read the model number on the Sanyo underside or rear plate (and speaker model/impedance on Kriesler labels); check it powers on, platter turns, stylus and cartridge present, cover cracks or scratches, speaker cones and grille condition.",
- "rate_note": "All entries AUD, no conversion."
+ "rate_note": "All entries AUD, no conversion.",
+ "chrome_done": true
 }

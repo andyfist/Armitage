@@ -1,7 +1,7 @@
 {
  "cdid": 3139619,
  "lot": 44,
- "identification": "Four men's fragrances seen in photos: Mercedes-Benz Le Parfum for Men (boxed), Mercedes-Benz Man EDT (unboxed, blue star cap), Guerlain L'Homme Ideal EDT (unboxed, about 100 ml, fill looks high), Scuderia Ferrari Black EDT 125 ml (boxed). That is four, though the title says 5 assorted. Mainstream retail brands, fill levels not verifiable from photos.",
+ "identification": "Five men's fragrances: Mercedes-Benz Man EDT (boxed), Mercedes-Benz Le Parfum for Men (boxed), Mercedes-Benz Man EDT bottle unboxed (blue star cap), Guerlain L'Homme Ideal EDT about 100 ml unboxed (fill looks high), Scuderia Ferrari Black EDT 125 ml boxed",
  "entries": [
   {
    "kind": "SOLD",
@@ -24,10 +24,47 @@
    "url": "https://www.ebay.com.au/itm/154531048439",
    "same_item": "category guide",
    "note": "Lot of about 12 boxed, mostly sealed men's fragrances (Armani etc). Different and larger lot, mostly sealed, so an upper guide only; same listing series sold about $86 to $184 earlier (2024 to 2026). Database record, page not opened."
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$111.17",
+   "currency": "AUD",
+   "aud_price": 111,
+   "date": "2024-06-03",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/235181103105",
+   "same_item": "close",
+   "note": "Guerlain L'Homme Ideal EDT 100 ml, new; ours is unboxed and possibly used",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$126.54",
+   "currency": "AUD",
+   "aud_price": 127,
+   "date": "2025-03-10",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/126676009701",
+   "same_item": "close",
+   "note": "same, new",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$141.57",
+   "currency": "AUD",
+   "aud_price": 142,
+   "date": "2024-11-15",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/155118135105",
+   "same_item": "close",
+   "note": "same, new",
+   "via": "chrome"
   }
  ],
- "searches_tried": "pipeline comps.py: Guerlain L'Homme Ideal; Mercedes-Benz cologne; Ferrari Black cologne; perfume cologne EDT (all no hits); Guerlain; Mercedes; Ferrari; fragrance. work/comps.py: Guerlain cologne (no hits). No same-item comps held locally.",
- "needs_chrome": true,
+ "searches_tried": "pipeline comps.py: Guerlain L'Homme Ideal; Mercedes-Benz cologne; Ferrari Black cologne; perfume cologne EDT (all no hits); Guerlain; Mercedes; Ferrari; fragrance. work/comps.py: Guerlain cologne (no hits). No same-item comps held locally. | chrome: Terapeak AU 'guerlain l'homme ideal edt 100ml' 3 yrs: 18 rows, new 100 ml $111-149.",
+ "needs_chrome": false,
  "chrome_hint": "eBay AU sold: 'Guerlain L'Homme Ideal EDT 100ml' used/opened; 'Mercedes-Benz Man EDT 100ml'; 'Mercedes-Benz Le Parfum for Men 100ml'; 'Scuderia Ferrari Black EDT 125ml'; also 'men's cologne lot' sold (AU sellers, last 90 days) and Terapeak. Note new retail at Chemist Warehouse / Priceline as ASKING only.",
- "viewing_check": "Check fill level of each bottle (full vs partly used), whether boxes are sealed or cellophane intact, batch codes, and confirm the fifth item the title mentions."
+ "viewing_check": "Check each box has a bottle and the fill levels.",
+ "chrome_done": true
 }

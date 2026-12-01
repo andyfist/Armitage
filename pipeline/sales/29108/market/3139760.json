@@ -1,1 +1,57 @@
-{"cdid":3139760,"lot":57,"identification":"Unsigned mid-century style abstract landscape, oil on unframed stretched canvas, black calligraphic forms and a red sun on earthy palette. No artist identified; back not photographed.","entries":[{"kind":"SOLD","price":"380","currency":"AUD","aud_price":380,"date":"2023-11-18","venue":"Leski Auctions, Melbourne sale 604 lot 1349","url":"https://auctions.leski.com.au/auctions/print-realized-prices/id/604","same_item":"category guide","note":"Rosa Garlick signed abstract landscape oil on board; named, signed artist so much stronger than this unsigned canvas. Hammer, premium not included. Database record only, page not opened."},{"kind":"SOLD","price":"50","currency":"AUD","aud_price":50,"date":"2025-10-27","venue":"Gowans (Hobart) id 370349","url":"gowans id 370349","same_item":"category guide","note":"Lou Millin oil on canvas abstract, 3 bids. Paid locally: what we might pay, not a resale price. Database record only."},{"kind":"SOLD","price":"5","currency":"AUD","aud_price":5,"date":"2026-02-01","venue":"Gowans (Hobart) id 387465","url":"gowans id 387465","same_item":"category guide","note":"Large abstract oil on canvas, 1 bid. Paid locally, not a resale price. Database record only."}],"searches_tried":"pipeline/comps.py: 'abstract landscape oil', 'mid-century abstract canvas', 'calligraphic abstract', 'abstract modernist oil', 'red sun abstract'; work/comps.py: 'abstract oil canvas'. No web used.","needs_chrome":true,"chrome_hint":"eBay AU sold + Terapeak: 'mid century abstract oil painting canvas unsigned' and 'vintage abstract landscape oil painting black red sun'; Invaluable/LiveAuctioneers: 'abstract oil on canvas 1960s Australian unsigned'; Google Lens on the photo to try to find the artist; check Deutscher and Hackett / Leski recent results for similar modernist abstracts.","viewing_check":"Turn the canvas over: look for a signature, label, gallery or exhibition sticker, title or date inscription on stretcher or canvas verso, and check the front edges for a signature hidden by the stretcher fold. A named artist would change the value; unsigned stays decorative."}
+{
+ "cdid": 3139760,
+ "lot": 57,
+ "identification": "Unsigned mid-century abstract oil on canvas, unframed, black calligraphic forms with red sun over green-ochre ground, about 51 x 76 cm",
+ "entries": [
+  {
+   "kind": "SOLD",
+   "price": "380",
+   "currency": "AUD",
+   "aud_price": 380,
+   "date": "2023-11-18",
+   "venue": "Leski Auctions, Melbourne sale 604 lot 1349",
+   "url": "https://auctions.leski.com.au/auctions/print-realized-prices/id/604",
+   "same_item": "category guide",
+   "note": "Rosa Garlick signed abstract landscape oil on board; named, signed artist so much stronger than this unsigned canvas. Hammer, premium not included. Database record only, page not opened."
+  },
+  {
+   "kind": "SOLD",
+   "price": "50",
+   "currency": "AUD",
+   "aud_price": 50,
+   "date": "2025-10-27",
+   "venue": "Gowans (Hobart) id 370349",
+   "url": "gowans id 370349",
+   "same_item": "category guide",
+   "note": "Lou Millin oil on canvas abstract, 3 bids. Paid locally: what we might pay, not a resale price. Database record only."
+  },
+  {
+   "kind": "SOLD",
+   "price": "5",
+   "currency": "AUD",
+   "aud_price": 5,
+   "date": "2026-02-01",
+   "venue": "Gowans (Hobart) id 387465",
+   "url": "gowans id 387465",
+   "same_item": "category guide",
+   "note": "Large abstract oil on canvas, 1 bid. Paid locally, not a resale price. Database record only."
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$187.32",
+   "currency": "AUD",
+   "aud_price": 187.32,
+   "date": "2025",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/395244238244",
+   "same_item": "category guide",
+   "note": "Australian mid-century abstract oil on masonite (unrelated artist)",
+   "via": "chrome"
+  }
+ ],
+ "searches_tried": "pipeline/comps.py: 'abstract landscape oil', 'mid-century abstract canvas', 'calligraphic abstract', 'abstract modernist oil', 'red sun abstract'; work/comps.py: 'abstract oil canvas'. No web used. | chrome: Terapeak AU 'mid century abstract oil painting canvas unsigned' (0); 'mid century abstract oil painting australian' (1 row A$187) | chrome: Terapeak AU 'mid century abstract oil painting canvas unsigned' (0); 'mid century abstract oil painting australian' (1 row A$187)",
+ "needs_chrome": false,
+ "chrome_hint": "eBay AU sold + Terapeak: 'mid century abstract oil painting canvas unsigned' and 'vintage abstract landscape oil painting black red sun'; Invaluable/LiveAuctioneers: 'abstract oil on canvas 1960s Australian unsigned'; Google Lens on the photo to try to find the artist; check Deutscher and Hackett / Leski recent results for similar modernist abstracts.",
+ "viewing_check": "Turn it over: stretcher inscriptions, gallery or exhibition labels, artist name.",
+ "chrome_done": true
+}

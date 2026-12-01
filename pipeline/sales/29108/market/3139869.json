@@ -1,7 +1,69 @@
-{"cdid":3139869,"lot":166,"identification":"Box of about 24 common Tasmanian and Launceston local history books (1950s-1990s): J.R. Skemp Tasmania Yesterday and Today (1958), Letters to Anne (MUP 1956), My Birds, Robson Short History of Tasmania, Nyllavert, His Father's Voice, Women Worth Remembering, Launceston Sketchbook and similar. No title whose edition sells for hundreds, so under the book rule the box is a sum of small amounts only.","entries":[
-{"kind":"SOLD","price":"A$100","currency":"AUD","aud_price":100,"date":"2026-09-20","venue":"Gowans Auctions, Hobart","url":"gowans lot id 439175","same_item":"category guide","note":"8 TASMANIAN HISTORY BOOKS. Paid locally: what we might pay, NOT a resale price. Database record only, no page opened. Similar kind of mixed local history lot."},
-{"kind":"SOLD","price":"A$50","currency":"AUD","aud_price":50,"date":"2026-09-20","venue":"Gowans Auctions, Hobart","url":"gowans lot id 439214","same_item":"category guide","note":"10 TASMANIAN HISTORY BOOKS. Paid locally, not a resale price. Database record only. About A$5 a book."},
-{"kind":"SOLD","price":"A$25","currency":"AUD","aud_price":25,"date":"2026-09-20","venue":"Gowans Auctions, Hobart","url":"gowans lot id 439212","same_item":"category guide","note":"7 TASMANIAN HISTORY BOOKS. Paid locally, not a resale price. Database record only. Low end of local range."},
-{"kind":"SOLD","price":"A$14 to A$43","currency":"AUD","aud_price":14,"date":"2026-09-04 to 2026-11-06","venue":"eBay AU (earlier research, carton of modern Tasmanian-interest paperbacks)","url":"https://www.ebay.com.au/itm/278218069362","same_item":"category guide","note":"Database holds several records for a carton of mostly modern Tasmanian paperbacks at A$7 to A$43 (A$43 on 2026-11-06, url https://www.ebay.com.au/itm/389912581540). Not opened by me, database text only; exact sold/asking status not re-verified. Weaker, more modern material than this lot. AUD already, no conversion."}
-],
-"searches_tried":"pipeline/comps.py: 'Skemp Tasmania Yesterday', 'Letters to Anne Skemp', 'Nyllavert', 'Launceston Sketchbook Phillips' (all nil); 'Tasmanian history' (Gowans lots A$25-100, eBay carton A$7-43); 'Skemp' (nil); 'Launceston' (pottery only, irrelevant); 'Tasmania Revisited' (one Gowans book A$30, different title); 'Hodgkinson' (irrelevant). work/comps.py 'Skemp Tasmania' (nil). No web used.","needs_chrome":true,"chrome_hint":"eBay AU sold + Terapeak: 'Skemp Tasmania Yesterday and Today', 'Letters to Anne Skemp 1956', 'Nyllavert Barnes Richards', 'Launceston Sketchbook Arthur Phillips Patsy Adam-Smith', 'Women Worth Remembering Veale', 'Lloyd Robson Short History of Tasmania'; also 'Tasmanian history books lot' sold. Check Trove/AbeBooks only for sanity on Skemp titles. Expect A$5-40 per title.","rate_note":"All prices already AUD, no conversion.","viewing_check":"Mostly nothing: the box is common local history. If checking, look at the Woolpeck... and Tasmanian Place Names/Aboriginal titles and the unreadable green book spines for anything older or scarcer (pre-1950, privately printed, signed, Aboriginal history). For Skemp titles and Letters to Anne, copyright page, jacket condition and any inscription or library marks."}
+{
+ "cdid": 3139869,
+ "lot": 166,
+ "identification": "About 24 Tasmanian and Launceston local history books, mostly softcovers, incl. Skemp Letters to Anne, Tasmania Yesterday and Today, My Birds, Richards Nyllavert",
+ "entries": [
+  {
+   "kind": "SOLD",
+   "price": "A$100",
+   "currency": "AUD",
+   "aud_price": 100,
+   "date": "2026-09-20",
+   "venue": "Gowans Auctions, Hobart",
+   "url": "gowans lot id 439175",
+   "same_item": "category guide",
+   "note": "8 TASMANIAN HISTORY BOOKS. Paid locally: what we might pay, NOT a resale price. Database record only, no page opened. Similar kind of mixed local history lot."
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$50",
+   "currency": "AUD",
+   "aud_price": 50,
+   "date": "2026-09-20",
+   "venue": "Gowans Auctions, Hobart",
+   "url": "gowans lot id 439214",
+   "same_item": "category guide",
+   "note": "10 TASMANIAN HISTORY BOOKS. Paid locally, not a resale price. Database record only. About A$5 a book."
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$25",
+   "currency": "AUD",
+   "aud_price": 25,
+   "date": "2026-09-20",
+   "venue": "Gowans Auctions, Hobart",
+   "url": "gowans lot id 439212",
+   "same_item": "category guide",
+   "note": "7 TASMANIAN HISTORY BOOKS. Paid locally, not a resale price. Database record only. Low end of local range."
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$14 to A$43",
+   "currency": "AUD",
+   "aud_price": 14,
+   "date": "2026-09-04 to 2026-11-06",
+   "venue": "eBay AU (earlier research, carton of modern Tasmanian-interest paperbacks)",
+   "url": "https://www.ebay.com.au/itm/278218069362",
+   "same_item": "category guide",
+   "note": "Database holds several records for a carton of mostly modern Tasmanian paperbacks at A$7 to A$43 (A$43 on 2026-11-06, url https://www.ebay.com.au/itm/389912581540). Not opened by me, database text only; exact sold/asking status not re-verified. Weaker, more modern material than this lot. AUD already, no conversion."
+  },
+  {
+   "kind": "ASKING",
+   "price": "US$51.35",
+   "currency": "USD",
+   "aud_price": 79,
+   "date": "2026-11-30",
+   "venue": "AbeBooks",
+   "url": "https://www.abebooks.com/servlet/SearchResults?tn=nyllavert&an=richards&sortby=1",
+   "same_item": "close",
+   "note": "Nyllavert signed copy, dearest",
+   "via": "chrome"
+  }
+ ],
+ "searches_tried": "pipeline/comps.py: 'Skemp Tasmania Yesterday', 'Letters to Anne Skemp', 'Nyllavert', 'Launceston Sketchbook Phillips' (all nil); 'Tasmanian history' (Gowans lots A$25-100, eBay carton A$7-43); 'Skemp' (nil); 'Launceston' (pottery only, irrelevant); 'Tasmania Revisited' (one Gowans book A$30, different title); 'Hodgkinson' (irrelevant). work/comps.py 'Skemp Tasmania' (nil). No web used. | chrome: AbeBooks dearest: Letters to Anne (US$14-41), Tasmania Yesterday and Today (US$16), Nyllavert (US$51), My Birds (US$34-38) | chrome: None: every readable title is a modern local publication well under $100. | chrome: AbeBooks dearest: Letters to Anne (US$14-41), Tasmania Yesterday and Today (US$16), Nyllavert (US$51), My Birds (US$34-38)",
+ "needs_chrome": false,
+ "chrome_hint": "eBay AU sold + Terapeak: 'Skemp Tasmania Yesterday and Today', 'Letters to Anne Skemp 1956', 'Nyllavert Barnes Richards', 'Launceston Sketchbook Arthur Phillips Patsy Adam-Smith', 'Women Worth Remembering Veale', 'Lloyd Robson Short History of Tasmania'; also 'Tasmanian history books lot' sold. Check Trove/AbeBooks only for sanity on Skemp titles. Expect A$5-40 per title.",
+ "rate_note": "All prices already AUD, no conversion.",
+ "viewing_check": "none",
+ "chrome_done": true
+}

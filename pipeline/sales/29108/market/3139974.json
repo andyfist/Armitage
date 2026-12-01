@@ -1,7 +1,7 @@
 {
  "cdid": 3139974,
  "lot": 271,
- "identification": "Shoebox of postcards: mostly 1960s-80s colour Tasmanian and mainland tourist cards and fold-out sets (Launceston, Hobart Botanical Gardens, Lake St Clair, Sheffield murals, Albury, Kununurra), plus a loose group of early 20th century B&W real-photo and tinted Tasmanian views (Hobart shipping, bush scenes, a hotel/building), some postally used. No publisher or photographer legible in photos.",
+ "identification": "Shoebox of postcards: mostly 1970s-90s souvenir folders and modern cards (Launceston, Hobart Botanical Gardens, Kununurra, Albury), plus a stack of early 1900s real-photo and tinted cards, some Tasmanian (count unknown, perhaps 20-40).",
  "entries": [
   {
    "kind": "SOLD",
@@ -134,11 +134,84 @@
    "url": "https://armitage.bidsonline.com.au/catalogue_detail.aspx?cdid=3046362&chid=28586&category=ALL&style=group",
    "same_item": "category guide",
    "note": "Box of periodicals, Tas postcards and albums. Mixed lot; weak guide. Rate: AUD, 1.0. Database record only, page not opened."
+  },
+  {
+   "kind": "SOLD",
+   "price": 15.73,
+   "currency": "AUD",
+   "aud_price": 15.73,
+   "date": "2026-02-11",
+   "venue": "eBay AU",
+   "url": "https://www.ebay.com.au/itm/116999903466",
+   "same_item": "close",
+   "note": "Greetings from Launceston, old postcard",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": 15.64,
+   "currency": "AUD",
+   "aud_price": 15.64,
+   "date": "2026-02-27",
+   "venue": "eBay AU",
+   "url": "https://www.ebay.com.au/itm/117010220459",
+   "same_item": "close",
+   "note": "Hobart chain gang RP postcard",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": 27.69,
+   "currency": "AUD",
+   "aud_price": 27.69,
+   "date": "2026-02-15",
+   "venue": "eBay AU",
+   "url": "https://www.ebay.com.au/itm/117025193932",
+   "same_item": "close",
+   "note": "Tourist coach Tasmania postcard",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": 21.44,
+   "currency": "AUD",
+   "aud_price": 21.44,
+   "date": "2026-02-28",
+   "venue": "eBay AU",
+   "url": "https://www.ebay.com.au/itm/117049241995",
+   "same_item": "close",
+   "note": "Zeehan Hospital postcard",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": 8.45,
+   "currency": "AUD",
+   "aud_price": 8.45,
+   "date": "2026-03-06",
+   "venue": "eBay AU",
+   "url": "https://www.ebay.com.au/itm/116109764315",
+   "same_item": "close",
+   "note": "Cataract Gorge postcard",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": 10.54,
+   "currency": "AUD",
+   "aud_price": 10.54,
+   "date": "2026-03-06",
+   "venue": "eBay AU",
+   "url": "https://www.ebay.com.au/itm/117023794358",
+   "same_item": "close",
+   "note": "Cataract Gorge pigeons postcard",
+   "via": "chrome"
   }
  ],
- "searches_tried": "pipeline/comps.py: 'postcards Tasmania'; 'real photo postcard Hobart'; 'postcard lot Launceston'. work/comps.py: 'postcards tasmania'. No web used.",
- "needs_chrome": true,
+ "searches_tried": "pipeline/comps.py: 'postcards Tasmania'; 'real photo postcard Hobart'; 'postcard lot Launceston'. work/comps.py: 'postcards tasmania'. No web used. | chrome: Terapeak AU lot early tasmania postcards: 0 ; Terapeak AU tasmania postcard 1900s | chrome: Terapeak AU lot early tasmania postcards: 0 ; Terapeak AU tasmania postcard 1900s",
+ "needs_chrome": false,
  "chrome_hint": "eBay AU sold listings: 'Tasmania real photo postcard' and 'Tasmania postcard Hobart tinted early' (sold, completed, last 12 months), plus 'Tasmanian postcards lot'. Terapeak same terms. Trove/Leski/Noble/Mossgreen realised: 'Tasmania postcards lot'. Check eBay sold for named Tas views (mining scenes, Hobart shipping, Mt Wellington) once publishers are read at viewing.",
  "rate_note": "All AUD, rate 1.0. Leski/Noble hammer excludes premium.",
- "viewing_check": "Flip through the early loose group: count real-photo and tinted cards, read publisher names (Spurling, Ash Bester, Beattie, Valentine, PPC), look for mining, shipping, Zeehan/Queenstown, street or event views, postmarks and any used with stamps. Photograph the best 5-10. Estimate how many pre-1940 cards there are; the modern tourist cards are worth little."
+ "viewing_check": "Count the pre-1950 cards; look for Tasmanian mining/town RPs.",
+ "chrome_done": true
 }

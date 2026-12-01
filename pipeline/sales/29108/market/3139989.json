@@ -1,7 +1,7 @@
 {
  "cdid": 3139989,
  "lot": 286,
- "identification": "Mixed two-box lot: common marigold carnival glass (ruffled bowl, 2 tumblers), black glass bowl with frog, Deco-style yellow ceramic rose bowl with cottage scene (no mark seen), Dresden-type lace dancer figure (likely modern), pair green glass posy vases, RS Prussia-style dish, lustre jug, gilt cherubs. Generic mixed lot; only the lace figure and possibly the rose bowl have any real value.",
+ "identification": "Two boxes: marigold carnival glass ruffled bowl and two marigold tumblers, black glass ruffled bowl with frog insert, pair of green glass bird/posy vases, yellow ceramic rose bowl with cottage scene and grid, pink ruffled glass vase, floral porcelain plate (RS Prussia style), lustre jug, Dresden-type lace dancer figure, gilt cherub pieces and sundries",
  "entries": [
   {
    "kind": "SOLD",
@@ -101,11 +101,48 @@
    "url": "gowans id 419182",
    "same_item": "category guide",
    "note": "2 boxes of collectables incl carnival glass and vases, 0 bids. paid locally, what we might pay, not a resale price. Database record only (not opened)."
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$29.98",
+   "currency": "AUD",
+   "aud_price": 30,
+   "date": "2025",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/115937748963",
+   "same_item": "close",
+   "note": "Northwood Strawberry marigold bowl 22 cm",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$20.17",
+   "currency": "AUD",
+   "aud_price": 20,
+   "date": "2025",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/116032398934",
+   "same_item": "close",
+   "note": "Crown Crystal plain banded marigold bowl, auction",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$18.32",
+   "currency": "AUD",
+   "aud_price": 18,
+   "date": "2025",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/226450466205",
+   "same_item": "close",
+   "note": "Fenton small marigold bowl",
+   "via": "chrome"
   }
  ],
- "searches_tried": "pipeline/comps.py: 'carnival glass marigold', 'Dresden lace figure', 'Crown Ducal rose bowl' (no hits); work/comps.py: 'carnival glass', 'RS Prussia' (no hits). Lot is generic mixed china/glass so stopped early.",
- "needs_chrome": true,
+ "searches_tried": "pipeline/comps.py: 'carnival glass marigold', 'Dresden lace figure', 'Crown Ducal rose bowl' (no hits); work/comps.py: 'carnival glass', 'RS Prussia' (no hits). Lot is generic mixed china/glass so stopped early. | chrome: Terapeak AU 'marigold carnival glass bowl' 3 yrs: 50 rows, common bowls $15-39, Crown Crystal Emu $232.",
+ "needs_chrome": false,
  "chrome_hint": "eBay AU sold: 'Dresden lace porcelain ballerina figurine' and 'Volkstedt lace dancer figurine'; eBay AU sold: 'Crown Ducal rose bowl cottage' and 'Myott rose bowl Art Deco yellow'; eBay AU sold: 'marigold carnival glass ruffled bowl lot'; check for Australian Crown Crystal makers marks.",
- "viewing_check": "Turn the lace dancer over for a crossed swords or Volkstedt/Dresden mark and check lace for breaks; check the yellow rose bowl base for a Crown Ducal, Myott or Burleigh backstamp; check carnival bowls for Australian Crown Crystal pattern (kookaburra, kingfisher, waratah) and the black bowl for chips.",
- "rate_note": "AUD entries as shown. NZ entry converted at assumed NZD 1 = AUD 0.91."
+ "viewing_check": "Check the marigold bowl's interior pattern for an Australian Crown Crystal design.",
+ "rate_note": "AUD entries as shown. NZ entry converted at assumed NZD 1 = AUD 0.91.",
+ "chrome_done": true
 }

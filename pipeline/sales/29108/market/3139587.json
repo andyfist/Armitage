@@ -1,7 +1,7 @@
 {
  "cdid": 3139587,
  "lot": 12,
- "identification": "Two old jointed mohair teddy bears in cloth clothes, c1930s-50s: larger worn russet bear with paper tag, smaller golden mohair bear with stitched nose and long arms. Photo shows no button, label or growler; maker unidentified (English, German or Australian). Fur loss, worn pads.",
+ "identification": "Two vintage jointed mohair teddy bears in homemade clothes, worn mohair, one with felt pads, maker unknown (possibly Australian).",
  "entries": [
   {
    "kind": "SOLD",
@@ -101,11 +101,48 @@
    "url": "https://armitage.bidsonline.com.au/catalogue_detail.aspx?cdid=2860331&chid=27484&category=ALL&style=group",
    "same_item": "category guide",
    "note": "3 small jointed teddy bears (sale 27484 lot 432). Paid locally, not a resale price. Database record only, page not opened."
+  },
+  {
+   "kind": "SOLD",
+   "price": 50.29,
+   "currency": "AUD",
+   "aud_price": 50.29,
+   "date": "2025-11-30",
+   "venue": "eBay AU",
+   "url": "https://www.ebay.com.au/itm/177611987161",
+   "same_item": "close",
+   "note": "3 vintage mohair jointed bears incl Joy Toys",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": 20.87,
+   "currency": "AUD",
+   "aud_price": 20.87,
+   "date": "2026-11-07",
+   "venue": "eBay AU",
+   "url": "https://www.ebay.com.au/itm/117207110959",
+   "same_item": "close",
+   "note": "Vintage teddy 1950s",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": 68.49,
+   "currency": "AUD",
+   "aud_price": 68.49,
+   "date": "2026-07-23",
+   "venue": "eBay AU",
+   "url": "https://www.ebay.com.au/itm/178320649011",
+   "same_item": "close",
+   "note": "Vintage mohair bear with dress",
+   "via": "chrome"
   }
  ],
- "searches_tried": "pipeline/comps.py: 'teddy bear mohair', 'jointed teddy', 'steiff teddy', 'teddy bears'; work/comps.py: 'teddy mohair'. No Australian eBay sold comps for unmarked vintage bears in the databases; the only resale-type hits are Hermann miniatures ($20-50) and modern Ganz ($9-16). Rate: all AUD, no conversion.",
- "needs_chrome": true,
+ "searches_tried": "pipeline/comps.py: 'teddy bear mohair', 'jointed teddy', 'steiff teddy', 'teddy bears'; work/comps.py: 'teddy mohair'. No Australian eBay sold comps for unmarked vintage bears in the databases; the only resale-type hits are Hermann miniatures ($20-50) and modern Ganz ($9-16). Rate: all AUD, no conversion. | chrome: Terapeak AU vintage mohair jointed teddy bear 1950s (filter on) | chrome: Terapeak AU vintage mohair jointed teddy bear 1950s (filter on)",
+ "needs_chrome": false,
  "chrome_hint": "eBay AU sold + Terapeak: 'vintage mohair teddy bear jointed 1940s' and 'antique mohair teddy bear worn' (AU, last 12 months, sold only); 'pair vintage teddy bears clothes'; also eBay sold 'Chad Valley / Merrythought / Pedigree / Hermann / Steiff jointed mohair bear used'. Check LiveAuctioneers and Invaluable results for 'vintage mohair teddy bear 1930s' and Theriault/Teddy Bear sales for unmarked English bears; WorthPoint if signed in. Compare only bears of similar size, wear and no label.",
- "viewing_check": "Look for a button in ear, cloth label or stitched mark on feet or seams, felt or cardboard-lined pads, hump and long curved arms, wood wool vs kapok stuffing, growler voice box. A Steiff button, Chad Valley, Merrythought or Hermann label would lift value well above unmarked. Check moth and fur condition, and the tag on the larger bear.",
- "rate_note": "all entries AUD"
+ "viewing_check": "Look for Joy Toys / Steiff button / Chad Valley label in ear, side seam or foot.",
+ "rate_note": "all entries AUD",
+ "chrome_done": true
 }

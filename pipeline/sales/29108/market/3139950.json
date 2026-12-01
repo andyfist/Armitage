@@ -1,7 +1,7 @@
 {
  "cdid": 3139950,
  "lot": 247,
- "identification": "Hand-made solid timber (looks like pine or similar, honey finish) rocking horse on a trestle glider stand with metal swing brackets, horsehair mane and tail, leather saddle with pink trim, plaited bridle. No maker's plaque or mark visible in the two photos. Likely a modern craft or hobbyist piece, not a named maker (not Collinson, Ayres or similar).",
+ "identification": "Hand-made solid timber rocking horse on a trestle swing (safety) stand, horsehair mane, leather saddle and bridle, L110 H104 cm, later 20th c",
  "entries": [
   {
    "kind": "SOLD",
@@ -114,9 +114,10 @@
    "note": "WOODEN ROCKING HORSE. PAID LOCALLY, not a resale price. Database hit, no photo seen; 3 bids (low end of local range)"
   }
  ],
- "searches_tried": "pipeline/comps.py: 'rocking horse' (with --limit 200), 'rocking horse timber', 'glider horse', 'rocking horse leather', 'rocking horse glider stand'; work/comps.py 'rocking horse'. Only one non-local resale comp (Leski 2021, folk art). No glider-stand hits. Local rocking horse hammer prices mostly $10 to $130, median about $48, a few outliers ($360, $420 platform, $620 damaged).",
- "needs_chrome": true,
+ "searches_tried": "pipeline/comps.py: 'rocking horse' (with --limit 200), 'rocking horse timber', 'glider horse', 'rocking horse leather', 'rocking horse glider stand'; work/comps.py 'rocking horse'. Only one non-local resale comp (Leski 2021, folk art). No glider-stand hits. Local rocking horse hammer prices mostly $10 to $130, median about $48, a few outliers ($360, $420 platform, $620 damaged). | chrome: no eBay search: bulky pickup-only item; database local-room prices only | chrome: no eBay search: bulky pickup-only item; database local-room prices only",
+ "needs_chrome": false,
  "chrome_hint": "eBay AU sold listings (Terapeak): 'wooden rocking horse glider stand', 'handmade timber rocking horse', 'vintage wooden rocking horse horsehair'. Also Gumtree/Facebook Marketplace asking for 'wooden rocking horse' Tasmania, and Leski, Lawsons, Theodore Bruce, Mossgreen/Gibson results for 'rocking horse' (sold). Note any glider/trestle stand and maker plaque.",
- "viewing_check": "Look under the stand, on the head, rockers and inside the saddle area for a maker's plaque, stamp, carved name or date; check the timber type and joinery (hand-made vs factory), glider brackets work smoothly, no splits or woodworm, horsehair and saddle condition. Photograph any mark.",
- "rate_note": "All figures in AUD, no conversion. Hammer prices exclude buyer's premium."
+ "viewing_check": "Look under the saddle and stand for a maker's plaque.",
+ "rate_note": "All figures in AUD, no conversion. Hammer prices exclude buyer's premium.",
+ "chrome_done": true
 }

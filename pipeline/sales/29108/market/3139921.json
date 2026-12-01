@@ -1,7 +1,7 @@
 {
  "cdid": 3139921,
  "lot": 218,
- "identification": "Mixed box of plated ware and bric-a-brac: plated three-light candelabrum, Spode-type blue and white plate, cut glass dish on gilt stand, Imari style cruet in plated stand, 4711 cologne bottle, plated bowl with spoons, christening mug, candle snuffer, sugar tongs, trinket boxes, pot-pourri vase, swan figurine. Photos show no hallmarks; all appears silver plate. Generic low-value mixed box.",
+ "identification": "Box of plated ware and bric-a-brac: plated three-light candelabrum, plated bowl with spoons, cut glass dish on gilt stand, Imari style cruet in plated stand, 4711 cologne bottle, cobalt and gilt lidded pot, glass heart dish, plated chain/bracelet pieces, small plated jug and sugar caster",
  "entries": [
   {
    "kind": "SOLD",
@@ -57,11 +57,48 @@
    "url": "gowans lot id 412387",
    "same_item": "category guide",
    "note": "3 silver plated candelabras. Paid locally, not resale."
+  },
+  {
+   "kind": "SOLD",
+   "price": 44.9,
+   "currency": "AUD",
+   "aud_price": 44.9,
+   "date": "2025-08-27",
+   "venue": "eBay AU",
+   "url": "https://www.ebay.com.au/itm/257073207192",
+   "same_item": "close",
+   "note": "Barker-Ellis silver plated three branch candelabra, single",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": 166.73,
+   "currency": "AUD",
+   "aud_price": 166.73,
+   "date": "2025-04-16",
+   "venue": "eBay AU",
+   "url": "https://www.ebay.com.au/itm/126972282456",
+   "same_item": "category guide",
+   "note": "pair Hecworth plate three branch candelabras",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": 181.18,
+   "currency": "AUD",
+   "aud_price": 181.18,
+   "date": "2025-04-14",
+   "venue": "eBay AU",
+   "url": "https://www.ebay.com.au/itm/146409262864",
+   "same_item": "category guide",
+   "note": "pair Hardy Bros three branch candelabras",
+   "via": "chrome"
   }
  ],
- "searches_tried": "pipeline/comps.py: candelabrum plated (none); 4711 cologne (none); imari cruet (none); silver plate candelabra (none); work/comps.py spode blue white plate (5 Gowans hits only); candelabra. Generic mixed plated box, stopped early.; silver plate candelabra found eBay Terapeak $40-62 for plated candelabra.",
- "needs_chrome": true,
+ "searches_tried": "pipeline/comps.py: candelabrum plated (none); 4711 cologne (none); imari cruet (none); silver plate candelabra (none); work/comps.py spode blue white plate (5 Gowans hits only); candelabra. Generic mixed plated box, stopped early.; silver plate candelabra found eBay Terapeak $40-62 for plated candelabra. | chrome: Terapeak AU sold 3y: silver plated three branch candelabra (3)",
+ "needs_chrome": false,
  "chrome_hint": "eBay AU sold: 'plated three branch candelabrum'; 'Imari cruet set plated stand'; 'Spode blue white plate' (check the plate backstamp first); Terapeak not needed. Only worth it if the plate is genuine early Spode.",
  "viewing_check": "Turn over the blue and white plate for a Spode/Copeland backstamp or pattern name; check for any hallmarks (EPNS vs sterling) on the spoons, sugar tongs and christening mug; look at the enamelled souvenir spoon for silver marks.",
- "rate_note": "All AUD, no conversion."
+ "rate_note": "All AUD, no conversion.",
+ "chrome_done": true
 }

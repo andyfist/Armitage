@@ -1,7 +1,7 @@
 {
  "cdid": 3139581,
  "lot": 6,
- "identification": "Mixed silver-plated lot: squat bachelor teapot with mesh infuser (Perfect/Robur style, no mark seen), two-handled plated tray with cream and sugar, footed bowl, souvenir spoons in packets, assorted flatware, boxed Sunbeam 'Little Fork' cocktail forks, pearl-handled forks. Photos show common worn plate, no hallmarks.",
+ "identification": "Mixed silver plate: squat four-cup teapot with removable mesh infuser in the Robur 'Perfect' style, two-handled tray with cream and sugar, swing-handle cake basket, footed bowl, souvenir spoons in packets, serving spoons and assorted flatware, boxed Sunbeam item",
  "entries": [
   {
    "kind": "SOLD",
@@ -90,11 +90,72 @@
    "url": "gowans lot id 444937",
    "same_item": "category guide",
    "note": "Box of assorted souvenir spoons. Other Gowans and Armitage souvenir spoon lots $15-$55. Paid locally, not resale."
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$60.42",
+   "currency": "AUD",
+   "aud_price": 60,
+   "date": "2025-10-30",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/117476022969",
+   "same_item": "close",
+   "note": "large Robur Perfect plated teapot with infuser, auction 5 bids",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$132.31",
+   "currency": "AUD",
+   "aud_price": 132,
+   "date": "2025",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/117223972323",
+   "same_item": "close",
+   "note": "Robur Challenge 4-cup EPNS teapot with infuser, auction",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$141.46",
+   "currency": "AUD",
+   "aud_price": 141,
+   "date": "2025",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/116801892762",
+   "same_item": "close",
+   "note": "Robur Challenge Perfect 4-cup with infuser",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$233.18",
+   "currency": "AUD",
+   "aud_price": 233,
+   "date": "2025",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/126234125805",
+   "same_item": "close",
+   "note": "Robur Perfect 4-cup with infuser, fixed price",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$60.37",
+   "currency": "AUD",
+   "aud_price": 60,
+   "date": "2025",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/116150909973",
+   "same_item": "close",
+   "note": "two Robur Perfect teapots, as found",
+   "via": "chrome"
   }
  ],
- "searches_tried": "pipeline/comps.py: 'plated teapot bachelor', 'sunbeam cocktail forks' (no hits), 'epns teapot', 'souvenir spoons'; work/comps.py: 'silver plate flatware lot' (no hits), 'plated teapot'. Some 'epns teapot' lines carried unrelated lot text in the database, only the plated teapot and tea set lines were used.",
- "needs_chrome": true,
+ "searches_tried": "pipeline/comps.py: 'plated teapot bachelor', 'sunbeam cocktail forks' (no hits), 'epns teapot', 'souvenir spoons'; work/comps.py: 'silver plate flatware lot' (no hits), 'plated teapot'. Some 'epns teapot' lines carried unrelated lot text in the database, only the plated teapot and tea set lines were used. | chrome: Terapeak AU 'silver plated teapot infuser' 3 yrs: 50 rows, Robur Perfect $60-233.",
+ "needs_chrome": false,
  "chrome_hint": "eBay AU sold + Terapeak: 'Perfect teapot silver plated infuser', 'Robur Perfect teapot', 'bachelor teapot silver plate infuser'; 'Sunbeam Little Fork cocktail forks boxed'; 'souvenir spoon lot silver plated'. Check for Robur/Walker & Hall style bachelor teapots which can fetch more.",
- "viewing_check": "Turn the teapot over and look for a maker mark or Robur/Perfect stamp and any EPNS/hallmark; check the infuser is present and lid hinge works, and for dents or worn-through plate. Flatware marks (any sterling) on the pearl-handled forks. Otherwise nothing.",
- "rate_note": "All figures already AUD, no conversion."
+ "viewing_check": "Check the teapot base for ROBUR / Perfect / Challenge marks and that the infuser is complete.",
+ "rate_note": "All figures already AUD, no conversion.",
+ "chrome_done": true
 }

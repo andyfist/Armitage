@@ -1,7 +1,47 @@
-{"cdid":3139986,"lot":283,"identification":"About 25 later Australian-edition MAD magazines and specials (1980s-2000s). No early US comic-format issues seen. Low value generic lot.","entries":[
-{"kind":"SOLD","price":"$20","currency":"AUD","aud_price":20,"date":"2017-03-28","venue":"Noble Numismatics, Sydney sale 114 lot 3182","url":"https://www.noble.com.au/auctions/lot/?id=322076","same_item":"yes","note":"Australian Super Specials and Australian Mad issues, multi-issue lot; close match, same era/type. Database record, page not opened."},
-{"kind":"SOLD","price":"$20","currency":"AUD","aud_price":20,"date":"2016-04-05","venue":"Noble Numismatics, Sydney sale 111 lot 4898","url":"https://www.noble.com.au/auctions/lot/?id=307600","same_item":"yes","note":"Same lot as above, earlier offering (sold both times per database). Database record, page not opened."},
-{"kind":"SOLD","price":"$45","currency":"AUD","aud_price":45,"date":"2026-09-09","venue":"Armitage Auctions, Launceston sale 28586 lot 213 (paid locally)","url":"https://armitage.bidsonline.com.au/catalogue_detail.aspx?cdid=3046509&chid=28586&category=ALL&style=group","same_item":"close","note":"Box of comics including MAD magazine. Paid locally only, not a resale price."},
-{"kind":"SOLD","price":"$25","currency":"AUD","aud_price":25,"date":"2026-06-08","venue":"Gowans Auctions, Hobart (paid locally)","url":"gowans lot id 414847","same_item":"close","note":"Bundle of vintage comics incl MAD. Paid locally only, not a resale price."},
-{"kind":"SOLD","price":"$50","currency":"AUD","aud_price":50,"date":"2025-10-01","venue":"Armitage Auctions, Launceston sale 25741 lot 33 (paid locally)","url":"https://armitage.bidsonline.com.au/catalogue_detail.aspx?cdid=2656766&chid=25741&category=ALL&style=group","same_item":"close","note":"Box of mixed comics incl Joliffe, MAD. Paid locally only."}
-],"searches_tried":"pipeline comps.py: 'MAD magazine', 'MAD comic', 'Alfred E Neuman' (none), 'Australian Mad Super Special', 'comics lot'; work comps.py: 'MAD magazine'.","needs_chrome":true,"chrome_hint":"eBay AU sold + Terapeak: 'Australian MAD magazine lot', 'MAD Super Special Australian', 'MAD magazine bundle 1980s 1990s'; also check any single issue with a notable cover (Mike Tyson, Mad Max Beyond Thunderdome) sold prices. Low priority.","viewing_check":"Check for any early (1950s-60s) or US-edition issues, and whether Super Specials are Australian; otherwise nothing."}
+{
+ "cdid": 3139986,
+ "lot": 283,
+ "identification": "About 20 MAD magazines and specials, Australian edition, 1980s-2000s, some sealed",
+ "entries": [
+  {
+   "kind": "SOLD",
+   "price": "A$77.22",
+   "currency": "AUD",
+   "aud_price": 77.22,
+   "date": "2024-09-28",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/116333749950",
+   "same_item": "yes",
+   "note": "30 Australian MAD incl. specials, 15 bids",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$30.13",
+   "currency": "AUD",
+   "aud_price": 30.13,
+   "date": "2024-05-23",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/116186148481",
+   "same_item": "yes",
+   "note": "10 Australian MAD",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$48.74",
+   "currency": "AUD",
+   "aud_price": 48.74,
+   "date": "2026-08-28",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/117366942551",
+   "same_item": "yes",
+   "note": "9 Australian MAD",
+   "via": "chrome"
+  }
+ ],
+ "searches_tried": " | chrome: Terapeak AU 'mad magazine australian lot' (50 rows, bundles A$30-77) | chrome: Terapeak AU 'mad magazine australian lot' (50 rows, bundles A$30-77)",
+ "viewing_check": "none",
+ "needs_chrome": false,
+ "chrome_done": true
+}

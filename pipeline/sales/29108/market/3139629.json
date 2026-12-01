@@ -1,7 +1,7 @@
 {
  "cdid": 3139629,
  "lot": 522,
- "identification": "Three boxes of sundries: German-style stoneware and pewter-lined steins/goblets, wooden chest and faux-book trinket boxes, Indian bone-inlay box, small cloisonne box, blue and white ginger jar (looks modern), cast iron tabar-style axe head (probably decorative or souvenir), knitting needles, coloured stem glasses, chamber pot of souvenir spoons and knives, studio stoneware lidded dishes, Tupperware-style canister. General sundries, nothing in the photos looks individually valuable.",
+ "identification": "Three boxes of sundries: stoneware and pewter-lined steins and goblets, carved timber chest and faux-book trinket boxes, small inlaid boxes, blue and white ginger jar (modern), cased cutlery and kitchen utensils in a white crock, wine glasses, large plastic canister with orange lid, brown glazed casseroles and jugs, drawing/craft tubes",
  "entries": [
   {
    "kind": "SOLD",
@@ -101,11 +101,36 @@
    "url": "gowans lot id 410224",
    "same_item": "category guide",
    "note": "2 pewter tankards, 2 goblets incl Selangor and tray. Database record only (comps.py), no page opened. Paid locally: what we might pay, not a resale price. AUD, no conversion."
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$19.96",
+   "currency": "AUD",
+   "aud_price": 20,
+   "date": "2025",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/116188395578",
+   "same_item": "close",
+   "note": "vintage German beer stein with pewter lid, auction",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$12.80",
+   "currency": "AUD",
+   "aud_price": 13,
+   "date": "2025",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/176521811333",
+   "same_item": "close",
+   "note": "German pottery stein pewter lid 550 ml",
+   "via": "chrome"
   }
  ],
- "searches_tried": "pipeline comps.py: 'tabar axe' (none), 'beer stein stoneware' (none), 'cloisonne box', 'steins', 'ginger jar blue', 'pewter goblets'; work comps.py: 'axe head', 'steins'. Lot is generic sundries, so stopped there.",
- "needs_chrome": true,
+ "searches_tried": "pipeline comps.py: 'tabar axe' (none), 'beer stein stoneware' (none), 'cloisonne box', 'steins', 'ginger jar blue', 'pewter goblets'; work comps.py: 'axe head', 'steins'. Lot is generic sundries, so stopped there. | chrome: Terapeak AU 'german beer stein pewter lid' 3 yrs: 50 rows, common steins $13-45.",
+ "needs_chrome": false,
  "chrome_hint": "eBay AU sold + Terapeak: 'tabar axe head decorative' and 'Persian tabar ceremonial axe iron'; 'German stoneware beer stein pewter lid lot'; 'pewter lined goblet Selangor'. Only the axe could matter: check whether it is an antique Indian/Persian tabar (forged, inlaid) or a modern souvenir.",
  "viewing_check": "Handle the axe head: weight, forging marks, any inlay, silver or brass decoration, age of patina, versus cast modern souvenir. Check steins for maker marks (Gerz, Thewalt, Marzi and Remy, Merkelbach) and any signs of a hallmark on the pewter. Otherwise nothing.",
- "rate_note": "All hits are AUD, no conversion used."
+ "rate_note": "All hits are AUD, no conversion used.",
+ "chrome_done": true
 }

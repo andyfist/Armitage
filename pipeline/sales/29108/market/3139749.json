@@ -1,7 +1,7 @@
 {
  "cdid": 3139749,
  "lot": 642,
- "identification": "Dyson bagless cylinder vacuum, purple and lime green, multi-cyclone head, with hose, wand, turbine head, floor head, crevice tool and loose filter. Looks like DC08/DC19-era (about 2008-2012); model not legible in photo. Not confirmed.",
+ "identification": "Dyson bagless cylinder vacuum, lime green and purple, DC08/DC19-era multi-cyclone barrel, with hose, telescopic wand, turbine floor head, combination tool, a second tool and a loose round washable filter",
  "entries": [
   {
    "kind": "SOLD",
@@ -79,11 +79,36 @@
    "url": "https://armitage.bidsonline.com.au/catalogue_detail.aspx?cdid=3068751&chid=28713&category=ALL&style=group",
    "same_item": "category guide",
    "note": "DYSON BALL VACUUM - GOING ORDER. Paid locally, not a resale price. Local database record, no web page opened; AUD so rate 1.0."
+  },
+  {
+   "kind": "SOLD-UNLINKED",
+   "price": "A$74",
+   "currency": "AUD",
+   "aud_price": 74,
+   "date": "",
+   "venue": "eBay AU (Terapeak, from local database, undated)",
+   "url": "https://www.ebay.com.au/itm/186151060802",
+   "same_item": "category guide",
+   "note": "Dyson DC22 cylinder, going, with tools; database hint, page not opened",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$45.24",
+   "currency": "AUD",
+   "aud_price": 45,
+   "date": "2026-11-29",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/285424650542",
+   "same_item": "category guide",
+   "note": "replacement motor for DC08/DC19 era Dysons; shows the old cylinders mostly trade as parts",
+   "via": "chrome"
   }
  ],
- "searches_tried": "pipeline comps.py: 'dyson vacuum', 'dyson cylinder', 'dyson DC19' (no hits), 'vacuum cleaner'; work comps.py: 'dyson vacuum'. Local rooms (Armitage, Gowans) mostly $15-50 for plain going-order Dyson corded units; one eBay Terapeak sold comp $74 (DC22, 2023).",
- "needs_chrome": true,
+ "searches_tried": "pipeline comps.py: 'dyson vacuum', 'dyson cylinder', 'dyson DC19' (no hits), 'vacuum cleaner'; work comps.py: 'dyson vacuum'. Local rooms (Armitage, Gowans) mostly $15-50 for plain going-order Dyson corded units; one eBay Terapeak sold comp $74 (DC22, 2023). | chrome: Terapeak AU 'dyson cylinder vacuum dc08' 3 yrs: 50 rows, nearly all parts and heads $30-47; no whole DC08 in the first rows.",
+ "needs_chrome": false,
  "chrome_hint": "eBay AU sold + Terapeak: 'Dyson DC19 cylinder', 'Dyson DC08', 'Dyson DC22', 'Dyson DC20', 'Dyson cylinder vacuum purple green' (sold, Australia, last 90 days; check used, working, with tools). Also Gumtree/FB Marketplace Tasmania asking prices for the same. Dyson AU new retail for a current corded cylinder (e.g. Dyson Big Ball) as ASKING with retailer as venue, to show it is a superseded model. Identify the model first by reading the badge or the model plate at the viewing.",
  "viewing_check": "Read the model number on the rating plate (underside or back of body); check it powers on and has suction, hose and wand not split, bin and cyclone not cracked, filter present, and whether it is a DC08, DC19 or other.",
- "rate_note": "All prices AUD, rate 1.0."
+ "rate_note": "All prices AUD, rate 1.0.",
+ "chrome_done": true
 }

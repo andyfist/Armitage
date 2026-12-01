@@ -1,7 +1,7 @@
 {
  "cdid": 3140158,
  "lot": 455,
- "identification": "Becker (H.L. Becker Fils & Co, Brussels, successor H.L. de Reede) laboratory/analytical beam balance in oak and glass case, retailed by H.B. Selby & Co (Melbourne & Sydney). Early to mid 20th c. No weights visible.",
+ "identification": "Analytical chemical balance by H.L. Becker Fils & Co, Brussels (De Reede successor), in a glazed oak case with drawer and rising front, retailed by H.B. Selby & Co Melbourne & Sydney, c1920-50, 41 x 47 cm",
  "entries": [
   {
    "kind": "SOLD",
@@ -68,11 +68,36 @@
    "url": "https://armitage.bidsonline.com.au/catalogue_detail.aspx?cdid=2835389&chid=27352&category=ALL&style=group",
    "same_item": "category guide",
    "note": "2 sets of scientific balance scales. Shows what we might pay only. Database only."
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$375.91",
+   "currency": "AUD",
+   "aud_price": 375.91,
+   "date": "2026-05-08",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/157893968724",
+   "same_item": "close",
+   "note": "Griffin & George brass scientific balance in timber glass case",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$336.19",
+   "currency": "AUD",
+   "aud_price": 336.19,
+   "date": "2024-02-07",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/156039416217",
+   "same_item": "close",
+   "note": "Oertling scientific balance in timber glass case",
+   "via": "chrome"
   }
  ],
- "searches_tried": "pipeline/comps.py: 'Becker balance', 'Selby scales', 'Becker Brussels', 'analytical balance', 'scientific balance', 'assay balance', 'chemical balance', 'scales oak case'; work/comps.py: 'Becker balance'. No same-item (Becker/Selby) hit anywhere.",
- "needs_chrome": true,
+ "searches_tried": "pipeline/comps.py: 'Becker balance', 'Selby scales', 'Becker Brussels', 'analytical balance', 'scientific balance', 'assay balance', 'chemical balance', 'scales oak case'; work/comps.py: 'Becker balance'. No same-item (Becker/Selby) hit anywhere. | chrome: Terapeak AU 'analytical balance scale glass case becker' (0); 'antique laboratory balance scales glass case' (0); 'chemical balance scales cased' (0); 'balance scale glass case' (2 sales A$336-376); 'scientific balance scales timber glass' (same 2) | chrome: Terapeak AU 'analytical balance scale glass case becker' (0); 'antique laboratory balance scales glass case' (0); 'chemical balance scales cased' (0); 'balance scale glass case' (2 sales A$336-376); 'scientific balance scales timber glass' (same 2)",
+ "needs_chrome": false,
  "chrome_hint": "eBay AU sold: 'Becker Brussels balance', 'Becker Bruxelles analytical balance', 'H.B. Selby balance scales', 'Selby & Co laboratory balance oak case'. Also Terapeak on 'analytical balance glass case', Leski, Theodore Bruce, Gibson's, Mossgreen, Lawsons results for 'Selby balance' / 'chemical balance', and LiveAuctioneers/Invaluable 'Becker Bruxelles balance'.",
- "viewing_check": "Check the beam and knife edges move freely and the rising front/knob work; confirm glass is intact and whether any weights, rider or drawer contents exist (a full weight set adds value). Check brass pans and beam for damage or repairs.",
- "rate_note": "All prices AUD, no conversion needed."
+ "viewing_check": "Check all glass panes are intact, the beam and knife-edges are present, pans and arrest knob work, and whether a weight box is included.",
+ "rate_note": "All prices AUD, no conversion needed.",
+ "chrome_done": true
 }

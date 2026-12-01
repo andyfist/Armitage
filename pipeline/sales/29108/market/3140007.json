@@ -1,1 +1,59 @@
-{"cdid":3140007,"lot":304,"identification":"Two boxes of modern in-print children's and YA paperbacks and graphic novels (Baby-Sitters Little Sister, Billie B. Brown, Raina Telgemeier, Disney Villains by Serena Valentino, Runt by Craig Silvey) plus 3 common Funko Pops (BTS J-Hope 221, Mad Hatter 177, Mary Poppins) and a jigsaw. No scarce edition identified.","entries":[{"kind":"SOLD","price":"AUD 15 to 55 per box of 6-7 Funko Pops","aud_price":40,"currency":"AUD","date":"2026 (several, 2026-09 to 2026-10)","venue":"Gowans Auctions (Hobart), paid locally","url":"https://www.gowansauctions.com.au/backend/api/v1/lots/?filter%5Bsearch%5D=pop+vinyl","same_item":"category guide","note":"Boxed Pop vinyl lots, different figures; paid locally, shows what we might pay, not resale. Database record only, page not opened."},{"kind":"SOLD","price":"USD 7 to 22 per boxed Funko Pop","aud_price":15,"currency":"USD","date":"2026-08 to 2026-09","venue":"eBay US completed sales via PriceCharting","url":"https://www.pricecharting.com/game/funko-pop-heroes/batman-188","same_item":"category guide","note":"Different figures (Batman, Okoye, Predator), not the BTS, Mad Hatter or Mary Poppins pops; shows typical common Pop price. Database record only, page not opened. Rate approx 1 USD = 1.5 AUD, assumed."}],"searches_tried":"pipeline/comps.py: 'Funko Pop', 'Billie B Brown', 'Baby-Sitters Little Sister', 'Raina Telgemeier'; work/comps.py: 'Funko'. No comps for the books; only unrelated Billie hit.","needs_chrome":true,"chrome_hint":"eBay sold (AU): 'Funko Pop BTS J-Hope 221', 'Funko Pop Mad Hatter 177 Alice in Wonderland', 'Funko Pop Mary Poppins Returns'; eBay sold 'Billie B Brown box set Sally Rippin'; eBay sold 'Baby-Sitters Little Sister graphic novel lot'; eBay sold 'Serena Valentino Disney Villains lot'. Books are modern and in print, so low priority.","viewing_check":"Funko box condition and exact numbers on the three Pops (BTS J-Hope may be worth a little more if boxed clean). Books are modern in-print paperbacks: book rule says drop, so just count of Valentino and Telgemeier titles and whether any are signed.","rate_note":"USD to AUD at about 1.5 (assumed)."}
+{
+ "cdid": 3140007,
+ "lot": 304,
+ "identification": "Two boxes of modern children's books and graphic novels with three Funko Pops (BTS J-Hope 221, Mad Hatter, Mary Poppins) and a jigsaw",
+ "entries": [
+  {
+   "kind": "SOLD",
+   "price": "A$39.67",
+   "currency": "AUD",
+   "aud_price": 39.67,
+   "date": "2026-05-12",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/167549025111",
+   "same_item": "yes",
+   "note": "Funko BTS J-Hope 221 mint",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$21.97",
+   "currency": "AUD",
+   "aud_price": 21.97,
+   "date": "2025-09-15",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/326081960802",
+   "same_item": "yes",
+   "note": "J-Hope 221",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$52.21",
+   "currency": "AUD",
+   "aud_price": 52.21,
+   "date": "2025-02-28",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/167314406885",
+   "same_item": "close",
+   "note": "Valentino Villains 8 box set (ours loose)",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$19.14",
+   "currency": "AUD",
+   "aud_price": 19.14,
+   "date": "2025-03-21",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/146230839591",
+   "same_item": "yes",
+   "note": "Valentino Villains set of 8 paperbacks",
+   "via": "chrome"
+  }
+ ],
+ "searches_tried": " | chrome: Terapeak AU 'funko pop bts j-hope 221' (4 sales A$9-40); 'serena valentino villains set' (25 rows A$19-54) | chrome: Terapeak AU 'funko pop bts j-hope 221' (4 sales A$9-40); 'serena valentino villains set' (25 rows A$19-54)",
+ "viewing_check": "none",
+ "needs_chrome": false,
+ "chrome_done": true
+}

@@ -1,9 +1,47 @@
-{"cdid":3140141,"lot":438,"identification":"Box of played-with ERTL-type diecast Thomas the Tank Engine engines, rolling stock, bridge and plastic sheds, plus about 8 Rev. W. Awdry Railway Series books (Thomas in Trouble, Duke the Lost Engine No.25), Kaye & Ward 1970s-80s printings, not firsts. Myer price sticker.","entries":[
-{"kind":"SOLD","price":"$135","currency":"AUD","aud_price":135,"date":"2026-11-11","venue":"Armitage Auctions, Launceston sale 28974 lot 443","url":"https://armitage.bidsonline.com.au/catalogue_detail.aspx?cdid=3113546&chid=28974&category=ALL&style=group","same_item":"category guide","note":"3 boxes of model cars, Thomas trains and Pokemon; paid locally, what we might pay, not a resale price. Database record only."},
-{"kind":"SOLD","price":"$105","currency":"AUD","aud_price":105,"date":"2026-07-05","venue":"Gowans Auctions, Hobart","url":"gowans lot id 422067","same_item":"close","note":"Box of assorted Thomas toys; paid locally, not a resale price. Condition unknown. Database record only."},
-{"kind":"SOLD","price":"$105","currency":"AUD","aud_price":105,"date":"2025-11-12","venue":"Armitage Auctions, Launceston sale 26635 lot 159","url":"https://armitage.bidsonline.com.au/catalogue_detail.aspx?cdid=2731318&chid=26635&category=ALL&style=group","same_item":"close","note":"Box of Thomas toys and play mat; paid locally, not a resale price."},
-{"kind":"SOLD","price":"$17","currency":"AUD","aud_price":17,"date":"2026-05-10","venue":"Gowans Auctions, Hobart","url":"gowans lot id 409050","same_item":"close","note":"Box of Thomas toys with books; paid locally, not a resale price."},
-{"kind":"SOLD","price":"$30","currency":"AUD","aud_price":30,"date":"2026-05-10","venue":"Gowans Auctions, Hobart","url":"gowans lot id 408960","same_item":"close","note":"2 boxes vintage Thomas toys; paid locally, not a resale price."},
-{"kind":"SOLD","price":"$20","currency":"AUD","aud_price":20,"date":"2026-07-26","venue":"Gowans Auctions, Hobart","url":"gowans lot id 426884","same_item":"close","note":"Vintage Thomas vehicles; paid locally, not a resale price."},
-{"kind":"SOLD","price":"$71","currency":"AUD","aud_price":71,"date":"2026-07-29","venue":"eBay AU (Terapeak)","url":"https://www.ebay.com.au/itm/116698819675","same_item":"category guide","note":"Armitage lot 443 (3 boxes incl Pokemon) resold on eBay; mixed lot, weak comparison. Database record only."}
-],"searches_tried":"pipeline/comps.py: 'thomas tank engine', 'ertl thomas', 'awdry railway series', 'thomas the tank diecast'; work/comps.py: 'thomas tank engine'. No resale comps for ERTL diecast or Awdry books specifically. No web searches (databases only). Books: Kaye & Ward later printings, not worth investigating under book rule.","needs_chrome":true,"chrome_hint":"eBay AU sold: 'ERTL Thomas the Tank Engine diecast lot' and 'Thomas Tank Engine ERTL diecast bundle' (Sold items); Terapeak same; eBay sold 'Rev W Awdry Railway Series Kaye Ward lot'; check singles for Lady, Harold, Bertie, Daisy, Duck ERTL 1980s-90s loose prices.","rate_note":"All AUD, no conversion.","viewing_check":"Count and name the diecast engines and rolling stock, check for any boxed items or rare ones; check Awdry book copyright pages for early printings (pre-1970 or Wilbert Awdry first printings with dust jacket) and any other legible spines."}
+{
+ "cdid": 3140141,
+ "lot": 438,
+ "identification": "Tub of played-with ERTL-style Thomas the Tank Engine die-cast/plastic engines, trucks, bridges and sheds, with about 6 Awdry Railway Series board reprints",
+ "entries": [
+  {
+   "kind": "SOLD",
+   "price": "A$89.82",
+   "currency": "AUD",
+   "aud_price": 89.82,
+   "date": "2026-11-27",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/137897262046",
+   "same_item": "close",
+   "note": "ERTL Thomas bulk lot x30",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$48.28",
+   "currency": "AUD",
+   "aud_price": 48.28,
+   "date": "2025-04-22",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/167468298491",
+   "same_item": "close",
+   "note": "Thomas diecast bulk lot",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$35.41",
+   "currency": "AUD",
+   "aud_price": 35.41,
+   "date": "2024-07-18",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/145877616844",
+   "same_item": "close",
+   "note": "ERTL 80-90s bulk lot",
+   "via": "chrome"
+  }
+ ],
+ "searches_tried": " | chrome: Terapeak AU 'ertl thomas tank engine bulk lot' (31 rows A$19-90) | chrome: Terapeak AU 'ertl thomas tank engine bulk lot' (31 rows A$19-90)",
+ "viewing_check": "none",
+ "needs_chrome": false,
+ "chrome_done": true
+}

@@ -1,7 +1,7 @@
 {
  "cdid": 3139887,
  "lot": 184,
- "identification": "Original grey Sony PlayStation (SCPH-1xxx/5xxx style, PAL) in worn retail box, second unmarked grey console, two controllers (one digital, one possibly DualShock), memory card, 7 common PAL games (V-Rally, Cool Boarders 3, Tekken 3, Chessmaster 3-D, Tomb Raider III, Final Doom) and Power of PlayStation demo disc. Photos checked: contact sheet only. Common titles; consoles untested.",
+ "identification": "Sony PlayStation 1 (PAL, original grey) in original box, a second unboxed PS1 console, two controllers, memory cards, and 7 games incl. Final Doom, Tomb Raider II, Cool Boarders 3, Crash-era titles, plus a Mars-cover CD case",
  "entries": [
   {
    "kind": "SOLD",
@@ -112,11 +112,36 @@
    "url": "gowans lot id 408456",
    "same_item": "category guide",
    "note": "Xbox and PS1 consoles. Paid locally. Rate: AUD, no conversion. Local database row, not a web page."
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$144.73",
+   "currency": "AUD",
+   "aud_price": 144.73,
+   "date": "2026-11-09",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/257702759696",
+   "same_item": "close",
+   "note": "PS1 complete boxed bundle with controller and games, tested",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$121.88",
+   "currency": "AUD",
+   "aud_price": 121.88,
+   "date": "2026-11-25",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/366813644450",
+   "same_item": "close",
+   "note": "PS1 PAL SCPH-9002 bundle with box, manuals, game",
+   "via": "chrome"
   }
  ],
- "searches_tried": "pipeline/comps.py: playstation; sony playstation ps1; playstation console; tekken 3; tomb raider; playstation boxed pal. work/comps.py: playstation. No same-lot resale comp with all words; only local rooms plus two eBay AU Terapeak PS2 rows (different console).",
- "needs_chrome": true,
+ "searches_tried": "pipeline/comps.py: playstation; sony playstation ps1; playstation console; tekken 3; tomb raider; playstation boxed pal. work/comps.py: playstation. No same-lot resale comp with all words; only local rooms plus two eBay AU Terapeak PS2 rows (different console). | chrome: Terapeak AU 'ps1 console boxed pal games bundle' (2 sales A$122-145); 'playstation 1 boxed console games' (mostly unrelated; JP boxed bundles A$372-406) | chrome: Terapeak AU 'ps1 console boxed pal games bundle' (2 sales A$122-145); 'playstation 1 boxed console games' (mostly unrelated; JP boxed bundles A$372-406)",
+ "needs_chrome": false,
  "chrome_hint": "eBay AU sold + Terapeak: 'Sony PlayStation PS1 PAL console boxed' and 'PS1 console bundle games controllers lot'; also 'Tekken 3 PAL', 'Tomb Raider III PAL', 'Cool Boarders 3 PAL', 'V-Rally PAL', 'Final Doom PlayStation PAL' sold. PriceCharting PAL PlayStation sold list for each game. Check eBay sold for 'PS1 SCPH-1002 boxed'.",
  "rate_note": "All AUD, no conversion.",
- "viewing_check": "Console model number (SCPH-xxxx) on the underside of both units, whether box is the matching original with inserts, controller types (DualShock or digital), whether the games have manuals, and any rarer disc among the games. Test power-on if allowed."
+ "viewing_check": "Read all game titles; check for black-label rarities.",
+ "chrome_done": true
 }

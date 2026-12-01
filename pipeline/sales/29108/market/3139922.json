@@ -1,7 +1,7 @@
 {
  "cdid": 3139922,
  "lot": 219,
- "identification": "Circa 1925 Italian Neapolitan-style bowl-back mandolin: many fluted rosewood-look ribs with pale stringing, spruce top, mother of pearl edge binding, black celluloid pickguard with incised Art Nouveau lilies and inset photographic portrait of a woman, brass tuner plates with ivorine buttons, fitted green-lined case. No maker label visible in the five photos (viewed), so maker unknown; likely a mid-grade Neapolitan factory instrument.",
+ "identification": "Italian (Neapolitan/Catanese) bowl-back mandolin c1910-25, rosewood fluted bowl, inlaid soundboard with celluloid pickguard bearing an inset photo portrait of a woman, engraved brass tuner plates with bone buttons, in green-lined case; no label seen",
  "entries": [
   {
    "kind": "SOLD",
@@ -57,10 +57,35 @@
    "url": "gowans lot id 397030",
    "same_item": "category guide",
    "note": "Octave Ashbury mandolin with bag, stand, strap; modern, different market. Top of local range. Source: local database (not opened online); AUD, no conversion; hammer, premium not included. Paid locally: shows what we might pay, not a resale price."
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$103.19",
+   "currency": "AUD",
+   "aud_price": 103.19,
+   "date": "2026-01-12",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/187917264503",
+   "same_item": "close",
+   "note": "Gervasi Catania Italian bowlback mandolin with case",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$273.44",
+   "currency": "AUD",
+   "aud_price": 273.44,
+   "date": "2024-10-30",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/335636968672",
+   "same_item": "close",
+   "note": "c1920 Silvestri Catania rosewood bowl mandolin",
+   "via": "chrome"
   }
  ],
- "searches_tried": "pipeline/comps.py: mandolin; bowl back mandolin; Neapolitan mandolin; Italian mandolin; mandolin case antique; mandoline; bowlback; mandolin Calace OR Vinaccia OR Embergher. work/comps.py: mandolin. Only generic 'mandolin' hits; no bowl-back, Neapolitan or Italian comps. Two eBay Terapeak hits were banjo-mandolins (different item), excluded.",
- "needs_chrome": true,
+ "searches_tried": "pipeline/comps.py: mandolin; bowl back mandolin; Neapolitan mandolin; Italian mandolin; mandolin case antique; mandoline; bowlback; mandolin Calace OR Vinaccia OR Embergher. work/comps.py: mandolin. Only generic 'mandolin' hits; no bowl-back, Neapolitan or Italian comps. Two eBay Terapeak hits were banjo-mandolins (different item), excluded. | chrome: Terapeak AU 'antique italian bowl back mandolin' (2 sales A$103-273, filter on) | chrome: Terapeak AU 'antique italian bowl back mandolin' (2 sales A$103-273, filter on)",
+ "needs_chrome": false,
  "chrome_hint": "eBay AU and eBay.com sold listings + Terapeak: 'bowl back mandolin', 'Neapolitan mandolin', 'antique Italian mandolin case', 'mandolin photo pickguard', 'Vinaccia mandolin', 'Calace mandolin', 'Embergher'. Also Reverb sold: 'bowlback mandolin Italian'; LiveAuctioneers and Invaluable results: 'Neapolitan bowl back mandolin' (last 10 years, prefer Australian: Leonard Joel, Lawsons, Theodore Bruce, Gowans); WorthPoint 'Italian bowlback mandolin 1920s'. Record sold price, date, condition, whether labelled.",
- "viewing_check": "Look inside the soundhole with a torch for a maker label or stamp (Vinaccia, Calace, Embergher, De Meglio etc); check the neck heel and back for cracks or rib lifting, bridge and top for splits or bellying, and neck straightness; check the case for a label. A named Neapolitan maker would lift value well above an unlabelled one."
+ "viewing_check": "Look through the soundhole for a maker's label (Calace, Vinaccia, Embergher would change everything); check for cracks in the top.",
+ "chrome_done": true
 }

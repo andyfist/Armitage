@@ -1,7 +1,7 @@
 {
  "cdid": 3139584,
  "lot": 9,
- "identification": "Five-piece mixed ceramics lot. Two hand-painted Australian landscape vases dated 1954 (one signed 'Frank 1954' on the painted side; the other signed 'Ed...' with 1954, crazed unmarked base, probably painted by a decorator or amateur on a bought blank). Attribution to Diana Pottery is unconfirmed: photos show no clear factory mark, only a partly visible red/pink mark on the Frank vase base. Also an orange leaf-shaped Delphis-style dish (unmarked in photos, may be Poole or a copy), a West German style fat lava vase (cream with black and turquoise band, mark not seen) and a red glazed bull figure.",
+ "identification": "Pair of hand-painted Australian landscape vases (gum trees, signed 'Frank', likely Diana Pottery 1950s), another hand-painted vase, Poole Delphis orange leaf dish, West German fat-lava style vase, red ceramic bull.",
  "entries": [
   {
    "kind": "SOLD",
@@ -134,11 +134,48 @@
    "url": "https://armitage.bidsonline.com.au/catalogue_detail.aspx?cdid=3113348&chid=28974&category=ALL&style=group",
    "same_item": "category guide",
    "note": "Koala, teak kangaroo and crazed Diana flora vase; paid locally, not resale. Rate: AUD already, 1.0. Database record only (snippet only, page not opened)."
+  },
+  {
+   "kind": "SOLD",
+   "price": 69.53,
+   "currency": "AUD",
+   "aud_price": 69.53,
+   "date": "2026-08-19",
+   "venue": "eBay AU",
+   "url": "https://www.ebay.com.au/itm/128017586631",
+   "same_item": "close",
+   "note": "Large Diana hand painted vase",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": 33.97,
+   "currency": "AUD",
+   "aud_price": 33.97,
+   "date": "2026-11-21",
+   "venue": "eBay AU",
+   "url": "https://www.ebay.com.au/itm/128199221181",
+   "same_item": "category guide",
+   "note": "Diana wall pocket hand painted",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": 24.06,
+   "currency": "AUD",
+   "aud_price": 24.06,
+   "date": "2024-04-01",
+   "venue": "eBay AU",
+   "url": "https://www.ebay.com.au/itm/126394560120",
+   "same_item": "close",
+   "note": "Diana hand painted vase V18",
+   "via": "chrome"
   }
  ],
- "searches_tried": "pipeline comps.py: 'diana pottery', 'diana vase', 'poole delphis', 'fat lava'; work comps.py: 'diana pottery'. No database hit for hand-painted signed 1954 landscape vases, no UNSOLD or ASKING data held. No exact-item comps; all are category guides.",
- "needs_chrome": true,
+ "searches_tried": "pipeline comps.py: 'diana pottery', 'diana vase', 'poole delphis', 'fat lava'; work comps.py: 'diana pottery'. No database hit for hand-painted signed 1954 landscape vases, no UNSOLD or ASKING data held. No exact-item comps; all are category guides. | chrome: Terapeak AU diana pottery hand painted vase (filter on) | chrome: Terapeak AU diana pottery hand painted vase (filter on)",
+ "needs_chrome": false,
  "chrome_hint": "eBay AU sold + Terapeak: 'Diana pottery hand painted landscape vase signed 1954'; 'hand painted Australian landscape vase signed 1954 pottery'; 'Diana pottery vase Frank'; 'Poole Pottery Delphis oval leaf dish orange'; 'West German fat lava vase cream black turquoise band'; 'red glaze bull figurine fat lava style'. Also Leski Auctions realized prices, Theodore Bruce, Lawsons and Mossgreen/Gibson for 'Diana pottery landscape'; LiveAuctioneers/Invaluable for 'Poole Delphis dish'. Check if Frank/Ed signatures are known decorators.",
  "viewing_check": "Turn each vase over and photograph the base marks (the red mark on the Frank vase and any Diana/Australia stamp or impressed mark), the full signatures and dates, and any hairline cracks, restorations or rim chips (use UV if possible). Photograph the underside of the leaf dish for a Poole or Delphis mark and shape number, and the base of the fat lava vase for a West Germany mark and model number.",
- "rate_note": "All database prices already in AUD, rate 1.0."
+ "rate_note": "All database prices already in AUD, rate 1.0.",
+ "chrome_done": true
 }

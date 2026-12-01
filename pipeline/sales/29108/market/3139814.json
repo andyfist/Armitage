@@ -1,15 +1,92 @@
 {
  "cdid": 3139814,
  "lot": 111,
- "identification": "Electric spinning machine (e-spinner) with flyer, hooks, bobbins and two spares, on a timber base with a small black motor housing and cable. Looks home or small-maker built; no brand or maker mark visible in the photos (motor cover unmarked). Not a plain wool winder despite the title.",
+ "identification": "Home-built or small-maker electric spinning machine (e-spinner), not a plain wool winder: timber base and end board, flyer with hooks, bobbin with spun wool, two spare bobbins, a small black motor housing on the end board with cable, raw wool still on it",
  "entries": [
-  {"kind":"SOLD","price":"$340","currency":"AUD","aud_price":340,"date":"2016-10-17","venue":"Leski Auctions, Melbourne sale 225 lot 498","url":"https://auctions.leski.com.au/auctions/print-realized-prices/id/225","same_item":"category guide","note":"Late 19th century blue painted hand wool winder, a different and antique item. Database hit only, page not opened. Shows antique winders sell, does not value an electric spinner. Hammer, premium not included. Over 10 years old."},
-  {"kind":"SOLD","price":"$200","currency":"AUD","aud_price":200,"date":"2016-06-28","venue":"Leski Auctions, Melbourne sale 188 lot 82","url":"https://auctions.leski.com.au/auctions/print-realized-prices/id/188","same_item":"category guide","note":"19th century wool winder (estimate $300-500), antique hand item, not an e-spinner. Database hit only, page not opened. Hammer. About 10 years old."},
-  {"kind":"SOLD","price":"$80","currency":"AUD","aud_price":80,"date":"2026-07-29","venue":"Armitage Auctions, Launceston sale 28326 lot 335 (paid locally)","url":"https://armitage.bidsonline.com.au/catalogue_detail.aspx?cdid=2998088&chid=28326&category=ALL&style=group","same_item":"category guide","note":"Sheridan portable electric wool winder, a branded electric yarn winder, not a spinner. Paid-locally price: shows what we might pay, not resale. Database hit only."},
-  {"kind":"SOLD","price":"$100","currency":"AUD","aud_price":100,"date":"2026-02-23","venue":"Gowans Auctions, Hobart (lot id 392538) (paid locally)","url":"gowans lot id 392538","same_item":"category guide","note":"Vintage wool winder and drop spindle, different item. Paid-locally price: not resale. Database hit only."}
+  {
+   "kind": "SOLD",
+   "price": "$340",
+   "currency": "AUD",
+   "aud_price": 340,
+   "date": "2016-10-17",
+   "venue": "Leski Auctions, Melbourne sale 225 lot 498",
+   "url": "https://auctions.leski.com.au/auctions/print-realized-prices/id/225",
+   "same_item": "category guide",
+   "note": "Late 19th century blue painted hand wool winder, a different and antique item. Database hit only, page not opened. Shows antique winders sell, does not value an electric spinner. Hammer, premium not included. Over 10 years old."
+  },
+  {
+   "kind": "SOLD",
+   "price": "$200",
+   "currency": "AUD",
+   "aud_price": 200,
+   "date": "2016-06-28",
+   "venue": "Leski Auctions, Melbourne sale 188 lot 82",
+   "url": "https://auctions.leski.com.au/auctions/print-realized-prices/id/188",
+   "same_item": "category guide",
+   "note": "19th century wool winder (estimate $300-500), antique hand item, not an e-spinner. Database hit only, page not opened. Hammer. About 10 years old."
+  },
+  {
+   "kind": "SOLD",
+   "price": "$80",
+   "currency": "AUD",
+   "aud_price": 80,
+   "date": "2026-07-29",
+   "venue": "Armitage Auctions, Launceston sale 28326 lot 335 (paid locally)",
+   "url": "https://armitage.bidsonline.com.au/catalogue_detail.aspx?cdid=2998088&chid=28326&category=ALL&style=group",
+   "same_item": "category guide",
+   "note": "Sheridan portable electric wool winder, a branded electric yarn winder, not a spinner. Paid-locally price: shows what we might pay, not resale. Database hit only."
+  },
+  {
+   "kind": "SOLD",
+   "price": "$100",
+   "currency": "AUD",
+   "aud_price": 100,
+   "date": "2026-02-23",
+   "venue": "Gowans Auctions, Hobart (lot id 392538) (paid locally)",
+   "url": "gowans lot id 392538",
+   "same_item": "category guide",
+   "note": "Vintage wool winder and drop spindle, different item. Paid-locally price: not resale. Database hit only."
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$48.12",
+   "currency": "AUD",
+   "aud_price": 48,
+   "date": "2025",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/116409527494",
+   "same_item": "close",
+   "note": "Rowena electronic spinning wheel by Ertoel Wheels, used, auction",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$101.39",
+   "currency": "AUD",
+   "aud_price": 101,
+   "date": "2026",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/357441721602",
+   "same_item": "category guide",
+   "note": "new 12V mini electric spinning wheel (import)",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": "A$175.96",
+   "currency": "AUD",
+   "aud_price": 176,
+   "date": "2026",
+   "venue": "eBay AU (Terapeak)",
+   "url": "https://www.ebay.com.au/itm/365005580813",
+   "same_item": "category guide",
+   "note": "new 12V household mini spinning wheel",
+   "via": "chrome"
+  }
  ],
- "searches_tried": "pipeline/comps.py: 'spinning wheel electric' (none), 'e-spinner spinner' (none), 'wool winder' (9 hits, none an e-spinner), 'electric spinner flyer' (none). work/comps.py: 'electric spinner' (only an unrelated potato peeler/salad spinner). No same-item comps in any local database.",
- "needs_chrome": true,
+ "searches_tried": "pipeline/comps.py: 'spinning wheel electric' (none), 'e-spinner spinner' (none), 'wool winder' (9 hits, none an e-spinner), 'electric spinner flyer' (none). work/comps.py: 'electric spinner' (only an unrelated potato peeler/salad spinner). No same-item comps in any local database. | chrome: Terapeak AU 'electric spinning wheel wool' 3 yrs: 14 rows, new imports $101-189, used Rowena $48.",
+ "needs_chrome": false,
  "chrome_hint": "eBay AU sold and completed listings: 'electric spinner wool', 'e-spinner spinning wheel electric', 'electric spinning wheel handmade'; also Terapeak for the same words. Check the known brands to compare against: Ashford e-spinner, Roberta electric spinner, Pat Green/Hansen miniSpinner, Woolee Winder (not a spinner). Also search eBay AU sold 'vintage electric spinning machine flyer bobbin' and 'homemade electric spinner'. Check AU auction houses via the-saleroom/Invaluable/LiveAuctioneers for 'electric spinning wheel' and Gumtree/Facebook Marketplace asking prices for unbranded e-spinners. Record new retail price of an Ashford e-Spinner 3 as an ASKING entry for scale.",
- "viewing_check": "Look for any maker plate, stamp or label on the base, flyer, motor and underside, and the motor data plate (brand, voltage, model). Check whether the motor runs (do not power it, ask staff), cable and plug condition, whether the flyer and bobbins spin freely, and any cracks or splits in the timber. A known maker name (eg Hansen, Ashford, Roberta) would change the value."
+ "viewing_check": "Look for any maker plate, stamp or label on the base, flyer, motor and underside, and the motor data plate (brand, voltage, model). Check whether the motor runs (do not power it, ask staff), cable and plug condition, whether the flyer and bobbins spin freely, and any cracks or splits in the timber. A known maker name (eg Hansen, Ashford, Roberta) would change the value.",
+ "chrome_done": true
 }

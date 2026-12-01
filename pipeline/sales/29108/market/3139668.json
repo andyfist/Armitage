@@ -1,7 +1,7 @@
 {
  "cdid": 3139668,
  "lot": 561,
- "identification": "Coogan's (W. Coogan and Co), Tasmania blackwood single-door bedside pot cupboard, gallery back, quarter-veneered diamond door panel, turned legs, internal shelf, paper maker's label (Order No 1297, Bench No 27, Dept 2) seen in photo 3. Label looks genuine and consistent with 1920s-30s Coogan's output. Common type of piece.",
+ "identification": "Coogan's (Hobart) blackwood single-door bedside pot cupboard with quarter-veneered diamond door, shaped gallery, turned legs, H83 W51 D46 cm.",
  "entries": [
   {
    "kind": "SOLD",
@@ -123,11 +123,24 @@
    "url": "https://auctions.leski.com.au/auctions/print-realized-prices/id/530",
    "same_item": "category guide",
    "note": "Large two door blackwood bookcase, Coogan's label; much bigger piece, not comparable in value (database record, page not opened; AUD so rate 1.0)"
+  },
+  {
+   "kind": "SOLD",
+   "price": 49.62,
+   "currency": "AUD",
+   "aud_price": 49.62,
+   "date": "2024-11-17",
+   "venue": "eBay AU",
+   "url": "https://www.ebay.com.au/itm/126773333134",
+   "same_item": "category guide",
+   "note": "Coogan's blackwood two-tier occasional table",
+   "via": "chrome"
   }
  ],
- "searches_tried": "pipeline/comps.py: 'coogan blackwood', 'blackwood bedside cupboard', 'pot cupboard tasmanian', 'coogans tasmania'; work/comps.py: 'coogan blackwood'. No competitive-room resale comp for a Coogan's bedside cupboard in the databases; only local rooms (Gowans, Armitage) $15-$250, typically $70-$190, plus two Leski Melbourne results for different Coogan's forms.",
- "needs_chrome": true,
+ "searches_tried": "pipeline/comps.py: 'coogan blackwood', 'blackwood bedside cupboard', 'pot cupboard tasmanian', 'coogans tasmania'; work/comps.py: 'coogan blackwood'. No competitive-room resale comp for a Coogan's bedside cupboard in the databases; only local rooms (Gowans, Armitage) $15-$250, typically $70-$190, plus two Leski Melbourne results for different Coogan's forms. | chrome: Terapeak AU coogans blackwood (filter on) ; Terapeak AU blackwood bedside cabinet tasmanian: 0 | chrome: Terapeak AU coogans blackwood (filter on) ; Terapeak AU blackwood bedside cabinet tasmanian: 0",
+ "needs_chrome": false,
  "chrome_hint": "eBay AU sold + Terapeak: 'Coogans blackwood bedside cabinet', 'Coogan's Tasmania pot cupboard', 'Tasmanian blackwood bedside cupboard'. Also Leski, Lawsons, Theodore Bruce, Gibson's, Mossgreen/Leonard Joel archives and LiveAuctioneers/Invaluable: 'Coogan's Tasmania blackwood bedside', 'Tasmanian blackwood pot cupboard'. Also current ASKING on Tasmanian antique dealers and eBay BIN for 'Coogans blackwood bedside' (label as ASKING).",
  "viewing_check": "Check the label is original and stuck to the carcase (photo 3 shows it), the quality of the diamond veneer (lifting, cracks), top and door marks, legs for repairs, lock/key presence, and measure height and width. Photograph any second label or stamp.",
- "rate_note": "All prices AUD, rate 1.0. Local-room hits are cost guides only."
+ "rate_note": "All prices AUD, rate 1.0. Local-room hits are cost guides only.",
+ "chrome_done": true
 }

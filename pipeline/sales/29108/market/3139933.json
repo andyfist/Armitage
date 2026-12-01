@@ -1,7 +1,7 @@
 {
  "cdid": 3139933,
  "lot": 230,
- "identification": "About 100 clear glass lab reagent bottles (narrow-neck, ground-glass stoppers, some red/white/blue plastic stoppers), modern 20th-century laboratory ware, unmarked, dusty. Generic; not antique apothecary shop bottles.",
+ "identification": "About 100 small clear glass laboratory reagent bottles, mostly small sizes, some with glass stoppers and many with red plastic screw caps.",
  "entries": [
   {
    "kind": "SOLD",
@@ -101,11 +101,48 @@
    "url": "gowans lot id 403564",
    "same_item": "category guide",
    "note": "Vintage apothecary bottles etc; likely older shop bottles. Paid locally, not resale. (database record, no page opened; AUD, no conversion)"
+  },
+  {
+   "kind": "SOLD",
+   "price": 38.27,
+   "currency": "AUD",
+   "aud_price": 38.27,
+   "date": "2026-08-13",
+   "venue": "eBay AU",
+   "url": "https://www.ebay.com.au/itm/206415610386",
+   "same_item": "close",
+   "note": "2 vintage glass apothecary chemist bottles with glass stoppers",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": 36.87,
+   "currency": "AUD",
+   "aud_price": 36.87,
+   "date": "2026-03-26",
+   "venue": "eBay AU",
+   "url": "https://www.ebay.com.au/itm/227263282188",
+   "same_item": "close",
+   "note": "4 vintage small chemist glass apothecary bottles and stoppers",
+   "via": "chrome"
+  },
+  {
+   "kind": "SOLD",
+   "price": 29.12,
+   "currency": "AUD",
+   "aud_price": 29.12,
+   "date": "2026-01-01",
+   "venue": "eBay AU",
+   "url": "https://www.ebay.com.au/itm/184795028417",
+   "same_item": "close",
+   "note": "Stoppered reagent bottle clear glass",
+   "via": "chrome"
   }
  ],
- "searches_tried": "pipeline/comps.py: 'reagent bottles' (no hits), 'apothecary bottles' (17 hits, 8 sold), 'laboratory glass stoppered' (no hits); work/comps.py 'reagent bottles' (none). Generic item, stopped early.",
- "needs_chrome": true,
+ "searches_tried": "pipeline/comps.py: 'reagent bottles' (no hits), 'apothecary bottles' (17 hits, 8 sold), 'laboratory glass stoppered' (no hits); work/comps.py 'reagent bottles' (none). Generic item, stopped early. | chrome: Terapeak AU apothecary bottle glass stopper (see lot 42) | chrome: Terapeak AU apothecary bottle glass stopper (see lot 42)",
+ "needs_chrome": false,
  "chrome_hint": "eBay AU sold + Terapeak: 'reagent bottle ground glass stopper lot', 'laboratory glass bottles job lot', 'chemistry bottles stoppered bulk', 'vintage lab glass bottles lot'. Check sold lots of 50+ bottles and per-bottle price. Also LiveAuctioneers/Invaluable 'lab glass reagent bottles lot'.",
- "viewing_check": "Count the bottles, check for chips on stopper/neck rims and cracks, whether stoppers match, any moulded maker marks (Pyrex, Schott, AGEE) or etched labels on bases, and cloudy glass inside.",
- "rate_note": "All prices already AUD; no conversion."
+ "viewing_check": "Count glass-stoppered ones.",
+ "rate_note": "All prices already AUD; no conversion.",
+ "chrome_done": true
 }

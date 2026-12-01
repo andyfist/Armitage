@@ -1,66 +1,22 @@
 {
  "cdid": 3140145,
  "lot": 442,
- "identification": "Two clear tubs of new generic stretched canvases (retail multipack, packaging insert visible, no maker named) plus black A3 (29.7 x 42 cm) 'bd' brand photo frames. Generic art supplies, low resale.",
+ "identification": "Two tubs of new stretched primed artist canvases (various sizes) and new black A3 photo frames",
  "entries": [
   {
    "kind": "SOLD",
-   "price": "$55",
+   "price": 17.36,
    "currency": "AUD",
-   "aud_price": 55,
-   "date": "2026-10-21",
-   "venue": "Armitage Auctions, Launceston sale 28838 lot 546 (paid locally)",
-   "url": "https://armitage.bidsonline.com.au/catalogue_detail.aspx?cdid=3090563&chid=28838&category=ALL&style=group",
-   "same_item": "close",
-   "note": "Quantity of primed and stretched canvases; local room, cost guide only, not resale. Database record."
-  },
-  {
-   "kind": "SOLD",
-   "price": "$70",
-   "currency": "AUD",
-   "aud_price": 70,
-   "date": "2026-10-11",
-   "venue": "Gowans Auctions, Hobart (paid locally)",
-   "url": "gowans lot id 443861",
-   "same_item": "close",
-   "note": "Qty of stretched canvases; local room, cost guide only. Database record."
-  },
-  {
-   "kind": "SOLD",
-   "price": "$65",
-   "currency": "AUD",
-   "aud_price": 65,
-   "date": "2026-10-04",
-   "venue": "Gowans Auctions, Hobart (paid locally)",
-   "url": "gowans lot id 442421",
-   "same_item": "close",
-   "note": "Qty of stretched canvases; local room, cost guide only."
-  },
-  {
-   "kind": "SOLD",
-   "price": "$100",
-   "currency": "AUD",
-   "aud_price": 100,
-   "date": "2026-04-20",
-   "venue": "Gowans Auctions, Hobart (paid locally)",
-   "url": "gowans lot id 404506",
-   "same_item": "close",
-   "note": "Qty of stretched canvases; local room, cost guide only; top of range."
-  },
-  {
-   "kind": "SOLD",
-   "price": "$70",
-   "currency": "AUD",
-   "aud_price": 70,
-   "date": "2025-11-24",
-   "venue": "Gowans Auctions, Hobart (paid locally)",
-   "url": "gowans id 377426",
+   "aud_price": 17.36,
+   "date": "2023-12-27",
+   "venue": "eBay AU",
+   "url": "https://www.ebay.com.au/itm/272575608915",
    "same_item": "category guide",
-   "note": "Box of artist canvases etc, 7 bids; local room, cost guide only."
+   "note": "5 small blank stretched canvases",
+   "via": "chrome"
   }
  ],
- "searches_tried": "pipeline comps.py: 'stretched canvas' (12 Armitage/Gowans hits, median $65, no resale comps); 'picture frames A3' (nothing); work/comps.py: 'artist canvas' (Gowans canvas lots $45-90, rest irrelevant art/book results). Generic item, stopped early.",
- "needs_chrome": true,
- "chrome_hint": "eBay AU sold: 'bulk stretched canvas lot'; 'artist canvas multipack new'; 'A3 black photo frame bulk'. Check Officeworks/Spotlight/Bunnings new retail for stretched canvas multipacks and A3 frames for the new retail ASKING entry.",
- "viewing_check": "Count canvases per tub, sizes and brand on the packaging insert, and whether the A3 frames number more than a few. Otherwise nothing."
+ "searches_tried": " | chrome: Terapeak AU sold 3y: stretched canvas bulk lot blank (1)",
+ "needs_chrome": false,
+ "chrome_done": true
 }
