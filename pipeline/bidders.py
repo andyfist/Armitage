@@ -111,6 +111,15 @@ def parse_who(h):
     return {'no': num, 'town': town, 'state': state, 'autobid': autobid}
 
 
+PAST_ESTIMATE = 2.5   # a bid this many times the top estimate (and $100+) flags the lot for a fresh look
+
+
+def estimate_top(est):
+    """'50-70' -> 70.0; '' or unreadable -> 0."""
+    nums = [float(x) for x in re.findall(r'\d+(?:\.\d+)?', (est or '').replace(',', ''))]
+    return max(nums) if nums else 0.0
+
+
 def bidder_key(p):
     """Bidder numbers are account numbers that persist across sales; the town is self-typed."""
     return p['no'] or (p['town'].lower() or '?')
@@ -289,6 +298,13 @@ def main():
         crowd = len(seen) >= 4 or len(hist) >= 8
         if crowd:
             score += 1
+        # a bid far past the estimate means someone knows something (lot 1311, 1 Dec 2026: unsigned oil, $215 vs $50-70)
+        past_est = ''
+        est_top = estimate_top(b.get('estimate'))
+        bid_now = money(b.get('current_bid'))
+        if est_top and bid_now >= 100 and bid_now >= PAST_ESTIMATE * est_top:
+            past_est = f"bid ${bid_now:,.0f} is {bid_now / est_top:.1f}x the top estimate ${est_top:,.0f}"
+            score += 2
         if score == 0:
             continue
         leader = max(seen.values(), key=lambda e: e['top'])
@@ -308,7 +324,9 @@ def main():
                         'max_hammer': mx, 'current_bid': money(b.get('current_bid')), 'bid_count': len(hist), 'close': b.get('close') or r.get('close'),
                         'score': score, 'crowd': crowd, 'leader': leader['who'], 'researched': researched,
                         'bidders': sorted(seen.values(), key=lambda e: -e['top']),
-                        'why': '; '.join(f"{e['who']} ({', '.join(e['tags'])})" for e in seen.values() if e['tags']) + ('; 4 or more bidders' if crowd else '')})
+                        'past_estimate': past_est,
+                        'why': '; '.join(f"{e['who']} ({', '.join(e['tags'])})" for e in seen.values() if e['tags']) + ('; 4 or more bidders' if crowd else '')
+                               + (f'; {past_est}' if past_est else '')})
     flagged.sort(key=lambda f: (-f['score'], -f['current_bid']))
 
     # what to do about the flagged lots the funnel has not valued

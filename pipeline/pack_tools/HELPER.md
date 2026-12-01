@@ -91,7 +91,7 @@ return window.__r=JSON.stringify({error:/something went wrong|pardon our interru
 - Books: see the book section below.
 - `database_hints` in the chunk file come from our own price databases and were not checked against the page: open the page before you count one.
 
-**Known dead ends (27-28 Nov 2026), don't spend time on them:** WorthPoint, LiveAuctioneers, Invaluable and the-saleroom hide prices (not signed in; an individual lot page reached from a web search sometimes still shows its price, and then it counts). aasd.com.au and artrecord.com stop at a "checking your browser" page. Google Lens cannot fetch Armitage photo links (describe the item in a normal image search instead).
+**Known dead ends (27-28 Nov 2026), don't spend time on them:** WorthPoint, LiveAuctioneers, Invaluable and the-saleroom hide prices (not signed in; an individual lot page reached from a web search sometimes still shows its price, and then it counts). aasd.com.au and artrecord.com stop at a "checking your browser" page. Google Lens cannot open an Armitage *lot page* link, but it can fetch a bare *photo* link (`https://lens.google.com/uploadbyurl?url=<photo link>`; tested 1 Dec 2026).
 
 ### Step 4: save the lot
 
@@ -105,6 +105,7 @@ python3 tools/run.py save <CHUNK> <<'LOTJSON'
               "venue": "eBay AU (Terapeak)", "url": "https://www.ebay.com.au/itm/123456789012",
               "same_item": "yes", "note": "same model, used, working"}],
  "titles": [],
+ "reverse_image": [], "open_list": [],
  "resale_estimate": "A$550-700", "max_hammer": 250, "max_note": "",
  "escalate": false, "escalate_why": "",
  "doubts": "anything unsure, anything the cloud scan got wrong, how many sales the max rests on",
@@ -157,11 +158,15 @@ return window.__r=JSON.stringify(out);})()
 - **AbeBooks cannot clear a scarce book.** Anything printed before about 1900, privately or locally printed, Tasmanian or early Australian history, signed or inscribed, or with only modern reprints listed, also gets a Terapeak search, and a look at the `database_hints` for the lot. No copies for sale can mean rare, not worthless.
 - A book is only worth chasing if that edition can sell for hundreds or thousands. A box is worth the sum of the titles worth selling.
 - In `viewing_check`, say exactly what Andy must open and look at (title page date, printing line, signature, jacket) for each title that depends on the edition.
+- **Sets and series** (several books by one author or in one series, such as a run of Famous Five or a Tolkien set): add `open_list`, every volume by name, earliest published first, each with what its first edition looks like and roughly what a first is worth: `[{"title": "Five on a Treasure Island (1942)", "first_looks_like": "Hodder & Stoughton 1942, no later printings listed", "first_worth": "A$300-1,500 in jacket"}]`. Copy the volumes worth checking into `viewing_check` in that order. Lot 40 on 1 Dec 2026 was let go with books 1 to 8 of its Famous Five unopened: a set is not done while one volume that could matter is unchecked.
 
 ## Art (Part B)
 
 - One row in `titles` per artwork, including each picture in a group or box lot: `{"title": "artist, subject, medium, size", "value_note": "...", "verdict": "...", "url": "..."}`.
 - For each: read the signature and any label or inscription front and back (enlarged view), look up the artist (DAAO, Design and Art Australia Online, helps), and decide whether it is an original, a limited print (edition number, pencil signature) or a decorative reproduction.
+- **Read the back as closely as the front.** This covers gallery, framer and exhibition labels, canvas or board makers' stamps (they date the work: e.g. "Winsor & Newton Limited, 38 Rathbone Place" means London, after 1882), and pencil or ink on the stretcher or backing. Put every one in `marks_seen`.
+- **Every art lot gets a reverse image search, signed or not** (lot 1311 on 1 Dec 2026 was an unsigned oil bid to 3x its estimate that nobody searched). For the front photo of each work, and any photo of a signature or label, open `https://lens.google.com/uploadbyurl?url=<photo link from the chunk file>`. If Lens is blocked or finds nothing useful, try `https://www.bing.com/images/search?view=detailv2&iss=sbi&q=imgurl:<photo link>`, then `https://yandex.com/images/search?rpt=imageview&url=<photo link>`. Save the top matches in `reverse_image`: `[{"engine": "google lens", "match": "what it says the work is", "kind": "exact | same composition | similar", "url": "..."}]`. `exact` means this same work or image sold or shown before; `same composition` means a print or copy of a known painting. If every engine fails, save one row with `"kind": "failed"` and say why in `match`.
+- Use the matches to settle the identification before pricing. A reproduction of a famous painting gets one line.
 - Find dated SOLD prices for that artist in a similar size and medium: Terapeak, then the auction houses above. One sale of a similar work is thin: say so.
 - Andy skips cheap art. Say plainly when an artwork could not clear $200 profit; a common reproduction gets one line.
 

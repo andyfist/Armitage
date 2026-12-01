@@ -259,6 +259,11 @@ def validate(r, lots, cid):
         ts = r.get('titles')
         if not isinstance(ts, list) or not ts or not all(isinstance(t, dict) and str(t.get('title') or '').strip() and str(t.get('verdict') or '').strip() for t in ts):
             errs.append('titles: book and art lots need one row per book title or artwork, each with "title" and "verdict"')
+    if part == 'B' and not cannot:
+        ri = r.get('reverse_image')
+        if not isinstance(ri, list) or not ri or not all(isinstance(x, dict) and str(x.get('engine') or '').strip() and str(x.get('kind') or '').strip() for x in ri):
+            errs.append('reverse_image: every art lot needs a reverse image search of its front photo (Google Lens, then Bing, then Yandex); '
+                        'one row per match with "engine", "match", "kind" and "url", or one row with "kind": "failed" saying why every engine failed')
     if not str(r.get('resale_estimate') or '').strip():
         errs.append('resale_estimate: give a figure or range in A$ (or "under A$50")')
     r['escalate'] = truthy(r.get('escalate'))
