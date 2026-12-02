@@ -74,3 +74,11 @@ One line per lot that made real money after the funnel let it go: where it fell 
 - 2026-11-11 Armitage 28978 lot 2059: $340 for "PAIR OF 10 PANE FRENCH DOORS H..." fell out at scan: skipped (Common painted French doors, building salvage of modest value.); words: pane french
 - 2026-11-11 Armitage 28978 lot 2061: $340 for "PAIR OF 10 PANE FRENCH DOORS H..." fell out at scan: skipped (Common painted French doors, building salvage of modest value.); words: pane french
 - 2026-11-11 Armitage 28978 lot 2055: $315 for "PAIR OF 8 PANE FRENCH DOORS H-..." fell out at scan: skipped (Salvage doors with modest resale.); words: pane french
+- 2026-12-02 Armitage 29108 lot 117: $400 for "AVIATOR STYLE CHAIR WITH TAN L..." fell out at bid check: FAIL (max hammer $0 from a median SOLD of $240 does not clear the current bid $0); words: aviator chair tan
+- 2026-12-02 Armitage 29108 lot 99: $370 for "CAST IRON BASED COPPER & BRASS..." fell out at bid check: DROP (no sold evidence and a weak photo score); words: cast based
+- 2026-12-02 Armitage 29108 lot 130: $335 for "2 GLASS LIDDED DISPLAY LOLLY D..." fell out at scan: skipped (Modern decor glass, low value); words: lidded display lolly
+- 2026-12-02 Armitage 29108 lot 40: $325 for "MID-CENTURY NOVELS INCLUDING E..." fell out at bid check: FAIL (max hammer $0 from a median SOLD of $230 does not clear the current bid $0); words: mid novels
+- 2026-12-02 Armitage 29108 lot 111: $325 for "VINTAGE WOOL WINDER" fell out at bid check: FAIL (max hammer $0 from a median SOLD of $48 does not clear the current bid $0); words: wool winder
+- 2026-12-02 Armitage 29108 lot 448: $320 for "2 TASMANIAN COPPER ART GALLERY..." fell out at bid check: FAIL (max hammer $0 from a median SOLD of $41 does not clear the current bid $205); words: tasmanian art gallery
+- 2026-12-02 Armitage 29108 lot 433: $310 for "QUANTITY OF JOHNSON BROS. 'TWA..." fell out at bid check: FAIL (max hammer $0 from a median SOLD of $21 does not clear the current bid $140); words: johnson bros twa
+- 2026-12-02 Armitage 29108 lot 605: $300 for "4 OAK CASED WALL PHONES, VARIO..." fell out at bid check: FAIL (max hammer $0 from a median SOLD of $211 does not clear the current bid $230); words: oak wall phones vario
