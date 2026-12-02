@@ -131,3 +131,19 @@ One line per lot that made real money after the funnel let it go: where it fell 
 - 2026-12-02 Armitage 29110 lot 1175: $320 for "A NEW AFGHAN KAZAK FLATWEAVE R..." fell out at scan: skipped (New commercial kilim runner, limited resale.); words: afghan kazak flatweave
 - 2026-12-02 Armitage 29110 lot 1251: $320 for "PINE TOP TURNED LEG FARMHOUSE ..." fell out at scan: skipped (Common colonial pine farmhouse table, usually under $250.); words: pine turned leg farmhouse
 - 2026-12-02 Armitage 29110 lot 1328: $320 for "SIGNED OIL PAINTING 'FLORAL ST..." fell out at scan: skipped (Commercial decorative floral oil; value mostly in the frame.); words: floral
+- 2026-12-02 Armitage 29111 lot 1450: $3,200 for "2005 HOLDEN COMMODORE BERLINA ..." fell out at rules: excluded (motor vehicle); words: holden commodore berlina
+- 2026-12-02 Armitage 29111 lot 1451: $2,100 for "2009 BT-50 2 WHEEL DRIVE FLAT ..." fell out at rules: excluded (motor vehicle); words: wheel drive flat
+- 2026-12-02 Armitage 29111 lot 1454: $1,900 for "2025 RED SHOPRIDER RAIN RIDER ..." fell out at rules: excluded (motor vehicle); words: shoprider rain rider
+- 2026-12-02 Armitage 29111 lot 1449: $1,700 for "1980 DATSUN 1200 MANUAL UTE, U..." fell out at rules: excluded (motor vehicle); words: datsun manual ute
+- 2026-12-02 Armitage 29111 lot 1572: $1,175 for "FRAMED EXCLUSIVE HAWTHORN 2008..." fell out at bid check: FAIL (max hammer $55 from a median SOLD of $318 does not clear the current bid $325); words: exclusive hawthorn
+- 2026-12-02 Armitage 29111 lot 1500: $700 for "MAKITA LS1019 260MM SLIDE COMP..." fell out at rules: excluded (heavy or bulky); words: makita ls1019 260mm slide comp
+- 2026-12-02 Armitage 29111 lot 1577: $490 for "S25 ULTRA SMART PHONE - UNUSED" fell out at scan: skipped (Likely a clone of the Galaxy S25 Ultra, not genuine Samsung; low value.); words: s25 ultra smart phone unused
+- 2026-12-02 Armitage 29111 lot 1455: $450 for "1950'S JEEP PEDAL CAR" fell out at bid check: FAIL (max hammer $295 from a median SOLD of $659 does not clear the current bid $300); words: jeep pedal car
+- 2026-12-02 Armitage 29111 lot 1613: $380 for "BRASS & METAL WEATHER VANE FEA..." fell out at scan: skipped (Modern decorative horse weathervane, moderate value only.); words: weather vane fea
+- 2026-12-02 Armitage 29111 lot 1506: $350 for "MASPORT P60 MASTER PRESSURE WA..." fell out at rules: excluded (heavy or bulky); words: masport p60 master pressure
+- 2026-12-02 Armitage 29111 lot 1803: $325 for "TIMBER CRATE WITH WOOD WORKKIN..." fell out at bid check: FAIL (max hammer $0 from a median SOLD of $98 does not clear the current bid $45); words: timber crate workkin
+- 2026-12-02 Armitage 29111 lot 1615: $320 for "2 PRINT TRAYS" fell out at scan: skipped (Common printers type trays, $20-40 each.); words: trays
+- 2026-12-02 Armitage 29111 lot 1521: $300 for "PASLODE IMPULSE NAILER GUN - A..." fell out at bid check: FAIL (max hammer $125 from a median SOLD of $417 does not clear the current bid $250); words: paslode impulse nailer gun
+- 2026-12-02 Armitage 29113 lot 2080: $675 for "PETROL ROTARY HOE" fell out at scan: skipped (Old unbranded rusty rotary hoe, low resale.); words: petrol rotary hoe
+- 2026-12-02 Armitage 29113 lot 2079: $520 for "HONDA HRN 216 SELF PROPELLED M..." fell out at rules: excluded (heavy or bulky); words: honda hrn self propelled
+- 2026-12-02 Armitage 29113 lot 1995: $340 for "HONDA PETROL ROTARY HOE" fell out at rules: excluded (motor vehicle); words: honda petrol rotary hoe
