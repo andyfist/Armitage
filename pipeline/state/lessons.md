@@ -96,3 +96,38 @@ One line per lot that made real money after the funnel let it go: where it fell 
 - 2026-12-02 Armitage 29109 lot 1009: $320 for "OMEGA 1970'S MANUAL WIND LADIE..." fell out at bid check: FAIL (max hammer $0 from a median SOLD of $220 does not clear the current bid $0); words: omega manual wind ladie
 - 2026-12-02 Armitage 29109 lot 698: $300 for "COLLECTION OF PREDOMINANTLY ST..." fell out at bid check: FAIL (max hammer $0 from a median SOLD of $37 does not clear the current bid $140); words: predominantly
 - 2026-12-02 Armitage 29109 lot 725: $300 for "COLLECTION OF MOSTLY STERLING ..." fell out at bid check: FAIL (max hammer $0 from a median SOLD of $67 does not clear the current bid $130); words: mostly sterling
+- 2026-12-02 Armitage 29110 lot 1219: $11,510 for "FIGURED SATINWOOD STRETCHER BA..." fell out at bid check: FAIL (max hammer $0 from a median SOLD of $80 does not clear the current bid $80); words: figured satinwood stretcher
+- 2026-12-02 Armitage 29110 lot 1136: $5,000 for "OUTSTANDING SET OF 5 GEORGE PE..." fell out at bid check: FAIL (max hammer $355 from a median SOLD of $750 does not clear the current bid $3,150); words: outstanding george
+- 2026-12-02 Armitage 29110 lot 1166: $1,310 for "ALISON COOPER-WHITE OIL ON BOA..." fell out at scan: skipped (Contemporary decorative wildlife painting by a regional artist with limited secondary mark); words: alison cooper boa
+- 2026-12-02 Armitage 29110 lot 2456: $1,260 for "PAIR OF BLUE LEATHER STRESSLE..." fell out at bid check: FAIL (max hammer $265 from a median SOLD of $622 does not clear the current bid $300); words: leather stressle
+- 2026-12-02 Armitage 29110 lot 2394: $1,060 for "TREK EVOLUTION 4 MOBILITY SCOO..." fell out at rules: excluded (motor vehicle); words: trek evolution mobility scoo
+- 2026-12-02 Armitage 29110 lot 1267: $900 for "FINE CARVED FRENCH WALNUT DOUB..." fell out at rules: excluded (large furniture); words: carved french walnut doub
+- 2026-12-02 Armitage 29110 lot 2505: $770 for "BLACKWOOD DISPLAY CABINET H-19..." fell out at bid check: FAIL (max hammer $0 from a median SOLD of $102 does not clear the current bid $0); words: blackwood display cabinet
+- 2026-12-02 Armitage 29110 lot 1107: $720 for "JUDITH WILLS OIL 'STILL LIFE W..." fell out at scan: skipped (Decorative still life by little-known artist.); words: judith wills still life
+- 2026-12-02 Armitage 29110 lot 1133: $700 for "PAIR OF BLACKWOOD GEORGE PEDDL..." fell out at bid check: FAIL (max hammer $355 from a median SOLD of $750 does not clear the current bid $480); words: blackwood george peddl
+- 2026-12-02 Armitage 29110 lot 1195: $660 for "OAK & ELM WINDSOR CHAIR C1860" fell out at bid check: FAIL (max hammer $70 from a median SOLD of $340 does not clear the current bid $570); words: oak elm windsor chair c1860
+- 2026-12-02 Armitage 29110 lot 2461: $620 for "2 MICROSUEDE ARMCHAIRS ON WOOD..." fell out at scan: skipped (Modern used recliners, modest resale, brand unconfirmed.); words: microsuede armchairs
+- 2026-12-02 Armitage 29110 lot 1287: $610 for "JARRAH REFECTORY STYLE DINING ..." fell out at rules: excluded (large furniture); words: jarrah refectory dining
+- 2026-12-02 Armitage 29110 lot 1190: $600 for "A HAND-KNOTTED TRIBAL PERSIAN ..." fell out at rules: excluded (heavy or bulky); words: knotted tribal persian
+- 2026-12-02 Armitage 29110 lot 1220: $600 for "A HAND-KNOTTED PERSIAN KASHAN ..." fell out at rules: excluded (heavy or bulky); words: knotted persian kashan
+- 2026-12-02 Armitage 29110 lot 1281: $570 for "SET 6 CANE BACK DINING CHAIRS" fell out at scan: skipped (Common mid century cane back chairs, low resale); words: cane back dining chairs
+- 2026-12-02 Armitage 29110 lot 1258: $560 for "RUSTIC OREGON PINE OPEN SHELF ..." fell out at scan: skipped (Plain rustic pine shelf, modest furniture value.); words: rustic oregon pine open shelf
+- 2026-12-02 Armitage 29110 lot 1222: $540 for "FRENCH KINGWOOD INLAID LADIES ..." fell out at rules: excluded (large furniture); words: french kingwood inlaid ladies
+- 2026-12-02 Armitage 29110 lot 1331: $510 for "SCANDINAVIAN PINE BIEDERMEIER ..." fell out at rules: excluded (large furniture); words: scandinavian pine biedermeier
+- 2026-12-02 Armitage 29110 lot 1131: $460 for "BALTIC PINE CHEST OF DRAWERS H..." fell out at rules: excluded (large furniture); words: baltic pine chest
+- 2026-12-02 Armitage 29110 lot 1176: $460 for "LARGE GILT FRAMED BEVELLED WAL..." fell out at scan: skipped (Modern reproduction gilt mirror, low resale.); words: gilt bevelled wal
+- 2026-12-02 Armitage 29110 lot 2482: $460 for "OAK SIDEBOARD H-91 W-165 D-50 ..." fell out at rules: excluded (large furniture); words: oak sideboard
+- 2026-12-02 Armitage 29110 lot 1239: $440 for "HUON PINE & BLACKWOOD CHEST OF..." fell out at bid check: FAIL (max hammer $125 from a median SOLD of $420 does not clear the current bid $270); words: huon pine blackwood chest
+- 2026-12-02 Armitage 29110 lot 1182: $420 for "BIRDSEYE HUON PINE FRAMED ENGR..." fell out at bid check: FAIL (max hammer $110 from a median SOLD of $400 does not clear the current bid $120); words: birdseye huon pine engr
+- 2026-12-02 Armitage 29110 lot 1212: $420 for "SET OF 3 CEDAR LEATHER UPHOLST..." fell out at scan: skipped (Set of three standard bar-back dining chairs, modest value.); words: cedar leather upholst
+- 2026-12-02 Armitage 29110 lot 1235: $415 for "OAK JACOBEAN STYLE SIDEBOARD H..." fell out at rules: excluded (large furniture); words: oak jacobean sideboard
+- 2026-12-02 Armitage 29110 lot 1255: $410 for "LARGE MOBILE OAK TOP KITCHEN W..." fell out at rules: excluded (heavy or bulky); words: mobile oak kitchen
+- 2026-12-02 Armitage 29110 lot 1273: $405 for "UPHOLSTERED WINGBACK ARM CHAIR..." fell out at scan: skipped (Modern reproduction wingback, low resale); words: upholstered wingback arm chair
+- 2026-12-02 Armitage 29110 lot 1270: $400 for "A TRIBAL PERSIAN NAHAVAND RUG ..." fell out at rules: excluded (heavy or bulky); words: tribal persian nahavand rug
+- 2026-12-02 Armitage 29110 lot 1299: $360 for "MAHOGANY 4 LEGGED SIDEBOARD C1..." fell out at rules: excluded (large furniture); words: mahogany legged sideboard
+- 2026-12-02 Armitage 29110 lot 2403: $360 for "PINE & METAL DOUBLE BED WITH I..." fell out at rules: excluded (large furniture); words: pine bed
+- 2026-12-02 Armitage 29110 lot 1191: $330 for "FRENCH FRUITWOOD & MARBLE TOP ..." fell out at scan: skipped (Common French bedside cabinet, modest value.); words: french fruitwood marble
+- 2026-12-02 Armitage 29110 lot 1173: $320 for "A NOMADIC PERSIAN QASHQAI TENT..." fell out at scan: skipped (Dealer consignment new or recent kilim; retail-style item with limited auction resale.); words: nomadic persian qashqai tent
+- 2026-12-02 Armitage 29110 lot 1175: $320 for "A NEW AFGHAN KAZAK FLATWEAVE R..." fell out at scan: skipped (New commercial kilim runner, limited resale.); words: afghan kazak flatweave
+- 2026-12-02 Armitage 29110 lot 1251: $320 for "PINE TOP TURNED LEG FARMHOUSE ..." fell out at scan: skipped (Common colonial pine farmhouse table, usually under $250.); words: pine turned leg farmhouse
+- 2026-12-02 Armitage 29110 lot 1328: $320 for "SIGNED OIL PAINTING 'FLORAL ST..." fell out at scan: skipped (Commercial decorative floral oil; value mostly in the frame.); words: floral
