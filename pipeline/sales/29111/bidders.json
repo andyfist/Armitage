@@ -1,5 +1,5 @@
 {
- "checked": "02/12/2026 13:28 AEDT",
+ "checked": "02/12/2026 15:28 AEDT",
  "closing_today": 377,
  "all_closed": false,
  "flagged": [
@@ -74,14 +74,25 @@
    "category": "",
    "status": "FAIL",
    "max_hammer": 0,
-   "current_bid": 60.0,
-   "bid_count": 8,
+   "current_bid": 65.0,
+   "bid_count": 9,
    "close": "2/12/2026 8:31:20 PM ADST",
    "score": 4,
    "crowd": true,
-   "leader": "47697 - Moonee Ponds, VIC",
+   "leader": "55649 - INVERMAY, TAS",
    "researched": true,
    "bidders": [
+    {
+     "who": "55649 - INVERMAY, TAS",
+     "no": "55649",
+     "town": "Invermay",
+     "state": "TAS",
+     "n": 1,
+     "top": 65.0,
+     "tags": [
+      "seen in 139 sales"
+     ]
+    },
     {
      "who": "47697 - Moonee Ponds, VIC",
      "no": "47697",
@@ -140,7 +151,7 @@
     }
    ],
    "past_estimate": "",
-   "why": "47697 - Moonee Ponds, VIC (interstate, seen in 48 sales); 55622 - St. Helens, TAS - AutoBid (seen in 42 sales); 122213 - Westbury, TAS (seen in 146 sales); 53311 - Ross, TAS (seen in 131 sales); 229013 - Launceston, (seen in 70 sales); 4 or more bidders"
+   "why": "55649 - INVERMAY, TAS (seen in 139 sales); 47697 - Moonee Ponds, VIC (interstate, seen in 48 sales); 55622 - St. Helens, TAS - AutoBid (seen in 42 sales); 122213 - Westbury, TAS (seen in 146 sales); 53311 - Ross, TAS (seen in 131 sales); 229013 - Launceston, (seen in 70 sales); 4 or more bidders"
   },
   {
    "cdid": 3138392,
@@ -389,7 +400,7 @@
      "n": 1,
      "top": 130.0,
      "tags": [
-      "seen in 4 sales"
+      "seen in 5 sales"
      ]
     },
     {
@@ -400,7 +411,7 @@
      "n": 6,
      "top": 125.0,
      "tags": [
-      "seen in 32 sales"
+      "seen in 33 sales"
      ]
     },
     {
@@ -455,7 +466,7 @@
      "n": 1,
      "top": 15.0,
      "tags": [
-      "seen in 128 sales"
+      "seen in 129 sales"
      ]
     },
     {
@@ -471,7 +482,92 @@
     }
    ],
    "past_estimate": "bid $130 is 2.9x the top estimate $45",
-   "why": "76384 - Deloraine, TAS (seen in 4 sales); 259061 - Blackstone Heights, (seen in 32 sales); 142868 - Perth, - AutoBid (seen in 24 sales); 122213 - Westbury, TAS (seen in 146 sales); 47341 - Lilydale, TAS (seen in 142 sales); 57210 - nunamara, TAS (seen in 9 sales); 47658 - Lilydale, TAS (seen in 128 sales); 66584 - RIVERSIDE, TAS (seen in 91 sales); 4 or more bidders; bid $130 is 2.9x the top estimate $45"
+   "why": "76384 - Deloraine, TAS (seen in 5 sales); 259061 - Blackstone Heights, (seen in 33 sales); 142868 - Perth, - AutoBid (seen in 24 sales); 122213 - Westbury, TAS (seen in 146 sales); 47341 - Lilydale, TAS (seen in 142 sales); 57210 - nunamara, TAS (seen in 9 sales); 47658 - Lilydale, TAS (seen in 129 sales); 66584 - RIVERSIDE, TAS (seen in 91 sales); 4 or more bidders; bid $130 is 2.9x the top estimate $45"
+  },
+  {
+   "cdid": 3138394,
+   "lot": 1801,
+   "title": "SYKES-PICKAVANT PULLING KIT",
+   "category": "",
+   "status": "PASS",
+   "max_hammer": 20,
+   "current_bid": 105.0,
+   "bid_count": 20,
+   "close": "2/12/2026 9:40:00 PM ADST",
+   "score": 3,
+   "crowd": true,
+   "leader": "55649 - INVERMAY, TAS",
+   "researched": true,
+   "bidders": [
+    {
+     "who": "55649 - INVERMAY, TAS",
+     "no": "55649",
+     "town": "Invermay",
+     "state": "TAS",
+     "n": 7,
+     "top": 105.0,
+     "tags": [
+      "seen in 139 sales"
+     ]
+    },
+    {
+     "who": "49491 - Deloraine, TAS - AutoBid",
+     "no": "49491",
+     "town": "Deloraine",
+     "state": "TAS",
+     "n": 4,
+     "top": 100.0,
+     "tags": [
+      "seen in 110 sales"
+     ]
+    },
+    {
+     "who": "142868 - Perth,",
+     "no": "142868",
+     "town": "Perth",
+     "state": "TAS",
+     "n": 3,
+     "top": 100.0,
+     "tags": [
+      "seen in 24 sales"
+     ]
+    },
+    {
+     "who": "99087 - GLENGARRY,",
+     "no": "99087",
+     "town": "Glengarry",
+     "state": "",
+     "n": 3,
+     "top": 65.0,
+     "tags": [
+      "seen in 33 sales"
+     ]
+    },
+    {
+     "who": "298003 - Norwood, - AutoBid",
+     "no": "298003",
+     "town": "Norwood",
+     "state": "TAS",
+     "n": 2,
+     "top": 35.0,
+     "tags": [
+      "seen in 8 sales"
+     ]
+    },
+    {
+     "who": "122213 - Westbury, TAS",
+     "no": "122213",
+     "town": "Westbury",
+     "state": "TAS",
+     "n": 1,
+     "top": 10.0,
+     "tags": [
+      "seen in 146 sales"
+     ]
+    }
+   ],
+   "past_estimate": "bid $105 is 2.6x the top estimate $40",
+   "why": "55649 - INVERMAY, TAS (seen in 139 sales); 49491 - Deloraine, TAS - AutoBid (seen in 110 sales); 142868 - Perth, (seen in 24 sales); 99087 - GLENGARRY, (seen in 33 sales); 298003 - Norwood, - AutoBid (seen in 8 sales); 122213 - Westbury, TAS (seen in 146 sales); 4 or more bidders; bid $105 is 2.6x the top estimate $40"
   },
   {
    "cdid": 3138137,
@@ -546,91 +642,6 @@
    ],
    "past_estimate": "bid $100 is 2.5x the top estimate $40",
    "why": "47428 - Yougtown , TAS (seen in 86 sales); 121136 - Deloraine, (seen in 50 sales); 122213 - Westbury, TAS (seen in 146 sales); 90465 - St Helens, TAS (seen in 57 sales); 47604 - Riverside, TAS (seen in 144 sales); 4 or more bidders; bid $100 is 2.5x the top estimate $40"
-  },
-  {
-   "cdid": 3138394,
-   "lot": 1801,
-   "title": "SYKES-PICKAVANT PULLING KIT",
-   "category": "",
-   "status": "PASS",
-   "max_hammer": 20,
-   "current_bid": 100.0,
-   "bid_count": 19,
-   "close": "2/12/2026 9:40:00 PM ADST",
-   "score": 3,
-   "crowd": true,
-   "leader": "49491 - Deloraine, TAS - AutoBid",
-   "researched": true,
-   "bidders": [
-    {
-     "who": "49491 - Deloraine, TAS - AutoBid",
-     "no": "49491",
-     "town": "Deloraine",
-     "state": "TAS",
-     "n": 4,
-     "top": 100.0,
-     "tags": [
-      "seen in 110 sales"
-     ]
-    },
-    {
-     "who": "142868 - Perth,",
-     "no": "142868",
-     "town": "Perth",
-     "state": "TAS",
-     "n": 3,
-     "top": 100.0,
-     "tags": [
-      "seen in 24 sales"
-     ]
-    },
-    {
-     "who": "55649 - INVERMAY, TAS - AutoBid",
-     "no": "55649",
-     "town": "Invermay",
-     "state": "TAS",
-     "n": 6,
-     "top": 80.0,
-     "tags": [
-      "seen in 139 sales"
-     ]
-    },
-    {
-     "who": "99087 - GLENGARRY,",
-     "no": "99087",
-     "town": "Glengarry",
-     "state": "",
-     "n": 3,
-     "top": 65.0,
-     "tags": [
-      "seen in 33 sales"
-     ]
-    },
-    {
-     "who": "298003 - Norwood, - AutoBid",
-     "no": "298003",
-     "town": "Norwood",
-     "state": "TAS",
-     "n": 2,
-     "top": 35.0,
-     "tags": [
-      "seen in 8 sales"
-     ]
-    },
-    {
-     "who": "122213 - Westbury, TAS",
-     "no": "122213",
-     "town": "Westbury",
-     "state": "TAS",
-     "n": 1,
-     "top": 10.0,
-     "tags": [
-      "seen in 146 sales"
-     ]
-    }
-   ],
-   "past_estimate": "bid $100 is 2.5x the top estimate $40",
-   "why": "49491 - Deloraine, TAS - AutoBid (seen in 110 sales); 142868 - Perth, (seen in 24 sales); 55649 - INVERMAY, TAS - AutoBid (seen in 139 sales); 99087 - GLENGARRY, (seen in 33 sales); 298003 - Norwood, - AutoBid (seen in 8 sales); 122213 - Westbury, TAS (seen in 146 sales); 4 or more bidders; bid $100 is 2.5x the top estimate $40"
   },
   {
    "cdid": 3138166,
@@ -723,14 +734,25 @@
    "category": "",
    "status": "NO PHOTOS",
    "max_hammer": 0,
-   "current_bid": 2000.0,
-   "bid_count": 7,
+   "current_bid": 2100.0,
+   "bid_count": 8,
    "close": "2/12/2026 7:44:40 PM ADST",
    "score": 1,
    "crowd": true,
-   "leader": "191310 - Rocherlea ,",
+   "leader": "91350 - Norwood, TAS",
    "researched": false,
    "bidders": [
+    {
+     "who": "91350 - Norwood, TAS",
+     "no": "91350",
+     "town": "Norwood",
+     "state": "TAS",
+     "n": 1,
+     "top": 2100.0,
+     "tags": [
+      "seen in 45 sales"
+     ]
+    },
     {
      "who": "191310 - Rocherlea ,",
      "no": "191310",
@@ -786,7 +808,7 @@
     }
    ],
    "past_estimate": "",
-   "why": "182420 - Summerhill, (seen in 5 sales); 49664 - Perth, TAS (seen in 7 sales); 47604 - Riverside, TAS (seen in 144 sales); 122213 - Westbury, TAS (seen in 146 sales); 4 or more bidders"
+   "why": "91350 - Norwood, TAS (seen in 45 sales); 182420 - Summerhill, (seen in 5 sales); 49664 - Perth, TAS (seen in 7 sales); 47604 - Riverside, TAS (seen in 144 sales); 122213 - Westbury, TAS (seen in 146 sales); 4 or more bidders"
   },
   {
    "cdid": 3138046,
@@ -998,7 +1020,7 @@
      "n": 2,
      "top": 390.0,
      "tags": [
-      "seen in 45 sales"
+      "seen in 47 sales"
      ]
     },
     {
@@ -1009,7 +1031,7 @@
      "n": 2,
      "top": 380.0,
      "tags": [
-      "seen in 44 sales"
+      "seen in 45 sales"
      ]
     },
     {
@@ -1080,7 +1102,7 @@
     }
    ],
    "past_estimate": "",
-   "why": "47434 - Tunnel, TAS - AutoBid (seen in 45 sales); 156020 - Deloraine , (seen in 44 sales); 74227 - Ravenswood, TAS (seen in 108 sales); 55383 - Exeter, TAS - AutoBid (seen in 62 sales); 129140 - Summerhill, (seen in 4 sales); 68277 - Dilston, TAS (seen in 30 sales); 228730 - Riverside, - AutoBid (seen in 51 sales); 122213 - Westbury, TAS (seen in 146 sales); 4 or more bidders"
+   "why": "47434 - Tunnel, TAS - AutoBid (seen in 47 sales); 156020 - Deloraine , (seen in 45 sales); 74227 - Ravenswood, TAS (seen in 108 sales); 55383 - Exeter, TAS - AutoBid (seen in 62 sales); 129140 - Summerhill, (seen in 4 sales); 68277 - Dilston, TAS (seen in 30 sales); 228730 - Riverside, - AutoBid (seen in 51 sales); 122213 - Westbury, TAS (seen in 146 sales); 4 or more bidders"
   },
   {
    "cdid": 3138210,
@@ -1369,29 +1391,221 @@
    "why": "55649 - INVERMAY, TAS - AutoBid (seen in 139 sales); 48580 - Nile, TAS (seen in 31 sales); 47877 - Rosevale, TAS - AutoBid (seen in 13 sales); 142868 - Perth, (seen in 24 sales); 49664 - Perth, TAS (seen in 7 sales); 49073 - South Launceston , TAS - AutoBid (seen in 43 sales); 152164 - Rosevale , (seen in 36 sales); 196786 - Winkleigh, TAS (seen in 71 sales); 122213 - Westbury, TAS (seen in 146 sales); 4 or more bidders"
   },
   {
+   "cdid": 3138399,
+   "lot": 1806,
+   "title": "2 TRAYS WITH PRUNERS, FISKARS ...",
+   "category": "",
+   "status": "FAIL",
+   "max_hammer": 0,
+   "current_bid": 190.0,
+   "bid_count": 26,
+   "close": "2/12/2026 9:41:40 PM ADST",
+   "score": 1,
+   "crowd": true,
+   "leader": "49902 - Launceston, TAS - AutoBid",
+   "researched": true,
+   "bidders": [
+    {
+     "who": "49902 - Launceston, TAS - AutoBid",
+     "no": "49902",
+     "town": "Launceston",
+     "state": "TAS",
+     "n": 4,
+     "top": 190.0,
+     "tags": [
+      "seen in 11 sales"
+     ]
+    },
+    {
+     "who": "47764 - Newstead, TAS - AutoBid",
+     "no": "47764",
+     "town": "Newstead",
+     "state": "TAS",
+     "n": 7,
+     "top": 185.0,
+     "tags": [
+      "seen in 51 sales"
+     ]
+    },
+    {
+     "who": "162680 - Newtown, - AutoBid",
+     "no": "162680",
+     "town": "Newtown",
+     "state": "",
+     "n": 2,
+     "top": 100.0,
+     "tags": [
+      "seen in 34 sales"
+     ]
+    },
+    {
+     "who": "54441 - Launceston, TAS",
+     "no": "54441",
+     "town": "Launceston",
+     "state": "TAS",
+     "n": 1,
+     "top": 75.0,
+     "tags": [
+      "seen in 67 sales"
+     ]
+    },
+    {
+     "who": "56030 - PROSPECT VALE, TAS - AutoBid",
+     "no": "56030",
+     "town": "Prospect Vale",
+     "state": "TAS",
+     "n": 6,
+     "top": 70.0,
+     "tags": [
+      "seen in 47 sales"
+     ]
+    },
+    {
+     "who": "142868 - Perth,",
+     "no": "142868",
+     "town": "Perth",
+     "state": "TAS",
+     "n": 2,
+     "top": 70.0,
+     "tags": [
+      "seen in 24 sales"
+     ]
+    },
+    {
+     "who": "196037 - Devon Hills,",
+     "no": "196037",
+     "town": "Devon Hills",
+     "state": "",
+     "n": 1,
+     "top": 50.0,
+     "tags": [
+      "seen in 39 sales"
+     ]
+    },
+    {
+     "who": "78400 - Karoola, TAS",
+     "no": "78400",
+     "town": "Karoola",
+     "state": "TAS",
+     "n": 2,
+     "top": 40.0,
+     "tags": [
+      "seen in 49 sales"
+     ]
+    },
+    {
+     "who": "74227 - Ravenswood, TAS",
+     "no": "74227",
+     "town": "Ravenswood",
+     "state": "TAS",
+     "n": 1,
+     "top": 20.0,
+     "tags": [
+      "seen in 108 sales"
+     ]
+    }
+   ],
+   "past_estimate": "",
+   "why": "49902 - Launceston, TAS - AutoBid (seen in 11 sales); 47764 - Newstead, TAS - AutoBid (seen in 51 sales); 162680 - Newtown, - AutoBid (seen in 34 sales); 54441 - Launceston, TAS (seen in 67 sales); 56030 - PROSPECT VALE, TAS - AutoBid (seen in 47 sales); 142868 - Perth, (seen in 24 sales); 196037 - Devon Hills, (seen in 39 sales); 78400 - Karoola, TAS (seen in 49 sales); 74227 - Ravenswood, TAS (seen in 108 sales); 4 or more bidders"
+  },
+  {
+   "cdid": 3138183,
+   "lot": 1588,
+   "title": "SONY PSP-1002 K WITH CHARGER &...",
+   "category": "",
+   "status": "FAIL",
+   "max_hammer": 0,
+   "current_bid": 180.0,
+   "bid_count": 12,
+   "close": "2/12/2026 8:29:40 PM ADST",
+   "score": 1,
+   "crowd": true,
+   "leader": "76189 - Deloraine , TAS",
+   "researched": true,
+   "bidders": [
+    {
+     "who": "76189 - Deloraine , TAS",
+     "no": "76189",
+     "town": "Deloraine",
+     "state": "TAS",
+     "n": 2,
+     "top": 180.0,
+     "tags": [
+      "seen in 3 sales"
+     ]
+    },
+    {
+     "who": "161062 - Youngtown,",
+     "no": "161062",
+     "town": "Youngtown",
+     "state": "TAS",
+     "n": 4,
+     "top": 170.0,
+     "tags": [
+      "seen in 40 sales"
+     ]
+    },
+    {
+     "who": "294406 - Rocherlea, - AutoBid",
+     "no": "294406",
+     "town": "Rocherlea",
+     "state": "TAS",
+     "n": 5,
+     "top": 150.0,
+     "tags": [
+      "seen in 15 sales"
+     ]
+    },
+    {
+     "who": "211843 - RAVENSWOOD,",
+     "no": "211843",
+     "town": "Ravenswood",
+     "state": "TAS",
+     "n": 1,
+     "top": 70.0,
+     "tags": [
+      "seen in 62 sales"
+     ]
+    }
+   ],
+   "past_estimate": "",
+   "why": "76189 - Deloraine , TAS (seen in 3 sales); 161062 - Youngtown, (seen in 40 sales); 294406 - Rocherlea, - AutoBid (seen in 15 sales); 211843 - RAVENSWOOD, (seen in 62 sales); 4 or more bidders"
+  },
+  {
    "cdid": 3138103,
    "lot": 1506,
    "title": "MASPORT P60 MASTER PRESSURE WA...",
    "category": "",
    "status": "NO PHOTOS",
    "max_hammer": 0,
-   "current_bid": 160.0,
-   "bid_count": 9,
+   "current_bid": 170.0,
+   "bid_count": 11,
    "close": "2/12/2026 8:03:00 PM ADST",
    "score": 1,
    "crowd": true,
-   "leader": "289771 - Mayfield ,",
+   "leader": "289771 - Mayfield , - AutoBid",
    "researched": false,
    "bidders": [
     {
-     "who": "289771 - Mayfield ,",
+     "who": "289771 - Mayfield , - AutoBid",
      "no": "289771",
      "town": "Mayfield",
      "state": "",
-     "n": 5,
-     "top": 160.0,
+     "n": 6,
+     "top": 170.0,
      "tags": [
       "seen in 14 sales"
+     ]
+    },
+    {
+     "who": "62209 - NEWSTEAD, TAS",
+     "no": "62209",
+     "town": "Newstead",
+     "state": "TAS",
+     "n": 2,
+     "top": 170.0,
+     "tags": [
+      "seen in 4 sales"
      ]
     },
     {
@@ -1403,17 +1617,6 @@
      "top": 150.0,
      "tags": [
       "seen in 77 sales"
-     ]
-    },
-    {
-     "who": "62209 - NEWSTEAD, TAS",
-     "no": "62209",
-     "town": "Newstead",
-     "state": "TAS",
-     "n": 1,
-     "top": 110.0,
-     "tags": [
-      "seen in 4 sales"
      ]
     },
     {
@@ -1429,7 +1632,7 @@
     }
    ],
    "past_estimate": "",
-   "why": "289771 - Mayfield , (seen in 14 sales); 211802 - Invermay, - AutoBid (seen in 77 sales); 62209 - NEWSTEAD, TAS (seen in 4 sales); 49392 - Pioneer, TAS (seen in 30 sales); 4 or more bidders"
+   "why": "289771 - Mayfield , - AutoBid (seen in 14 sales); 62209 - NEWSTEAD, TAS (seen in 4 sales); 211802 - Invermay, - AutoBid (seen in 77 sales); 49392 - Pioneer, TAS (seen in 30 sales); 4 or more bidders"
   },
   {
    "cdid": 3138199,
@@ -1547,176 +1750,6 @@
    "why": "47551 - Rocherlea, TAS (seen in 46 sales); 129140 - Summerhill, (seen in 4 sales); 122213 - Westbury, TAS (seen in 146 sales); 4 or more bidders"
   },
   {
-   "cdid": 3138183,
-   "lot": 1588,
-   "title": "SONY PSP-1002 K WITH CHARGER &...",
-   "category": "",
-   "status": "FAIL",
-   "max_hammer": 0,
-   "current_bid": 150.0,
-   "bid_count": 9,
-   "close": "2/12/2026 8:29:40 PM ADST",
-   "score": 1,
-   "crowd": true,
-   "leader": "161062 - Youngtown, - AutoBid",
-   "researched": true,
-   "bidders": [
-    {
-     "who": "161062 - Youngtown, - AutoBid",
-     "no": "161062",
-     "town": "Youngtown",
-     "state": "TAS",
-     "n": 3,
-     "top": 150.0,
-     "tags": [
-      "seen in 40 sales"
-     ]
-    },
-    {
-     "who": "294406 - Rocherlea, - AutoBid",
-     "no": "294406",
-     "town": "Rocherlea",
-     "state": "TAS",
-     "n": 5,
-     "top": 150.0,
-     "tags": [
-      "seen in 15 sales"
-     ]
-    },
-    {
-     "who": "211843 - RAVENSWOOD,",
-     "no": "211843",
-     "town": "Ravenswood",
-     "state": "TAS",
-     "n": 1,
-     "top": 70.0,
-     "tags": [
-      "seen in 62 sales"
-     ]
-    }
-   ],
-   "past_estimate": "",
-   "why": "161062 - Youngtown, - AutoBid (seen in 40 sales); 294406 - Rocherlea, - AutoBid (seen in 15 sales); 211843 - RAVENSWOOD, (seen in 62 sales); 4 or more bidders"
-  },
-  {
-   "cdid": 3138399,
-   "lot": 1806,
-   "title": "2 TRAYS WITH PRUNERS, FISKARS ...",
-   "category": "",
-   "status": "FAIL",
-   "max_hammer": 0,
-   "current_bid": 145.0,
-   "bid_count": 20,
-   "close": "2/12/2026 9:41:40 PM ADST",
-   "score": 1,
-   "crowd": true,
-   "leader": "49902 - Launceston, TAS - AutoBid",
-   "researched": true,
-   "bidders": [
-    {
-     "who": "49902 - Launceston, TAS - AutoBid",
-     "no": "49902",
-     "town": "Launceston",
-     "state": "TAS",
-     "n": 2,
-     "top": 145.0,
-     "tags": [
-      "seen in 11 sales"
-     ]
-    },
-    {
-     "who": "47764 - Newstead, TAS - AutoBid",
-     "no": "47764",
-     "town": "Newstead",
-     "state": "TAS",
-     "n": 3,
-     "top": 140.0,
-     "tags": [
-      "seen in 51 sales"
-     ]
-    },
-    {
-     "who": "162680 - Newtown, - AutoBid",
-     "no": "162680",
-     "town": "Newtown",
-     "state": "",
-     "n": 2,
-     "top": 100.0,
-     "tags": [
-      "seen in 34 sales"
-     ]
-    },
-    {
-     "who": "54441 - Launceston, TAS",
-     "no": "54441",
-     "town": "Launceston",
-     "state": "TAS",
-     "n": 1,
-     "top": 75.0,
-     "tags": [
-      "seen in 67 sales"
-     ]
-    },
-    {
-     "who": "56030 - PROSPECT VALE, TAS - AutoBid",
-     "no": "56030",
-     "town": "Prospect Vale",
-     "state": "TAS",
-     "n": 6,
-     "top": 70.0,
-     "tags": [
-      "seen in 47 sales"
-     ]
-    },
-    {
-     "who": "142868 - Perth,",
-     "no": "142868",
-     "town": "Perth",
-     "state": "TAS",
-     "n": 2,
-     "top": 70.0,
-     "tags": [
-      "seen in 24 sales"
-     ]
-    },
-    {
-     "who": "196037 - Devon Hills,",
-     "no": "196037",
-     "town": "Devon Hills",
-     "state": "",
-     "n": 1,
-     "top": 50.0,
-     "tags": [
-      "seen in 39 sales"
-     ]
-    },
-    {
-     "who": "78400 - Karoola, TAS",
-     "no": "78400",
-     "town": "Karoola",
-     "state": "TAS",
-     "n": 2,
-     "top": 40.0,
-     "tags": [
-      "seen in 49 sales"
-     ]
-    },
-    {
-     "who": "74227 - Ravenswood, TAS",
-     "no": "74227",
-     "town": "Ravenswood",
-     "state": "TAS",
-     "n": 1,
-     "top": 20.0,
-     "tags": [
-      "seen in 108 sales"
-     ]
-    }
-   ],
-   "past_estimate": "",
-   "why": "49902 - Launceston, TAS - AutoBid (seen in 11 sales); 47764 - Newstead, TAS - AutoBid (seen in 51 sales); 162680 - Newtown, - AutoBid (seen in 34 sales); 54441 - Launceston, TAS (seen in 67 sales); 56030 - PROSPECT VALE, TAS - AutoBid (seen in 47 sales); 142868 - Perth, (seen in 24 sales); 196037 - Devon Hills, (seen in 39 sales); 78400 - Karoola, TAS (seen in 49 sales); 74227 - Ravenswood, TAS (seen in 108 sales); 4 or more bidders"
-  },
-  {
    "cdid": 3138050,
    "lot": 1453,
    "title": "METAL & WOODEN FRAMED 6X4 HOME...",
@@ -1800,6 +1833,209 @@
    ],
    "past_estimate": "",
    "why": "221336 - Rocherlea, (seen in 28 sales); 211843 - RAVENSWOOD, (seen in 62 sales); 177276 - ROSS, (seen in 91 sales); 55770 - Invermay , TAS (seen in 100 sales); 122213 - Westbury, TAS (seen in 146 sales); 190667 - Ballandean, (seen in 40 sales); 4 or more bidders"
+  },
+  {
+   "cdid": 3138396,
+   "lot": 1803,
+   "title": "TIMBER CRATE WITH WOOD WORKKIN...",
+   "category": "",
+   "status": "FAIL",
+   "max_hammer": 0,
+   "current_bid": 130.0,
+   "bid_count": 16,
+   "close": "2/12/2026 9:40:40 PM ADST",
+   "score": 1,
+   "crowd": true,
+   "leader": "136672 - East Launceston, - AutoBid",
+   "researched": true,
+   "bidders": [
+    {
+     "who": "136672 - East Launceston, - AutoBid",
+     "no": "136672",
+     "town": "East Launceston",
+     "state": "TAS",
+     "n": 6,
+     "top": 130.0,
+     "tags": [
+      "seen in 8 sales"
+     ]
+    },
+    {
+     "who": "55649 - INVERMAY, TAS - AutoBid",
+     "no": "55649",
+     "town": "Invermay",
+     "state": "TAS",
+     "n": 4,
+     "top": 125.0,
+     "tags": [
+      "seen in 139 sales"
+     ]
+    },
+    {
+     "who": "47383 - Ulverstone , TAS",
+     "no": "47383",
+     "town": "Ulverstone",
+     "state": "TAS",
+     "n": 3,
+     "top": 70.0,
+     "tags": [
+      "seen in 62 sales"
+     ]
+    },
+    {
+     "who": "47340 - St Helens, TAS",
+     "no": "47340",
+     "town": "St Helens",
+     "state": "TAS",
+     "n": 1,
+     "top": 40.0,
+     "tags": [
+      "seen in 106 sales"
+     ]
+    },
+    {
+     "who": "87619 - Exeter, TAS",
+     "no": "87619",
+     "town": "Exeter",
+     "state": "TAS",
+     "n": 1,
+     "top": 35.0,
+     "tags": [
+      "seen in 25 sales"
+     ]
+    },
+    {
+     "who": "122213 - Westbury, TAS",
+     "no": "122213",
+     "town": "Westbury",
+     "state": "TAS",
+     "n": 1,
+     "top": 30.0,
+     "tags": [
+      "seen in 146 sales"
+     ]
+    }
+   ],
+   "past_estimate": "",
+   "why": "136672 - East Launceston, - AutoBid (seen in 8 sales); 55649 - INVERMAY, TAS - AutoBid (seen in 139 sales); 47383 - Ulverstone , TAS (seen in 62 sales); 47340 - St Helens, TAS (seen in 106 sales); 87619 - Exeter, TAS (seen in 25 sales); 122213 - Westbury, TAS (seen in 146 sales); 4 or more bidders"
+  },
+  {
+   "cdid": 3138335,
+   "lot": 1741,
+   "title": "ASSORTED GARDEN TOOLS INCLUDIN...",
+   "category": "",
+   "status": "FAIL",
+   "max_hammer": 0,
+   "current_bid": 125.0,
+   "bid_count": 22,
+   "close": "2/12/2026 9:20:20 PM ADST",
+   "score": 1,
+   "crowd": true,
+   "leader": "47764 - Newstead, TAS - AutoBid",
+   "researched": true,
+   "bidders": [
+    {
+     "who": "47764 - Newstead, TAS - AutoBid",
+     "no": "47764",
+     "town": "Newstead",
+     "state": "TAS",
+     "n": 5,
+     "top": 125.0,
+     "tags": [
+      "seen in 51 sales"
+     ]
+    },
+    {
+     "who": "51430 - Pipers River, TAS",
+     "no": "51430",
+     "town": "Pipers River",
+     "state": "TAS",
+     "n": 3,
+     "top": 120.0,
+     "tags": [
+      "seen in 64 sales"
+     ]
+    },
+    {
+     "who": "285299 - East Launceston ,",
+     "no": "285299",
+     "town": "East Launceston",
+     "state": "TAS",
+     "n": 6,
+     "top": 100.0,
+     "tags": [
+      "seen in 6 sales"
+     ]
+    },
+    {
+     "who": "122213 - Westbury, TAS",
+     "no": "122213",
+     "town": "Westbury",
+     "state": "TAS",
+     "n": 3,
+     "top": 65.0,
+     "tags": [
+      "seen in 146 sales"
+     ]
+    },
+    {
+     "who": "53349 - Bridgenorth , TAS",
+     "no": "53349",
+     "town": "Bridgenorth",
+     "state": "TAS",
+     "n": 1,
+     "top": 45.0,
+     "tags": [
+      "seen in 46 sales"
+     ]
+    },
+    {
+     "who": "51260 - St Helens, TAS",
+     "no": "51260",
+     "town": "St Helens",
+     "state": "TAS",
+     "n": 1,
+     "top": 35.0,
+     "tags": [
+      "seen in 51 sales"
+     ]
+    },
+    {
+     "who": "228730 - Riverside,",
+     "no": "228730",
+     "town": "Riverside",
+     "state": "TAS",
+     "n": 1,
+     "top": 30.0,
+     "tags": [
+      "seen in 51 sales"
+     ]
+    },
+    {
+     "who": "74227 - Ravenswood, TAS",
+     "no": "74227",
+     "town": "Ravenswood",
+     "state": "TAS",
+     "n": 1,
+     "top": 25.0,
+     "tags": [
+      "seen in 108 sales"
+     ]
+    },
+    {
+     "who": "211515 - BICHENO,",
+     "no": "211515",
+     "town": "Bicheno",
+     "state": "TAS",
+     "n": 1,
+     "top": 20.0,
+     "tags": [
+      "seen in 73 sales"
+     ]
+    }
+   ],
+   "past_estimate": "",
+   "why": "47764 - Newstead, TAS - AutoBid (seen in 51 sales); 51430 - Pipers River, TAS (seen in 64 sales); 285299 - East Launceston , (seen in 6 sales); 122213 - Westbury, TAS (seen in 146 sales); 53349 - Bridgenorth , TAS (seen in 46 sales); 51260 - St Helens, TAS (seen in 51 sales); 228730 - Riverside, (seen in 51 sales); 74227 - Ravenswood, TAS (seen in 108 sales); 211515 - BICHENO, (seen in 73 sales); 4 or more bidders"
   },
   {
    "cdid": 3138064,
@@ -1950,7 +2186,7 @@
      "n": 6,
      "top": 120.0,
      "tags": [
-      "seen in 26 sales"
+      "seen in 27 sales"
      ]
     },
     {
@@ -2054,7 +2290,7 @@
     }
    ],
    "past_estimate": "",
-   "why": "55670 - West Launceston, TAS - AutoBid (seen in 26 sales); 58689 - Dilston, TAS (seen in 107 sales); 256089 - Launceston , (seen in 3 sales); 47604 - Riverside, TAS (seen in 144 sales); 55823 - scottsdale, TAS (seen in 43 sales); 152164 - Rosevale , (seen in 36 sales); 55383 - Exeter, TAS (seen in 62 sales); 74227 - Ravenswood, TAS (seen in 108 sales); 294406 - Rocherlea, (seen in 15 sales); 56993 - Queenstown , TAS (seen in 95 sales); 4 or more bidders"
+   "why": "55670 - West Launceston, TAS - AutoBid (seen in 27 sales); 58689 - Dilston, TAS (seen in 107 sales); 256089 - Launceston , (seen in 3 sales); 47604 - Riverside, TAS (seen in 144 sales); 55823 - scottsdale, TAS (seen in 43 sales); 152164 - Rosevale , (seen in 36 sales); 55383 - Exeter, TAS (seen in 62 sales); 74227 - Ravenswood, TAS (seen in 108 sales); 294406 - Rocherlea, (seen in 15 sales); 56993 - Queenstown , TAS (seen in 95 sales); 4 or more bidders"
   },
   {
    "cdid": 3138331,
@@ -2236,91 +2472,6 @@
    ],
    "past_estimate": "",
    "why": "81791 - Longford , TAS (seen in 70 sales); 142868 - Perth, - AutoBid (seen in 24 sales); 248847 - Lilydale, (seen in 25 sales); 130750 - Oatlands, (seen in 63 sales); 48117 - Trevallyn, TAS (seen in 50 sales); 47666 - Ulverstone , TAS (seen in 102 sales); 122213 - Westbury, TAS (seen in 146 sales); 4 or more bidders"
-  },
-  {
-   "cdid": 3138396,
-   "lot": 1803,
-   "title": "TIMBER CRATE WITH WOOD WORKKIN...",
-   "category": "",
-   "status": "FAIL",
-   "max_hammer": 0,
-   "current_bid": 115.0,
-   "bid_count": 13,
-   "close": "2/12/2026 9:40:40 PM ADST",
-   "score": 1,
-   "crowd": true,
-   "leader": "136672 - East Launceston, - AutoBid",
-   "researched": true,
-   "bidders": [
-    {
-     "who": "136672 - East Launceston, - AutoBid",
-     "no": "136672",
-     "town": "East Launceston",
-     "state": "TAS",
-     "n": 5,
-     "top": 115.0,
-     "tags": [
-      "seen in 8 sales"
-     ]
-    },
-    {
-     "who": "55649 - INVERMAY, TAS - AutoBid",
-     "no": "55649",
-     "town": "Invermay",
-     "state": "TAS",
-     "n": 2,
-     "top": 110.0,
-     "tags": [
-      "seen in 139 sales"
-     ]
-    },
-    {
-     "who": "47383 - Ulverstone , TAS",
-     "no": "47383",
-     "town": "Ulverstone",
-     "state": "TAS",
-     "n": 3,
-     "top": 70.0,
-     "tags": [
-      "seen in 62 sales"
-     ]
-    },
-    {
-     "who": "47340 - St Helens, TAS",
-     "no": "47340",
-     "town": "St Helens",
-     "state": "TAS",
-     "n": 1,
-     "top": 40.0,
-     "tags": [
-      "seen in 106 sales"
-     ]
-    },
-    {
-     "who": "87619 - Exeter, TAS",
-     "no": "87619",
-     "town": "Exeter",
-     "state": "TAS",
-     "n": 1,
-     "top": 35.0,
-     "tags": [
-      "seen in 25 sales"
-     ]
-    },
-    {
-     "who": "122213 - Westbury, TAS",
-     "no": "122213",
-     "town": "Westbury",
-     "state": "TAS",
-     "n": 1,
-     "top": 30.0,
-     "tags": [
-      "seen in 146 sales"
-     ]
-    }
-   ],
-   "past_estimate": "",
-   "why": "136672 - East Launceston, - AutoBid (seen in 8 sales); 55649 - INVERMAY, TAS - AutoBid (seen in 139 sales); 47383 - Ulverstone , TAS (seen in 62 sales); 47340 - St Helens, TAS (seen in 106 sales); 87619 - Exeter, TAS (seen in 25 sales); 122213 - Westbury, TAS (seen in 146 sales); 4 or more bidders"
   },
   {
    "cdid": 3138059,
@@ -2556,7 +2707,7 @@
      "n": 2,
      "top": 105.0,
      "tags": [
-      "seen in 4 sales"
+      "seen in 5 sales"
      ]
     },
     {
@@ -2605,7 +2756,7 @@
     }
    ],
    "past_estimate": "",
-   "why": "76384 - Deloraine, TAS (seen in 4 sales); 66584 - RIVERSIDE, TAS (seen in 91 sales); 87619 - Exeter, TAS - AutoBid (seen in 25 sales); 130757 - Sheffield, (seen in 87 sales); 122213 - Westbury, TAS (seen in 146 sales); 4 or more bidders"
+   "why": "76384 - Deloraine, TAS (seen in 5 sales); 66584 - RIVERSIDE, TAS (seen in 91 sales); 87619 - Exeter, TAS - AutoBid (seen in 25 sales); 130757 - Sheffield, (seen in 87 sales); 122213 - Westbury, TAS (seen in 146 sales); 4 or more bidders"
   },
   {
    "cdid": 3138278,
@@ -2680,124 +2831,6 @@
    ],
    "past_estimate": "",
    "why": "49902 - Launceston, TAS - AutoBid (seen in 11 sales); 150596 - Breadalbane, - AutoBid (seen in 72 sales); 141386 - Launceston, (seen in 48 sales); 151223 - st leonards, (seen in 24 sales); 122213 - Westbury, TAS (seen in 146 sales); 4 or more bidders"
-  },
-  {
-   "cdid": 3138335,
-   "lot": 1741,
-   "title": "ASSORTED GARDEN TOOLS INCLUDIN...",
-   "category": "",
-   "status": "FAIL",
-   "max_hammer": 0,
-   "current_bid": 105.0,
-   "bid_count": 18,
-   "close": "2/12/2026 9:20:20 PM ADST",
-   "score": 1,
-   "crowd": true,
-   "leader": "47764 - Newstead, TAS - AutoBid",
-   "researched": true,
-   "bidders": [
-    {
-     "who": "47764 - Newstead, TAS - AutoBid",
-     "no": "47764",
-     "town": "Newstead",
-     "state": "TAS",
-     "n": 3,
-     "top": 105.0,
-     "tags": [
-      "seen in 51 sales"
-     ]
-    },
-    {
-     "who": "285299 - East Launceston ,",
-     "no": "285299",
-     "town": "East Launceston",
-     "state": "TAS",
-     "n": 6,
-     "top": 100.0,
-     "tags": [
-      "seen in 6 sales"
-     ]
-    },
-    {
-     "who": "51430 - Pipers River, TAS",
-     "no": "51430",
-     "town": "Pipers River",
-     "state": "TAS",
-     "n": 1,
-     "top": 75.0,
-     "tags": [
-      "seen in 64 sales"
-     ]
-    },
-    {
-     "who": "122213 - Westbury, TAS",
-     "no": "122213",
-     "town": "Westbury",
-     "state": "TAS",
-     "n": 3,
-     "top": 65.0,
-     "tags": [
-      "seen in 146 sales"
-     ]
-    },
-    {
-     "who": "53349 - Bridgenorth , TAS",
-     "no": "53349",
-     "town": "Bridgenorth",
-     "state": "TAS",
-     "n": 1,
-     "top": 45.0,
-     "tags": [
-      "seen in 46 sales"
-     ]
-    },
-    {
-     "who": "51260 - St Helens, TAS",
-     "no": "51260",
-     "town": "St Helens",
-     "state": "TAS",
-     "n": 1,
-     "top": 35.0,
-     "tags": [
-      "seen in 51 sales"
-     ]
-    },
-    {
-     "who": "228730 - Riverside,",
-     "no": "228730",
-     "town": "Riverside",
-     "state": "TAS",
-     "n": 1,
-     "top": 30.0,
-     "tags": [
-      "seen in 51 sales"
-     ]
-    },
-    {
-     "who": "74227 - Ravenswood, TAS",
-     "no": "74227",
-     "town": "Ravenswood",
-     "state": "TAS",
-     "n": 1,
-     "top": 25.0,
-     "tags": [
-      "seen in 108 sales"
-     ]
-    },
-    {
-     "who": "211515 - BICHENO,",
-     "no": "211515",
-     "town": "Bicheno",
-     "state": "TAS",
-     "n": 1,
-     "top": 20.0,
-     "tags": [
-      "seen in 73 sales"
-     ]
-    }
-   ],
-   "past_estimate": "",
-   "why": "47764 - Newstead, TAS - AutoBid (seen in 51 sales); 285299 - East Launceston , (seen in 6 sales); 51430 - Pipers River, TAS (seen in 64 sales); 122213 - Westbury, TAS (seen in 146 sales); 53349 - Bridgenorth , TAS (seen in 46 sales); 51260 - St Helens, TAS (seen in 51 sales); 228730 - Riverside, (seen in 51 sales); 74227 - Ravenswood, TAS (seen in 108 sales); 211515 - BICHENO, (seen in 73 sales); 4 or more bidders"
   },
   {
    "cdid": 3138106,
@@ -3152,6 +3185,59 @@
    "why": "155501 - Gravelly Beach, - AutoBid (seen in 17 sales); 247185 - East Launceston, - AutoBid (seen in 35 sales); 58689 - Dilston, TAS (seen in 107 sales); 124020 - PROSPECT VALE, (seen in 5 sales); 216190 - Lenah Valley, - AutoBid (usually bids on jewellery, gold and silver, seen in 49 sales); 122213 - Westbury, TAS (seen in 146 sales); 196037 - Devon Hills, (seen in 39 sales); 142954 - Perth, (seen in 33 sales); 4 or more bidders"
   },
   {
+   "cdid": 3138306,
+   "lot": 1711,
+   "title": "SLOT CAR RACING SET",
+   "category": "",
+   "status": "FAIL",
+   "max_hammer": 0,
+   "current_bid": 95.0,
+   "bid_count": 18,
+   "close": "2/12/2026 9:10:40 PM ADST",
+   "score": 1,
+   "crowd": true,
+   "leader": "142868 - Perth, - AutoBid",
+   "researched": true,
+   "bidders": [
+    {
+     "who": "142868 - Perth, - AutoBid",
+     "no": "142868",
+     "town": "Perth",
+     "state": "TAS",
+     "n": 9,
+     "top": 95.0,
+     "tags": [
+      "seen in 24 sales"
+     ]
+    },
+    {
+     "who": "161356 - newstead,",
+     "no": "161356",
+     "town": "Newstead",
+     "state": "TAS",
+     "n": 8,
+     "top": 90.0,
+     "tags": [
+      "usually bids on books and paper",
+      "seen in 27 sales"
+     ]
+    },
+    {
+     "who": "142986 - Newnham,",
+     "no": "142986",
+     "town": "Newnham",
+     "state": "TAS",
+     "n": 1,
+     "top": 10.0,
+     "tags": [
+      "seen in 121 sales"
+     ]
+    }
+   ],
+   "past_estimate": "",
+   "why": "142868 - Perth, - AutoBid (seen in 24 sales); 161356 - newstead, (usually bids on books and paper, seen in 27 sales); 142986 - Newnham, (seen in 121 sales); 4 or more bidders"
+  },
+  {
    "cdid": 3138309,
    "lot": 1714,
    "title": "BOX OF TASMANIAN MAPS",
@@ -3265,6 +3351,69 @@
    ],
    "past_estimate": "",
    "why": "54927 - Beaumaris , TAS - AutoBid (seen in 9 sales); 142868 - Perth, (seen in 24 sales); 54487 - Ross, TAS (seen in 26 sales); 122213 - Westbury, TAS (seen in 146 sales); 4 or more bidders"
+  },
+  {
+   "cdid": 3138125,
+   "lot": 1528,
+   "title": "RAZOR ELECTRIC SCOOTER WITH CH...",
+   "category": "",
+   "status": "EXCLUDED",
+   "max_hammer": 0,
+   "current_bid": 90.0,
+   "bid_count": 5,
+   "close": "2/12/2026 8:10:20 PM ADST",
+   "score": 1,
+   "crowd": true,
+   "leader": "76189 - Deloraine , TAS",
+   "researched": true,
+   "bidders": [
+    {
+     "who": "76189 - Deloraine , TAS",
+     "no": "76189",
+     "town": "Deloraine",
+     "state": "TAS",
+     "n": 1,
+     "top": 90.0,
+     "tags": [
+      "seen in 3 sales"
+     ]
+    },
+    {
+     "who": "74227 - Ravenswood, TAS",
+     "no": "74227",
+     "town": "Ravenswood",
+     "state": "TAS",
+     "n": 2,
+     "top": 80.0,
+     "tags": [
+      "seen in 108 sales"
+     ]
+    },
+    {
+     "who": "281781 - Queenstown,",
+     "no": "281781",
+     "town": "Queenstown",
+     "state": "TAS",
+     "n": 1,
+     "top": 70.0,
+     "tags": [
+      "seen in 18 sales"
+     ]
+    },
+    {
+     "who": "151961 - George Town ,",
+     "no": "151961",
+     "town": "George Town",
+     "state": "TAS",
+     "n": 1,
+     "top": 60.0,
+     "tags": [
+      "seen in 67 sales"
+     ]
+    }
+   ],
+   "past_estimate": "",
+   "why": "76189 - Deloraine , TAS (seen in 3 sales); 74227 - Ravenswood, TAS (seen in 108 sales); 281781 - Queenstown, (seen in 18 sales); 151961 - George Town , (seen in 67 sales); 4 or more bidders"
   },
   {
    "cdid": 3138169,
@@ -3840,12 +3989,75 @@
      "n": 1,
      "top": 15.0,
      "tags": [
-      "seen in 128 sales"
+      "seen in 129 sales"
      ]
     }
    ],
    "past_estimate": "",
-   "why": "55649 - INVERMAY, TAS - AutoBid (seen in 139 sales); 122373 - Glengarry , (seen in 103 sales); 47404 - Lilydale, TAS (seen in 45 sales); 294406 - Rocherlea, - AutoBid (seen in 15 sales); 121118 - HILLWOOD (7252), (seen in 55 sales); 78400 - Karoola, TAS (seen in 49 sales); 196808 - Legana, (seen in 17 sales); 122213 - Westbury, TAS (seen in 146 sales); 47658 - Lilydale, TAS (seen in 128 sales); 4 or more bidders"
+   "why": "55649 - INVERMAY, TAS - AutoBid (seen in 139 sales); 122373 - Glengarry , (seen in 103 sales); 47404 - Lilydale, TAS (seen in 45 sales); 294406 - Rocherlea, - AutoBid (seen in 15 sales); 121118 - HILLWOOD (7252), (seen in 55 sales); 78400 - Karoola, TAS (seen in 49 sales); 196808 - Legana, (seen in 17 sales); 122213 - Westbury, TAS (seen in 146 sales); 47658 - Lilydale, TAS (seen in 129 sales); 4 or more bidders"
+  },
+  {
+   "cdid": 3138341,
+   "lot": 1747,
+   "title": "CAST IRON BOOT PULL, BRUNY ISL...",
+   "category": "books and paper",
+   "status": "CHROME",
+   "max_hammer": 0,
+   "current_bid": 75.0,
+   "bid_count": 12,
+   "close": "2/12/2026 9:22:20 PM ADST",
+   "score": 1,
+   "crowd": true,
+   "leader": "229248 - Legana , - AutoBid",
+   "researched": true,
+   "bidders": [
+    {
+     "who": "229248 - Legana , - AutoBid",
+     "no": "229248",
+     "town": "Legana",
+     "state": "TAS",
+     "n": 4,
+     "top": 75.0,
+     "tags": [
+      "seen in 13 sales"
+     ]
+    },
+    {
+     "who": "168367 - Evandale, - AutoBid",
+     "no": "168367",
+     "town": "Evandale",
+     "state": "TAS",
+     "n": 4,
+     "top": 70.0,
+     "tags": [
+      "seen in 66 sales"
+     ]
+    },
+    {
+     "who": "122213 - Westbury, TAS",
+     "no": "122213",
+     "town": "Westbury",
+     "state": "TAS",
+     "n": 3,
+     "top": 30.0,
+     "tags": [
+      "seen in 146 sales"
+     ]
+    },
+    {
+     "who": "239577 - Lebrina,",
+     "no": "239577",
+     "town": "Lebrina",
+     "state": "TAS",
+     "n": 1,
+     "top": 15.0,
+     "tags": [
+      "seen in 40 sales"
+     ]
+    }
+   ],
+   "past_estimate": "",
+   "why": "229248 - Legana , - AutoBid (seen in 13 sales); 168367 - Evandale, - AutoBid (seen in 66 sales); 122213 - Westbury, TAS (seen in 146 sales); 239577 - Lebrina, (seen in 40 sales); 4 or more bidders"
   },
   {
    "cdid": 3138102,
@@ -4188,6 +4400,58 @@
    "why": "47666 - Ulverstone , TAS (seen in 102 sales); 129140 - Summerhill, - AutoBid (seen in 4 sales); 281781 - Queenstown, (seen in 18 sales); 55886 - Devonport, TAS (seen in 27 sales); 211843 - RAVENSWOOD, (seen in 62 sales); 4 or more bidders"
   },
   {
+   "cdid": 3138096,
+   "lot": 1499,
+   "title": "ASPIRE REHAB RX WHEELCHAIR",
+   "category": "",
+   "status": "PASS",
+   "max_hammer": 335,
+   "current_bid": 65.0,
+   "bid_count": 12,
+   "close": "2/12/2026 8:00:40 PM ADST",
+   "score": 1,
+   "crowd": true,
+   "leader": "142868 - Perth, - AutoBid",
+   "researched": true,
+   "bidders": [
+    {
+     "who": "142868 - Perth, - AutoBid",
+     "no": "142868",
+     "town": "Perth",
+     "state": "TAS",
+     "n": 6,
+     "top": 65.0,
+     "tags": [
+      "seen in 24 sales"
+     ]
+    },
+    {
+     "who": "90573 - Newnham, TAS",
+     "no": "90573",
+     "town": "Newnham",
+     "state": "TAS",
+     "n": 5,
+     "top": 60.0,
+     "tags": [
+      "seen in 138 sales"
+     ]
+    },
+    {
+     "who": "289448 - New Norfolk,",
+     "no": "289448",
+     "town": "New Norfolk",
+     "state": "TAS",
+     "n": 1,
+     "top": 20.0,
+     "tags": [
+      "seen in 16 sales"
+     ]
+    }
+   ],
+   "past_estimate": "",
+   "why": "142868 - Perth, - AutoBid (seen in 24 sales); 90573 - Newnham, TAS (seen in 138 sales); 289448 - New Norfolk, (seen in 16 sales); 4 or more bidders"
+  },
+  {
    "cdid": 3138124,
    "lot": 1527,
    "title": "GMC SPINDLE MOULDER - GOING ORD...",
@@ -4210,7 +4474,7 @@
      "n": 5,
      "top": 65.0,
      "tags": [
-      "seen in 26 sales"
+      "seen in 27 sales"
      ]
     },
     {
@@ -4232,7 +4496,7 @@
      "n": 3,
      "top": 45.0,
      "tags": [
-      "seen in 32 sales"
+      "seen in 33 sales"
      ]
     },
     {
@@ -4248,7 +4512,7 @@
     }
    ],
    "past_estimate": "",
-   "why": "55670 - West Launceston, TAS (seen in 26 sales); 91424 - Kingsmeadows, TAS - AutoBid (seen in 22 sales); 259061 - Blackstone Heights, (seen in 32 sales); 122213 - Westbury, TAS (seen in 146 sales); 4 or more bidders"
+   "why": "55670 - West Launceston, TAS (seen in 27 sales); 91424 - Kingsmeadows, TAS - AutoBid (seen in 22 sales); 259061 - Blackstone Heights, (seen in 33 sales); 122213 - Westbury, TAS (seen in 146 sales); 4 or more bidders"
   },
   {
    "cdid": 3138143,
@@ -4273,7 +4537,7 @@
      "n": 2,
      "top": 65.0,
      "tags": [
-      "seen in 4 sales"
+      "seen in 5 sales"
      ]
     },
     {
@@ -4311,7 +4575,7 @@
     }
    ],
    "past_estimate": "",
-   "why": "76384 - Deloraine, TAS (seen in 4 sales); 66584 - RIVERSIDE, TAS (seen in 91 sales); 122213 - Westbury, TAS (seen in 146 sales); 47341 - Lilydale, TAS (seen in 142 sales); 4 or more bidders"
+   "why": "76384 - Deloraine, TAS (seen in 5 sales); 66584 - RIVERSIDE, TAS (seen in 91 sales); 122213 - Westbury, TAS (seen in 146 sales); 47341 - Lilydale, TAS (seen in 142 sales); 4 or more bidders"
   },
   {
    "cdid": 3138154,
@@ -4706,6 +4970,58 @@
    "why": "120192 - Scamander, - AutoBid (seen in 31 sales); 55622 - St. Helens, TAS - AutoBid (seen in 42 sales); 122213 - Westbury, TAS (seen in 146 sales); 4 or more bidders"
   },
   {
+   "cdid": 3138215,
+   "lot": 1620,
+   "title": "FRAMED SIGNED ST KILDA FOOTBAL...",
+   "category": "art",
+   "status": "FAIL",
+   "max_hammer": 0,
+   "current_bid": 65.0,
+   "bid_count": 10,
+   "close": "2/12/2026 8:40:20 PM ADST",
+   "score": 1,
+   "crowd": true,
+   "leader": "49490 - mowbray, TAS",
+   "researched": true,
+   "bidders": [
+    {
+     "who": "49490 - mowbray, TAS",
+     "no": "49490",
+     "town": "Mowbray",
+     "state": "TAS",
+     "n": 4,
+     "top": 65.0,
+     "tags": [
+      "seen in 49 sales"
+     ]
+    },
+    {
+     "who": "168120 - Rowella,",
+     "no": "168120",
+     "town": "Rowella",
+     "state": "",
+     "n": 5,
+     "top": 60.0,
+     "tags": [
+      "seen in 58 sales"
+     ]
+    },
+    {
+     "who": "122213 - Westbury, TAS",
+     "no": "122213",
+     "town": "Westbury",
+     "state": "TAS",
+     "n": 1,
+     "top": 25.0,
+     "tags": [
+      "seen in 146 sales"
+     ]
+    }
+   ],
+   "past_estimate": "",
+   "why": "49490 - mowbray, TAS (seen in 49 sales); 168120 - Rowella, (seen in 58 sales); 122213 - Westbury, TAS (seen in 146 sales); 4 or more bidders"
+  },
+  {
    "cdid": 3138249,
    "lot": 1654,
    "title": "COFFEE GRINDER",
@@ -4728,7 +5044,7 @@
      "n": 1,
      "top": 65.0,
      "tags": [
-      "seen in 45 sales"
+      "seen in 47 sales"
      ]
     },
     {
@@ -4794,7 +5110,7 @@
      "n": 1,
      "top": 15.0,
      "tags": [
-      "seen in 128 sales"
+      "seen in 129 sales"
      ]
     },
     {
@@ -4810,7 +5126,7 @@
     }
    ],
    "past_estimate": "",
-   "why": "47434 - Tunnel, TAS (seen in 45 sales); 74227 - Ravenswood, TAS (seen in 108 sales); 56030 - PROSPECT VALE, TAS (seen in 47 sales); 122213 - Westbury, TAS (seen in 146 sales); 49364 - Trevallyn, TAS (seen in 130 sales); 205742 - Gravelly Beach, (seen in 6 sales); 47658 - Lilydale, TAS (seen in 128 sales); 47604 - Riverside, TAS (seen in 144 sales); 4 or more bidders"
+   "why": "47434 - Tunnel, TAS (seen in 47 sales); 74227 - Ravenswood, TAS (seen in 108 sales); 56030 - PROSPECT VALE, TAS (seen in 47 sales); 122213 - Westbury, TAS (seen in 146 sales); 49364 - Trevallyn, TAS (seen in 130 sales); 205742 - Gravelly Beach, (seen in 6 sales); 47658 - Lilydale, TAS (seen in 129 sales); 47604 - Riverside, TAS (seen in 144 sales); 4 or more bidders"
   },
   {
    "cdid": 3138302,
@@ -4835,7 +5151,7 @@
      "n": 1,
      "top": 65.0,
      "tags": [
-      "seen in 4 sales"
+      "seen in 5 sales"
      ]
     },
     {
@@ -4879,12 +5195,12 @@
      "n": 1,
      "top": 10.0,
      "tags": [
-      "seen in 128 sales"
+      "seen in 129 sales"
      ]
     }
    ],
    "past_estimate": "",
-   "why": "76384 - Deloraine, TAS (seen in 4 sales); 49177 - gladstone, TAS (seen in 7 sales); 142868 - Perth, - AutoBid (seen in 24 sales); 122213 - Westbury, TAS (seen in 146 sales); 47658 - Lilydale, TAS (seen in 128 sales); 4 or more bidders"
+   "why": "76384 - Deloraine, TAS (seen in 5 sales); 49177 - gladstone, TAS (seen in 7 sales); 142868 - Perth, - AutoBid (seen in 24 sales); 122213 - Westbury, TAS (seen in 146 sales); 47658 - Lilydale, TAS (seen in 129 sales); 4 or more bidders"
   },
   {
    "cdid": 3138315,
@@ -5016,12 +5332,12 @@
      "n": 1,
      "top": 10.0,
      "tags": [
-      "seen in 128 sales"
+      "seen in 129 sales"
      ]
     }
    ],
    "past_estimate": "",
-   "why": "55649 - INVERMAY, TAS - AutoBid (seen in 139 sales); 47341 - Lilydale, TAS - AutoBid (seen in 142 sales); 49364 - Trevallyn, TAS (seen in 130 sales); 122213 - Westbury, TAS (seen in 146 sales); 47658 - Lilydale, TAS (seen in 128 sales); 4 or more bidders"
+   "why": "55649 - INVERMAY, TAS - AutoBid (seen in 139 sales); 47341 - Lilydale, TAS - AutoBid (seen in 142 sales); 49364 - Trevallyn, TAS (seen in 130 sales); 122213 - Westbury, TAS (seen in 146 sales); 47658 - Lilydale, TAS (seen in 129 sales); 4 or more bidders"
   },
   {
    "cdid": 3138373,
@@ -5098,6 +5414,376 @@
    "why": "49174 - Forth, TAS - AutoBid (seen in 79 sales); 47341 - Lilydale, TAS - AutoBid (seen in 142 sales); 297788 - Boat Harbour, (seen in 6 sales); 51281 - Deloraine , TAS (seen in 80 sales); 48872 - Hadspen, TAS (seen in 140 sales); 4 or more bidders"
   },
   {
+   "cdid": 3138418,
+   "lot": 1826,
+   "title": "PAIR OF STAIR STRINGERS",
+   "category": "",
+   "status": "SKIPPED",
+   "max_hammer": 0,
+   "current_bid": 65.0,
+   "bid_count": 10,
+   "close": "2/12/2026 9:48:00 PM ADST",
+   "score": 1,
+   "crowd": true,
+   "leader": "49490 - mowbray, TAS",
+   "researched": true,
+   "bidders": [
+    {
+     "who": "49490 - mowbray, TAS",
+     "no": "49490",
+     "town": "Mowbray",
+     "state": "TAS",
+     "n": 4,
+     "top": 65.0,
+     "tags": [
+      "seen in 49 sales"
+     ]
+    },
+    {
+     "who": "48080 - Launceston, TAS - AutoBid",
+     "no": "48080",
+     "town": "Launceston",
+     "state": "TAS",
+     "n": 4,
+     "top": 60.0,
+     "tags": [
+      "seen in 118 sales"
+     ]
+    },
+    {
+     "who": "121118 - HILLWOOD (7252),",
+     "no": "121118",
+     "town": "Hillwood 7252",
+     "state": "",
+     "n": 1,
+     "top": 20.0,
+     "tags": [
+      "seen in 55 sales"
+     ]
+    },
+    {
+     "who": "64707 - Riverside, TAS",
+     "no": "64707",
+     "town": "Riverside",
+     "state": "TAS",
+     "n": 1,
+     "top": 10.0,
+     "tags": [
+      "seen in 29 sales"
+     ]
+    }
+   ],
+   "past_estimate": "",
+   "why": "49490 - mowbray, TAS (seen in 49 sales); 48080 - Launceston, TAS - AutoBid (seen in 118 sales); 121118 - HILLWOOD (7252), (seen in 55 sales); 64707 - Riverside, TAS (seen in 29 sales); 4 or more bidders"
+  },
+  {
+   "cdid": 3138084,
+   "lot": 1487,
+   "title": "1 LITRE OIL BOTTLE WITH CASTRO...",
+   "category": "art",
+   "status": "FAIL",
+   "max_hammer": 0,
+   "current_bid": 60.0,
+   "bid_count": 8,
+   "close": "2/12/2026 7:56:40 PM ADST",
+   "score": 1,
+   "crowd": true,
+   "leader": "64045 - Devonport , TAS",
+   "researched": true,
+   "bidders": [
+    {
+     "who": "64045 - Devonport , TAS",
+     "no": "64045",
+     "town": "Devonport",
+     "state": "TAS",
+     "n": 1,
+     "top": 60.0,
+     "tags": [
+      "seen in 21 sales"
+     ]
+    },
+    {
+     "who": "47604 - Riverside, TAS",
+     "no": "47604",
+     "town": "Riverside",
+     "state": "TAS",
+     "n": 2,
+     "top": 55.0,
+     "tags": [
+      "seen in 144 sales"
+     ]
+    },
+    {
+     "who": "285299 - East Launceston ,",
+     "no": "285299",
+     "town": "East Launceston",
+     "state": "TAS",
+     "n": 1,
+     "top": 50.0,
+     "tags": [
+      "seen in 6 sales"
+     ]
+    },
+    {
+     "who": "122213 - Westbury, TAS",
+     "no": "122213",
+     "town": "Westbury",
+     "state": "TAS",
+     "n": 3,
+     "top": 45.0,
+     "tags": [
+      "seen in 146 sales"
+     ]
+    },
+    {
+     "who": "62993 - Lilydale , TAS",
+     "no": "62993",
+     "town": "Lilydale",
+     "state": "TAS",
+     "n": 1,
+     "top": 40.0,
+     "tags": [
+      "seen in 90 sales"
+     ]
+    }
+   ],
+   "past_estimate": "",
+   "why": "64045 - Devonport , TAS (seen in 21 sales); 47604 - Riverside, TAS (seen in 144 sales); 285299 - East Launceston , (seen in 6 sales); 122213 - Westbury, TAS (seen in 146 sales); 62993 - Lilydale , TAS (seen in 90 sales); 4 or more bidders"
+  },
+  {
+   "cdid": 3138101,
+   "lot": 1504,
+   "title": "TRAY OF UNUSED PAINT BRUSHES E...",
+   "category": "",
+   "status": "SKIPPED",
+   "max_hammer": 0,
+   "current_bid": 60.0,
+   "bid_count": 12,
+   "close": "2/12/2026 8:02:20 PM ADST",
+   "score": 1,
+   "crowd": true,
+   "leader": "142868 - Perth,",
+   "researched": true,
+   "bidders": [
+    {
+     "who": "142868 - Perth,",
+     "no": "142868",
+     "town": "Perth",
+     "state": "TAS",
+     "n": 3,
+     "top": 60.0,
+     "tags": [
+      "seen in 24 sales"
+     ]
+    },
+    {
+     "who": "56030 - PROSPECT VALE, TAS",
+     "no": "56030",
+     "town": "Prospect Vale",
+     "state": "TAS",
+     "n": 6,
+     "top": 55.0,
+     "tags": [
+      "seen in 47 sales"
+     ]
+    },
+    {
+     "who": "48580 - Nile, TAS",
+     "no": "48580",
+     "town": "Nile",
+     "state": "TAS",
+     "n": 1,
+     "top": 30.0,
+     "tags": [
+      "seen in 31 sales"
+     ]
+    },
+    {
+     "who": "196037 - Devon Hills,",
+     "no": "196037",
+     "town": "Devon Hills",
+     "state": "",
+     "n": 1,
+     "top": 25.0,
+     "tags": [
+      "seen in 39 sales"
+     ]
+    },
+    {
+     "who": "79616 - Evandale, TAS",
+     "no": "79616",
+     "town": "Evandale",
+     "state": "TAS",
+     "n": 1,
+     "top": 15.0,
+     "tags": [
+      "seen in 98 sales"
+     ]
+    }
+   ],
+   "past_estimate": "",
+   "why": "142868 - Perth, (seen in 24 sales); 56030 - PROSPECT VALE, TAS (seen in 47 sales); 48580 - Nile, TAS (seen in 31 sales); 196037 - Devon Hills, (seen in 39 sales); 79616 - Evandale, TAS (seen in 98 sales); 4 or more bidders"
+  },
+  {
+   "cdid": 3138104,
+   "lot": 1507,
+   "title": "2 PNEUMATIC WHEELBARROW WHEELS",
+   "category": "",
+   "status": "SKIPPED",
+   "max_hammer": 0,
+   "current_bid": 60.0,
+   "bid_count": 9,
+   "close": "2/12/2026 8:03:20 PM ADST",
+   "score": 1,
+   "crowd": true,
+   "leader": "55649 - INVERMAY, TAS",
+   "researched": true,
+   "bidders": [
+    {
+     "who": "55649 - INVERMAY, TAS",
+     "no": "55649",
+     "town": "Invermay",
+     "state": "TAS",
+     "n": 1,
+     "top": 60.0,
+     "tags": [
+      "seen in 139 sales"
+     ]
+    },
+    {
+     "who": "142868 - Perth,",
+     "no": "142868",
+     "town": "Perth",
+     "state": "TAS",
+     "n": 3,
+     "top": 55.0,
+     "tags": [
+      "seen in 24 sales"
+     ]
+    },
+    {
+     "who": "263229 - Bracknell,",
+     "no": "263229",
+     "town": "Bracknell",
+     "state": "",
+     "n": 1,
+     "top": 50.0,
+     "tags": [
+      "seen in 17 sales"
+     ]
+    },
+    {
+     "who": "74375 - Glengarry, TAS",
+     "no": "74375",
+     "town": "Glengarry",
+     "state": "TAS",
+     "n": 1,
+     "top": 40.0,
+     "tags": [
+      "seen in 40 sales"
+     ]
+    },
+    {
+     "who": "74227 - Ravenswood, TAS",
+     "no": "74227",
+     "town": "Ravenswood",
+     "state": "TAS",
+     "n": 2,
+     "top": 35.0,
+     "tags": [
+      "seen in 108 sales"
+     ]
+    },
+    {
+     "who": "47413 - Caveside, TAS",
+     "no": "47413",
+     "town": "Caveside",
+     "state": "TAS",
+     "n": 1,
+     "top": 25.0,
+     "tags": [
+      "seen in 69 sales"
+     ]
+    }
+   ],
+   "past_estimate": "",
+   "why": "55649 - INVERMAY, TAS (seen in 139 sales); 142868 - Perth, (seen in 24 sales); 263229 - Bracknell, (seen in 17 sales); 74375 - Glengarry, TAS (seen in 40 sales); 74227 - Ravenswood, TAS (seen in 108 sales); 47413 - Caveside, TAS (seen in 69 sales); 4 or more bidders"
+  },
+  {
+   "cdid": 3138158,
+   "lot": 1562,
+   "title": "2 METAL TOOL BOXES OF SPANNERS...",
+   "category": "vague lot",
+   "status": "CHROME",
+   "max_hammer": 0,
+   "current_bid": 60.0,
+   "bid_count": 11,
+   "close": "2/12/2026 8:21:20 PM ADST",
+   "score": 1,
+   "crowd": true,
+   "leader": "281993 - Riverside, - AutoBid",
+   "researched": true,
+   "bidders": [
+    {
+     "who": "281993 - Riverside, - AutoBid",
+     "no": "281993",
+     "town": "Riverside",
+     "state": "TAS",
+     "n": 3,
+     "top": 60.0,
+     "tags": [
+      "seen in 3 sales"
+     ]
+    },
+    {
+     "who": "47439 - Gravelly Beach , TAS",
+     "no": "47439",
+     "town": "Gravelly Beach",
+     "state": "TAS",
+     "n": 3,
+     "top": 60.0,
+     "tags": [
+      "seen in 32 sales"
+     ]
+    },
+    {
+     "who": "285299 - East Launceston , - AutoBid",
+     "no": "285299",
+     "town": "East Launceston",
+     "state": "TAS",
+     "n": 2,
+     "top": 50.0,
+     "tags": [
+      "seen in 6 sales"
+     ]
+    },
+    {
+     "who": "201419 - George Town,",
+     "no": "201419",
+     "town": "George Town",
+     "state": "TAS",
+     "n": 2,
+     "top": 35.0,
+     "tags": [
+      "seen in 90 sales"
+     ]
+    },
+    {
+     "who": "47404 - Lilydale, TAS",
+     "no": "47404",
+     "town": "Lilydale",
+     "state": "TAS",
+     "n": 1,
+     "top": 25.0,
+     "tags": [
+      "seen in 45 sales"
+     ]
+    }
+   ],
+   "past_estimate": "",
+   "why": "281993 - Riverside, - AutoBid (seen in 3 sales); 47439 - Gravelly Beach , TAS (seen in 32 sales); 285299 - East Launceston , - AutoBid (seen in 6 sales); 201419 - George Town, (seen in 90 sales); 47404 - Lilydale, TAS (seen in 45 sales); 4 or more bidders"
+  },
+  {
    "cdid": 3138209,
    "lot": 1614,
    "title": "OLD SHIPPING PLAQUE 'BRAMBLES ...",
@@ -5159,58 +5845,6 @@
    ],
    "past_estimate": "",
    "why": "62993 - Lilydale , TAS (seen in 90 sales); 168367 - Evandale, - AutoBid (seen in 66 sales); 62037 - BEAUTY POINT, TAS (seen in 22 sales); 122213 - Westbury, TAS (seen in 146 sales); 4 or more bidders"
-  },
-  {
-   "cdid": 3138215,
-   "lot": 1620,
-   "title": "FRAMED SIGNED ST KILDA FOOTBAL...",
-   "category": "art",
-   "status": "FAIL",
-   "max_hammer": 0,
-   "current_bid": 60.0,
-   "bid_count": 9,
-   "close": "2/12/2026 8:40:20 PM ADST",
-   "score": 1,
-   "crowd": true,
-   "leader": "168120 - Rowella,",
-   "researched": true,
-   "bidders": [
-    {
-     "who": "168120 - Rowella,",
-     "no": "168120",
-     "town": "Rowella",
-     "state": "",
-     "n": 5,
-     "top": 60.0,
-     "tags": [
-      "seen in 58 sales"
-     ]
-    },
-    {
-     "who": "49490 - mowbray, TAS - AutoBid",
-     "no": "49490",
-     "town": "Mowbray",
-     "state": "TAS",
-     "n": 3,
-     "top": 55.0,
-     "tags": [
-      "seen in 49 sales"
-     ]
-    },
-    {
-     "who": "122213 - Westbury, TAS",
-     "no": "122213",
-     "town": "Westbury",
-     "state": "TAS",
-     "n": 1,
-     "top": 25.0,
-     "tags": [
-      "seen in 146 sales"
-     ]
-    }
-   ],
-   "past_estimate": "",
-   "why": "168120 - Rowella, (seen in 58 sales); 49490 - mowbray, TAS - AutoBid (seen in 49 sales); 122213 - Westbury, TAS (seen in 146 sales); 4 or more bidders"
   },
   {
    "cdid": 3138238,
@@ -5391,6 +6025,80 @@
    "why": "47798 - Ulverstone , TAS (seen in 74 sales); 298003 - Norwood, - AutoBid (seen in 8 sales); 122213 - Westbury, TAS (seen in 146 sales); 4 or more bidders"
   },
   {
+   "cdid": 3138380,
+   "lot": 1787,
+   "title": "TRAY OF WEATHER PROOF PADLOCKS",
+   "category": "coins and banknotes",
+   "status": "SKIPPED",
+   "max_hammer": 0,
+   "current_bid": 60.0,
+   "bid_count": 8,
+   "close": "2/12/2026 9:35:20 PM ADST",
+   "score": 1,
+   "crowd": true,
+   "leader": "47404 - Lilydale, TAS",
+   "researched": true,
+   "bidders": [
+    {
+     "who": "47404 - Lilydale, TAS",
+     "no": "47404",
+     "town": "Lilydale",
+     "state": "TAS",
+     "n": 1,
+     "top": 60.0,
+     "tags": [
+      "seen in 45 sales"
+     ]
+    },
+    {
+     "who": "285299 - East Launceston ,",
+     "no": "285299",
+     "town": "East Launceston",
+     "state": "TAS",
+     "n": 2,
+     "top": 55.0,
+     "tags": [
+      "seen in 6 sales"
+     ]
+    },
+    {
+     "who": "142868 - Perth, - AutoBid",
+     "no": "142868",
+     "town": "Perth",
+     "state": "TAS",
+     "n": 3,
+     "top": 50.0,
+     "tags": [
+      "seen in 24 sales"
+     ]
+    },
+    {
+     "who": "289771 - Mayfield ,",
+     "no": "289771",
+     "town": "Mayfield",
+     "state": "",
+     "n": 1,
+     "top": 40.0,
+     "tags": [
+      "seen in 14 sales"
+     ]
+    },
+    {
+     "who": "64707 - Riverside, TAS",
+     "no": "64707",
+     "town": "Riverside",
+     "state": "TAS",
+     "n": 1,
+     "top": 30.0,
+     "tags": [
+      "seen in 29 sales"
+     ]
+    }
+   ],
+   "past_estimate": "",
+   "why": "47404 - Lilydale, TAS (seen in 45 sales); 285299 - East Launceston , (seen in 6 sales); 142868 - Perth, - AutoBid (seen in 24 sales); 289771 - Mayfield , (seen in 14 sales); 64707 - Riverside, TAS (seen in 29 sales); 4 or more bidders"
+  },
+  {
    "cdid": 3138063,
    "lot": 1466,
    "title": "TOLEDO KITCHEN SCALES",
@@ -5454,6 +6162,69 @@
    "why": "241021 - Dynnyrne , (seen in 75 sales); 155501 - Gravelly Beach, - AutoBid (seen in 17 sales); 58938 - Launceston, TAS (seen in 80 sales); 122213 - Westbury, TAS (seen in 146 sales); 4 or more bidders"
   },
   {
+   "cdid": 3138079,
+   "lot": 1482,
+   "title": "2 OIL BOTTLES INCLUDING SHELL ...",
+   "category": "art",
+   "status": "FAIL",
+   "max_hammer": 0,
+   "current_bid": 55.0,
+   "bid_count": 8,
+   "close": "2/12/2026 7:55:00 PM ADST",
+   "score": 1,
+   "crowd": true,
+   "leader": "64045 - Devonport , TAS",
+   "researched": true,
+   "bidders": [
+    {
+     "who": "64045 - Devonport , TAS",
+     "no": "64045",
+     "town": "Devonport",
+     "state": "TAS",
+     "n": 1,
+     "top": 55.0,
+     "tags": [
+      "seen in 21 sales"
+     ]
+    },
+    {
+     "who": "47604 - Riverside, TAS",
+     "no": "47604",
+     "town": "Riverside",
+     "state": "TAS",
+     "n": 2,
+     "top": 50.0,
+     "tags": [
+      "seen in 144 sales"
+     ]
+    },
+    {
+     "who": "144875 - white beach tasmania, tasmania",
+     "no": "144875",
+     "town": "White Beach Tasmania",
+     "state": "TAS",
+     "n": 2,
+     "top": 45.0,
+     "tags": [
+      "seen in 31 sales"
+     ]
+    },
+    {
+     "who": "122213 - Westbury, TAS",
+     "no": "122213",
+     "town": "Westbury",
+     "state": "TAS",
+     "n": 3,
+     "top": 40.0,
+     "tags": [
+      "seen in 146 sales"
+     ]
+    }
+   ],
+   "past_estimate": "",
+   "why": "64045 - Devonport , TAS (seen in 21 sales); 47604 - Riverside, TAS (seen in 144 sales); 144875 - white beach tasmania, tasmania (seen in 31 sales); 122213 - Westbury, TAS (seen in 146 sales); 4 or more bidders"
+  },
+  {
    "cdid": 3138082,
    "lot": 1485,
    "title": "YANOMAN JAPANESE BATTERY OPERA...",
@@ -5476,7 +6247,7 @@
      "n": 1,
      "top": 55.0,
      "tags": [
-      "seen in 68 sales"
+      "seen in 71 sales"
      ]
     },
     {
@@ -5514,144 +6285,7 @@
     }
    ],
    "past_estimate": "",
-   "why": "88679 - Newstead, TAS (seen in 68 sales); 58689 - Dilston, TAS (seen in 107 sales); 122213 - Westbury, TAS (seen in 146 sales); 289630 - invermay, - AutoBid (seen in 4 sales); 4 or more bidders"
-  },
-  {
-   "cdid": 3138084,
-   "lot": 1487,
-   "title": "1 LITRE OIL BOTTLE WITH CASTRO...",
-   "category": "art",
-   "status": "FAIL",
-   "max_hammer": 0,
-   "current_bid": 55.0,
-   "bid_count": 7,
-   "close": "2/12/2026 7:56:40 PM ADST",
-   "score": 1,
-   "crowd": true,
-   "leader": "47604 - Riverside, TAS",
-   "researched": true,
-   "bidders": [
-    {
-     "who": "47604 - Riverside, TAS",
-     "no": "47604",
-     "town": "Riverside",
-     "state": "TAS",
-     "n": 2,
-     "top": 55.0,
-     "tags": [
-      "seen in 144 sales"
-     ]
-    },
-    {
-     "who": "285299 - East Launceston ,",
-     "no": "285299",
-     "town": "East Launceston",
-     "state": "TAS",
-     "n": 1,
-     "top": 50.0,
-     "tags": [
-      "seen in 6 sales"
-     ]
-    },
-    {
-     "who": "122213 - Westbury, TAS",
-     "no": "122213",
-     "town": "Westbury",
-     "state": "TAS",
-     "n": 3,
-     "top": 45.0,
-     "tags": [
-      "seen in 146 sales"
-     ]
-    },
-    {
-     "who": "62993 - Lilydale , TAS",
-     "no": "62993",
-     "town": "Lilydale",
-     "state": "TAS",
-     "n": 1,
-     "top": 40.0,
-     "tags": [
-      "seen in 90 sales"
-     ]
-    }
-   ],
-   "past_estimate": "",
-   "why": "47604 - Riverside, TAS (seen in 144 sales); 285299 - East Launceston , (seen in 6 sales); 122213 - Westbury, TAS (seen in 146 sales); 62993 - Lilydale , TAS (seen in 90 sales); 4 or more bidders"
-  },
-  {
-   "cdid": 3138101,
-   "lot": 1504,
-   "title": "TRAY OF UNUSED PAINT BRUSHES E...",
-   "category": "",
-   "status": "SKIPPED",
-   "max_hammer": 0,
-   "current_bid": 55.0,
-   "bid_count": 11,
-   "close": "2/12/2026 8:02:20 PM ADST",
-   "score": 1,
-   "crowd": true,
-   "leader": "56030 - PROSPECT VALE, TAS",
-   "researched": true,
-   "bidders": [
-    {
-     "who": "56030 - PROSPECT VALE, TAS",
-     "no": "56030",
-     "town": "Prospect Vale",
-     "state": "TAS",
-     "n": 6,
-     "top": 55.0,
-     "tags": [
-      "seen in 47 sales"
-     ]
-    },
-    {
-     "who": "142868 - Perth,",
-     "no": "142868",
-     "town": "Perth",
-     "state": "TAS",
-     "n": 2,
-     "top": 50.0,
-     "tags": [
-      "seen in 24 sales"
-     ]
-    },
-    {
-     "who": "48580 - Nile, TAS",
-     "no": "48580",
-     "town": "Nile",
-     "state": "TAS",
-     "n": 1,
-     "top": 30.0,
-     "tags": [
-      "seen in 31 sales"
-     ]
-    },
-    {
-     "who": "196037 - Devon Hills,",
-     "no": "196037",
-     "town": "Devon Hills",
-     "state": "",
-     "n": 1,
-     "top": 25.0,
-     "tags": [
-      "seen in 39 sales"
-     ]
-    },
-    {
-     "who": "79616 - Evandale, TAS",
-     "no": "79616",
-     "town": "Evandale",
-     "state": "TAS",
-     "n": 1,
-     "top": 15.0,
-     "tags": [
-      "seen in 98 sales"
-     ]
-    }
-   ],
-   "past_estimate": "",
-   "why": "56030 - PROSPECT VALE, TAS (seen in 47 sales); 142868 - Perth, (seen in 24 sales); 48580 - Nile, TAS (seen in 31 sales); 196037 - Devon Hills, (seen in 39 sales); 79616 - Evandale, TAS (seen in 98 sales); 4 or more bidders"
+   "why": "88679 - Newstead, TAS (seen in 71 sales); 58689 - Dilston, TAS (seen in 107 sales); 122213 - Westbury, TAS (seen in 146 sales); 289630 - invermay, - AutoBid (seen in 4 sales); 4 or more bidders"
   },
   {
    "cdid": 3138116,
@@ -5704,80 +6338,6 @@
    ],
    "past_estimate": "",
    "why": "302166 - Relbia, - AutoBid (seen in 3 sales); 48080 - Launceston, TAS (seen in 118 sales); 58485 - Rowella, TAS (seen in 112 sales); 4 or more bidders"
-  },
-  {
-   "cdid": 3138158,
-   "lot": 1562,
-   "title": "2 METAL TOOL BOXES OF SPANNERS...",
-   "category": "vague lot",
-   "status": "CHROME",
-   "max_hammer": 0,
-   "current_bid": 55.0,
-   "bid_count": 9,
-   "close": "2/12/2026 8:21:20 PM ADST",
-   "score": 1,
-   "crowd": true,
-   "leader": "281993 - Riverside, - AutoBid",
-   "researched": true,
-   "bidders": [
-    {
-     "who": "281993 - Riverside, - AutoBid",
-     "no": "281993",
-     "town": "Riverside",
-     "state": "TAS",
-     "n": 2,
-     "top": 55.0,
-     "tags": [
-      "seen in 3 sales"
-     ]
-    },
-    {
-     "who": "285299 - East Launceston , - AutoBid",
-     "no": "285299",
-     "town": "East Launceston",
-     "state": "TAS",
-     "n": 2,
-     "top": 50.0,
-     "tags": [
-      "seen in 6 sales"
-     ]
-    },
-    {
-     "who": "47439 - Gravelly Beach , TAS",
-     "no": "47439",
-     "town": "Gravelly Beach",
-     "state": "TAS",
-     "n": 2,
-     "top": 40.0,
-     "tags": [
-      "seen in 32 sales"
-     ]
-    },
-    {
-     "who": "201419 - George Town,",
-     "no": "201419",
-     "town": "George Town",
-     "state": "TAS",
-     "n": 2,
-     "top": 35.0,
-     "tags": [
-      "seen in 90 sales"
-     ]
-    },
-    {
-     "who": "47404 - Lilydale, TAS",
-     "no": "47404",
-     "town": "Lilydale",
-     "state": "TAS",
-     "n": 1,
-     "top": 25.0,
-     "tags": [
-      "seen in 45 sales"
-     ]
-    }
-   ],
-   "past_estimate": "",
-   "why": "281993 - Riverside, - AutoBid (seen in 3 sales); 285299 - East Launceston , - AutoBid (seen in 6 sales); 47439 - Gravelly Beach , TAS (seen in 32 sales); 201419 - George Town, (seen in 90 sales); 47404 - Lilydale, TAS (seen in 45 sales); 4 or more bidders"
   },
   {
    "cdid": 3138179,
@@ -6191,7 +6751,7 @@
      "n": 3,
      "top": 55.0,
      "tags": [
-      "seen in 26 sales"
+      "seen in 27 sales"
      ]
     },
     {
@@ -6240,7 +6800,7 @@
     }
    ],
    "past_estimate": "",
-   "why": "55670 - West Launceston, TAS - AutoBid (seen in 26 sales); 272298 - Rye , (seen in 5 sales); 68277 - Dilston, TAS (seen in 30 sales); 280934 - Legana , (seen in 13 sales); 196808 - Legana, (seen in 17 sales); 4 or more bidders"
+   "why": "55670 - West Launceston, TAS - AutoBid (seen in 27 sales); 272298 - Rye , (seen in 5 sales); 68277 - Dilston, TAS (seen in 30 sales); 280934 - Legana , (seen in 13 sales); 196808 - Legana, (seen in 17 sales); 4 or more bidders"
   },
   {
    "cdid": 3138323,
@@ -6282,6 +6842,91 @@
    ],
    "past_estimate": "",
    "why": "298003 - Norwood, - AutoBid (seen in 8 sales); 151223 - st leonards, (seen in 24 sales); 4 or more bidders"
+  },
+  {
+   "cdid": 3138336,
+   "lot": 1742,
+   "title": "4 PERSON 'INSTANT UP' TENT",
+   "category": "",
+   "status": "CHROME",
+   "max_hammer": 0,
+   "current_bid": 55.0,
+   "bid_count": 10,
+   "close": "2/12/2026 9:20:40 PM ADST",
+   "score": 1,
+   "crowd": true,
+   "leader": "116076 - Branxholm , - AutoBid",
+   "researched": true,
+   "bidders": [
+    {
+     "who": "116076 - Branxholm , - AutoBid",
+     "no": "116076",
+     "town": "Branxholm",
+     "state": "TAS",
+     "n": 4,
+     "top": 55.0,
+     "tags": [
+      "seen in 87 sales"
+     ]
+    },
+    {
+     "who": "51430 - Pipers River, TAS",
+     "no": "51430",
+     "town": "Pipers River",
+     "state": "TAS",
+     "n": 2,
+     "top": 50.0,
+     "tags": [
+      "seen in 64 sales"
+     ]
+    },
+    {
+     "who": "125411 - Ross,",
+     "no": "125411",
+     "town": "Ross",
+     "state": "TAS",
+     "n": 1,
+     "top": 30.0,
+     "tags": [
+      "seen in 40 sales"
+     ]
+    },
+    {
+     "who": "58593 - WEST LAUNCESTON, TAS",
+     "no": "58593",
+     "town": "West Launceston",
+     "state": "TAS",
+     "n": 1,
+     "top": 20.0,
+     "tags": [
+      "seen in 36 sales"
+     ]
+    },
+    {
+     "who": "184229 - Kings Meadows,",
+     "no": "184229",
+     "town": "Kings Meadows",
+     "state": "TAS",
+     "n": 1,
+     "top": 15.0,
+     "tags": [
+      "seen in 53 sales"
+     ]
+    },
+    {
+     "who": "142986 - Newnham,",
+     "no": "142986",
+     "town": "Newnham",
+     "state": "TAS",
+     "n": 1,
+     "top": 10.0,
+     "tags": [
+      "seen in 121 sales"
+     ]
+    }
+   ],
+   "past_estimate": "",
+   "why": "116076 - Branxholm , - AutoBid (seen in 87 sales); 51430 - Pipers River, TAS (seen in 64 sales); 125411 - Ross, (seen in 40 sales); 58593 - WEST LAUNCESTON, TAS (seen in 36 sales); 184229 - Kings Meadows, (seen in 53 sales); 142986 - Newnham, (seen in 121 sales); 4 or more bidders"
   },
   {
    "cdid": 3138342,
@@ -6356,69 +7001,6 @@
    ],
    "past_estimate": "",
    "why": "76161 - Devonport , TAS (seen in 40 sales); 85826 - Launceston, TAS (seen in 8 sales); 47404 - Lilydale, TAS (seen in 45 sales); 56030 - PROSPECT VALE, TAS (seen in 47 sales); 55770 - Invermay , TAS (seen in 100 sales); 4 or more bidders"
-  },
-  {
-   "cdid": 3138380,
-   "lot": 1787,
-   "title": "TRAY OF WEATHER PROOF PADLOCKS",
-   "category": "coins and banknotes",
-   "status": "SKIPPED",
-   "max_hammer": 0,
-   "current_bid": 55.0,
-   "bid_count": 7,
-   "close": "2/12/2026 9:35:20 PM ADST",
-   "score": 1,
-   "crowd": true,
-   "leader": "285299 - East Launceston ,",
-   "researched": true,
-   "bidders": [
-    {
-     "who": "285299 - East Launceston ,",
-     "no": "285299",
-     "town": "East Launceston",
-     "state": "TAS",
-     "n": 2,
-     "top": 55.0,
-     "tags": [
-      "seen in 6 sales"
-     ]
-    },
-    {
-     "who": "142868 - Perth, - AutoBid",
-     "no": "142868",
-     "town": "Perth",
-     "state": "TAS",
-     "n": 3,
-     "top": 50.0,
-     "tags": [
-      "seen in 24 sales"
-     ]
-    },
-    {
-     "who": "289771 - Mayfield ,",
-     "no": "289771",
-     "town": "Mayfield",
-     "state": "",
-     "n": 1,
-     "top": 40.0,
-     "tags": [
-      "seen in 14 sales"
-     ]
-    },
-    {
-     "who": "64707 - Riverside, TAS",
-     "no": "64707",
-     "town": "Riverside",
-     "state": "TAS",
-     "n": 1,
-     "top": 30.0,
-     "tags": [
-      "seen in 29 sales"
-     ]
-    }
-   ],
-   "past_estimate": "",
-   "why": "285299 - East Launceston , (seen in 6 sales); 142868 - Perth, - AutoBid (seen in 24 sales); 289771 - Mayfield , (seen in 14 sales); 64707 - Riverside, TAS (seen in 29 sales); 4 or more bidders"
   },
   {
    "cdid": 3138385,
@@ -6506,78 +7088,89 @@
    "why": "128442 - Kings Meadows , - AutoBid (seen in 58 sales); 162142 - Devonport, (seen in 56 sales); 48080 - Launceston, TAS (seen in 118 sales); 47340 - St Helens, TAS (seen in 106 sales); 122213 - Westbury, TAS (seen in 146 sales); 47604 - Riverside, TAS (seen in 144 sales); 4 or more bidders"
   },
   {
-   "cdid": 3138104,
-   "lot": 1507,
-   "title": "2 PNEUMATIC WHEELBARROW WHEELS",
+   "cdid": 3138408,
+   "lot": 1816,
+   "title": "2 HEAVY DUTY TRAILER COUPLINGS",
    "category": "",
-   "status": "SKIPPED",
+   "status": "EXCLUDED",
    "max_hammer": 0,
-   "current_bid": 50.0,
-   "bid_count": 7,
-   "close": "2/12/2026 8:03:20 PM ADST",
+   "current_bid": 55.0,
+   "bid_count": 10,
+   "close": "2/12/2026 9:44:40 PM ADST",
    "score": 1,
    "crowd": true,
-   "leader": "263229 - Bracknell,",
+   "leader": "62315 - NORWOOD, TAS",
    "researched": true,
    "bidders": [
     {
-     "who": "263229 - Bracknell,",
-     "no": "263229",
-     "town": "Bracknell",
-     "state": "",
-     "n": 1,
+     "who": "62315 - NORWOOD, TAS",
+     "no": "62315",
+     "town": "Norwood",
+     "state": "TAS",
+     "n": 3,
+     "top": 55.0,
+     "tags": [
+      "seen in 12 sales"
+     ]
+    },
+    {
+     "who": "120192 - Scamander, - AutoBid",
+     "no": "120192",
+     "town": "Scamander",
+     "state": "TAS",
+     "n": 3,
      "top": 50.0,
      "tags": [
-      "seen in 17 sales"
+      "seen in 31 sales"
      ]
     },
     {
-     "who": "142868 - Perth,",
-     "no": "142868",
-     "town": "Perth",
-     "state": "TAS",
-     "n": 2,
-     "top": 45.0,
-     "tags": [
-      "seen in 24 sales"
-     ]
-    },
-    {
-     "who": "74375 - Glengarry, TAS",
-     "no": "74375",
-     "town": "Glengarry",
+     "who": "61018 - West Launceston , TAS",
+     "no": "61018",
+     "town": "West Launceston",
      "state": "TAS",
      "n": 1,
-     "top": 40.0,
+     "top": 45.0,
      "tags": [
-      "seen in 40 sales"
+      "seen in 25 sales"
      ]
     },
     {
-     "who": "74227 - Ravenswood, TAS",
-     "no": "74227",
-     "town": "Ravenswood",
-     "state": "TAS",
-     "n": 2,
-     "top": 35.0,
-     "tags": [
-      "seen in 108 sales"
-     ]
-    },
-    {
-     "who": "47413 - Caveside, TAS",
-     "no": "47413",
-     "town": "Caveside",
-     "state": "TAS",
+     "who": "149770 - Parattah,",
+     "no": "149770",
+     "town": "Parattah",
+     "state": "",
      "n": 1,
      "top": 25.0,
      "tags": [
-      "seen in 69 sales"
+      "seen in 77 sales"
+     ]
+    },
+    {
+     "who": "122213 - Westbury, TAS",
+     "no": "122213",
+     "town": "Westbury",
+     "state": "TAS",
+     "n": 1,
+     "top": 15.0,
+     "tags": [
+      "seen in 146 sales"
+     ]
+    },
+    {
+     "who": "51260 - St Helens, TAS",
+     "no": "51260",
+     "town": "St Helens",
+     "state": "TAS",
+     "n": 1,
+     "top": 10.0,
+     "tags": [
+      "seen in 51 sales"
      ]
     }
    ],
    "past_estimate": "",
-   "why": "263229 - Bracknell, (seen in 17 sales); 142868 - Perth, (seen in 24 sales); 74375 - Glengarry, TAS (seen in 40 sales); 74227 - Ravenswood, TAS (seen in 108 sales); 47413 - Caveside, TAS (seen in 69 sales); 4 or more bidders"
+   "why": "62315 - NORWOOD, TAS (seen in 12 sales); 120192 - Scamander, - AutoBid (seen in 31 sales); 61018 - West Launceston , TAS (seen in 25 sales); 149770 - Parattah, (seen in 77 sales); 122213 - Westbury, TAS (seen in 146 sales); 51260 - St Helens, TAS (seen in 51 sales); 4 or more bidders"
   },
   {
    "cdid": 3138112,
@@ -6613,7 +7206,7 @@
      "n": 3,
      "top": 50.0,
      "tags": [
-      "seen in 26 sales"
+      "seen in 27 sales"
      ]
     },
     {
@@ -6640,7 +7233,7 @@
     }
    ],
    "past_estimate": "",
-   "why": "297916 - Longford , - AutoBid (seen in 8 sales); 55670 - West Launceston, TAS (seen in 26 sales); 48080 - Launceston, TAS (seen in 118 sales); 171231 - Akaroa, TAS (seen in 108 sales); 4 or more bidders"
+   "why": "297916 - Longford , - AutoBid (seen in 8 sales); 55670 - West Launceston, TAS (seen in 27 sales); 48080 - Launceston, TAS (seen in 118 sales); 171231 - Akaroa, TAS (seen in 108 sales); 4 or more bidders"
   },
   {
    "cdid": 3138160,
@@ -6693,6 +7286,69 @@
    ],
    "past_estimate": "",
    "why": "56030 - PROSPECT VALE, TAS (seen in 47 sales); 122213 - Westbury, TAS (seen in 146 sales); 298171 - Newstead, (seen in 6 sales); 4 or more bidders"
+  },
+  {
+   "cdid": 3138176,
+   "lot": 1581,
+   "title": "TRAY WITH LEAD FIGURES, MODEL ...",
+   "category": "",
+   "status": "FAIL",
+   "max_hammer": 0,
+   "current_bid": 50.0,
+   "bid_count": 10,
+   "close": "2/12/2026 8:27:20 PM ADST",
+   "score": 1,
+   "crowd": true,
+   "leader": "60984 - YOUNGTOWN, TAS",
+   "researched": true,
+   "bidders": [
+    {
+     "who": "60984 - YOUNGTOWN, TAS",
+     "no": "60984",
+     "town": "Youngtown",
+     "state": "TAS",
+     "n": 4,
+     "top": 50.0,
+     "tags": [
+      "seen in 28 sales"
+     ]
+    },
+    {
+     "who": "142868 - Perth, - AutoBid",
+     "no": "142868",
+     "town": "Perth",
+     "state": "TAS",
+     "n": 4,
+     "top": 45.0,
+     "tags": [
+      "seen in 24 sales"
+     ]
+    },
+    {
+     "who": "47428 - Yougtown , TAS",
+     "no": "47428",
+     "town": "Yougtown",
+     "state": "TAS",
+     "n": 1,
+     "top": 20.0,
+     "tags": [
+      "seen in 86 sales"
+     ]
+    },
+    {
+     "who": "122213 - Westbury, TAS",
+     "no": "122213",
+     "town": "Westbury",
+     "state": "TAS",
+     "n": 1,
+     "top": 10.0,
+     "tags": [
+      "seen in 146 sales"
+     ]
+    }
+   ],
+   "past_estimate": "",
+   "why": "60984 - YOUNGTOWN, TAS (seen in 28 sales); 142868 - Perth, - AutoBid (seen in 24 sales); 47428 - Yougtown , TAS (seen in 86 sales); 122213 - Westbury, TAS (seen in 146 sales); 4 or more bidders"
   },
   {
    "cdid": 3138177,
@@ -6780,7 +7436,7 @@
      "n": 2,
      "top": 50.0,
      "tags": [
-      "seen in 97 sales"
+      "seen in 98 sales"
      ]
     },
     {
@@ -6818,7 +7474,70 @@
     }
    ],
    "past_estimate": "",
-   "why": "68052 - Newnham, TAS (seen in 97 sales); 122213 - Westbury, TAS (seen in 146 sales); 230741 - Mapleton , - AutoBid (seen in 3 sales); 47394 - Invermay, TAS (seen in 112 sales); 4 or more bidders"
+   "why": "68052 - Newnham, TAS (seen in 98 sales); 122213 - Westbury, TAS (seen in 146 sales); 230741 - Mapleton , - AutoBid (seen in 3 sales); 47394 - Invermay, TAS (seen in 112 sales); 4 or more bidders"
+  },
+  {
+   "cdid": 3138224,
+   "lot": 1629,
+   "title": "8 CRICKET BATS & A MALLET",
+   "category": "",
+   "status": "SKIPPED",
+   "max_hammer": 0,
+   "current_bid": 50.0,
+   "bid_count": 8,
+   "close": "2/12/2026 8:43:20 PM ADST",
+   "score": 1,
+   "crowd": true,
+   "leader": "134195 - South Launceston ,",
+   "researched": true,
+   "bidders": [
+    {
+     "who": "134195 - South Launceston ,",
+     "no": "134195",
+     "town": "South Launceston",
+     "state": "",
+     "n": 1,
+     "top": 50.0,
+     "tags": [
+      "seen in 23 sales"
+     ]
+    },
+    {
+     "who": "90465 - St Helens, TAS",
+     "no": "90465",
+     "town": "St Helens",
+     "state": "TAS",
+     "n": 3,
+     "top": 45.0,
+     "tags": [
+      "seen in 57 sales"
+     ]
+    },
+    {
+     "who": "53307 - West launceston, TAS",
+     "no": "53307",
+     "town": "West Launceston",
+     "state": "TAS",
+     "n": 3,
+     "top": 40.0,
+     "tags": [
+      "seen in 100 sales"
+     ]
+    },
+    {
+     "who": "122213 - Westbury, TAS",
+     "no": "122213",
+     "town": "Westbury",
+     "state": "TAS",
+     "n": 1,
+     "top": 20.0,
+     "tags": [
+      "seen in 146 sales"
+     ]
+    }
+   ],
+   "past_estimate": "",
+   "why": "134195 - South Launceston , (seen in 23 sales); 90465 - St Helens, TAS (seen in 57 sales); 53307 - West launceston, TAS (seen in 100 sales); 122213 - Westbury, TAS (seen in 146 sales); 4 or more bidders"
   },
   {
    "cdid": 3138231,
@@ -7180,6 +7899,69 @@
    "why": "182060 - SOUTH LAUNCESTON , (seen in 4 sales); 74227 - Ravenswood, TAS (seen in 108 sales); 285275 - Mowbray, (seen in 3 sales); 122213 - Westbury, TAS (seen in 146 sales); 4 or more bidders"
   },
   {
+   "cdid": 3138340,
+   "lot": 1746,
+   "title": "11 DIECAST BAT MOBILES ETC",
+   "category": "",
+   "status": "FAIL",
+   "max_hammer": 0,
+   "current_bid": 50.0,
+   "bid_count": 6,
+   "close": "2/12/2026 9:22:00 PM ADST",
+   "score": 1,
+   "crowd": true,
+   "leader": "82518 - Launceston, TAS - AutoBid",
+   "researched": true,
+   "bidders": [
+    {
+     "who": "82518 - Launceston, TAS - AutoBid",
+     "no": "82518",
+     "town": "Launceston",
+     "state": "TAS",
+     "n": 2,
+     "top": 50.0,
+     "tags": [
+      "seen in 32 sales"
+     ]
+    },
+    {
+     "who": "47552 - Perth, TAS - AutoBid",
+     "no": "47552",
+     "town": "Perth",
+     "state": "TAS",
+     "n": 2,
+     "top": 45.0,
+     "tags": [
+      "seen in 67 sales"
+     ]
+    },
+    {
+     "who": "122213 - Westbury, TAS",
+     "no": "122213",
+     "town": "Westbury",
+     "state": "TAS",
+     "n": 1,
+     "top": 25.0,
+     "tags": [
+      "seen in 146 sales"
+     ]
+    },
+    {
+     "who": "56030 - PROSPECT VALE, TAS",
+     "no": "56030",
+     "town": "Prospect Vale",
+     "state": "TAS",
+     "n": 1,
+     "top": 20.0,
+     "tags": [
+      "seen in 47 sales"
+     ]
+    }
+   ],
+   "past_estimate": "",
+   "why": "82518 - Launceston, TAS - AutoBid (seen in 32 sales); 47552 - Perth, TAS - AutoBid (seen in 67 sales); 122213 - Westbury, TAS (seen in 146 sales); 56030 - PROSPECT VALE, TAS (seen in 47 sales); 4 or more bidders"
+  },
+  {
    "cdid": 3138377,
    "lot": 1784,
    "title": "CRATE OF VARIOUS LAMPS",
@@ -7202,7 +7984,7 @@
      "n": 2,
      "top": 50.0,
      "tags": [
-      "seen in 4 sales"
+      "seen in 5 sales"
      ]
     },
     {
@@ -7240,7 +8022,7 @@
     }
    ],
    "past_estimate": "",
-   "why": "76384 - Deloraine, TAS (seen in 4 sales); 62993 - Lilydale , TAS (seen in 90 sales); 53307 - West launceston, TAS (seen in 100 sales); 122213 - Westbury, TAS (seen in 146 sales); 4 or more bidders"
+   "why": "76384 - Deloraine, TAS (seen in 5 sales); 62993 - Lilydale , TAS (seen in 90 sales); 53307 - West launceston, TAS (seen in 100 sales); 122213 - Westbury, TAS (seen in 146 sales); 4 or more bidders"
   },
   {
    "cdid": 3138389,
@@ -7306,91 +8088,6 @@
    "why": "122213 - Westbury, TAS (seen in 146 sales); 48872 - Hadspen, TAS (seen in 140 sales); 134307 - Lebrina, (seen in 21 sales); 79616 - Evandale, TAS (seen in 98 sales); 4 or more bidders"
   },
   {
-   "cdid": 3138408,
-   "lot": 1816,
-   "title": "2 HEAVY DUTY TRAILER COUPLINGS",
-   "category": "",
-   "status": "EXCLUDED",
-   "max_hammer": 0,
-   "current_bid": 50.0,
-   "bid_count": 9,
-   "close": "2/12/2026 9:44:40 PM ADST",
-   "score": 1,
-   "crowd": true,
-   "leader": "120192 - Scamander, - AutoBid",
-   "researched": true,
-   "bidders": [
-    {
-     "who": "120192 - Scamander, - AutoBid",
-     "no": "120192",
-     "town": "Scamander",
-     "state": "TAS",
-     "n": 3,
-     "top": 50.0,
-     "tags": [
-      "seen in 31 sales"
-     ]
-    },
-    {
-     "who": "61018 - West Launceston , TAS",
-     "no": "61018",
-     "town": "West Launceston",
-     "state": "TAS",
-     "n": 1,
-     "top": 45.0,
-     "tags": [
-      "seen in 25 sales"
-     ]
-    },
-    {
-     "who": "62315 - NORWOOD, TAS",
-     "no": "62315",
-     "town": "Norwood",
-     "state": "TAS",
-     "n": 2,
-     "top": 35.0,
-     "tags": [
-      "seen in 12 sales"
-     ]
-    },
-    {
-     "who": "149770 - Parattah,",
-     "no": "149770",
-     "town": "Parattah",
-     "state": "",
-     "n": 1,
-     "top": 25.0,
-     "tags": [
-      "seen in 77 sales"
-     ]
-    },
-    {
-     "who": "122213 - Westbury, TAS",
-     "no": "122213",
-     "town": "Westbury",
-     "state": "TAS",
-     "n": 1,
-     "top": 15.0,
-     "tags": [
-      "seen in 146 sales"
-     ]
-    },
-    {
-     "who": "51260 - St Helens, TAS",
-     "no": "51260",
-     "town": "St Helens",
-     "state": "TAS",
-     "n": 1,
-     "top": 10.0,
-     "tags": [
-      "seen in 51 sales"
-     ]
-    }
-   ],
-   "past_estimate": "",
-   "why": "120192 - Scamander, - AutoBid (seen in 31 sales); 61018 - West Launceston , TAS (seen in 25 sales); 62315 - NORWOOD, TAS (seen in 12 sales); 149770 - Parattah, (seen in 77 sales); 122213 - Westbury, TAS (seen in 146 sales); 51260 - St Helens, TAS (seen in 51 sales); 4 or more bidders"
-  },
-  {
    "cdid": 3138089,
    "lot": 1492,
    "title": "ALCOCK & CO CAST IRON BILLIARD...",
@@ -7452,6 +8149,80 @@
    ],
    "past_estimate": "",
    "why": "142868 - Perth, (seen in 24 sales); 168120 - Rowella, (seen in 58 sales); 47490 - Newstead, TAS (seen in 117 sales); 122213 - Westbury, TAS (seen in 146 sales); 4 or more bidders"
+  },
+  {
+   "cdid": 3138148,
+   "lot": 1552,
+   "title": "STONEWARE STORAGE JAR & A TOBA...",
+   "category": "pottery and glass",
+   "status": "FAIL",
+   "max_hammer": 0,
+   "current_bid": 45.0,
+   "bid_count": 8,
+   "close": "2/12/2026 8:18:00 PM ADST",
+   "score": 1,
+   "crowd": true,
+   "leader": "150359 - Cressy,",
+   "researched": true,
+   "bidders": [
+    {
+     "who": "150359 - Cressy,",
+     "no": "150359",
+     "town": "Cressy",
+     "state": "TAS",
+     "n": 3,
+     "top": 45.0,
+     "tags": [
+      "seen in 47 sales"
+     ]
+    },
+    {
+     "who": "76384 - Deloraine, TAS",
+     "no": "76384",
+     "town": "Deloraine",
+     "state": "TAS",
+     "n": 1,
+     "top": 40.0,
+     "tags": [
+      "seen in 5 sales"
+     ]
+    },
+    {
+     "who": "48872 - Hadspen, TAS",
+     "no": "48872",
+     "town": "Hadspen",
+     "state": "TAS",
+     "n": 2,
+     "top": 30.0,
+     "tags": [
+      "seen in 140 sales"
+     ]
+    },
+    {
+     "who": "79616 - Evandale, TAS",
+     "no": "79616",
+     "town": "Evandale",
+     "state": "TAS",
+     "n": 1,
+     "top": 25.0,
+     "tags": [
+      "seen in 98 sales"
+     ]
+    },
+    {
+     "who": "122213 - Westbury, TAS",
+     "no": "122213",
+     "town": "Westbury",
+     "state": "TAS",
+     "n": 1,
+     "top": 20.0,
+     "tags": [
+      "seen in 146 sales"
+     ]
+    }
+   ],
+   "past_estimate": "",
+   "why": "150359 - Cressy, (seen in 47 sales); 76384 - Deloraine, TAS (seen in 5 sales); 48872 - Hadspen, TAS (seen in 140 sales); 79616 - Evandale, TAS (seen in 98 sales); 122213 - Westbury, TAS (seen in 146 sales); 4 or more bidders"
   },
   {
    "cdid": 3138164,
@@ -7868,7 +8639,7 @@
      "n": 1,
      "top": 40.0,
      "tags": [
-      "seen in 4 sales"
+      "seen in 5 sales"
      ]
     },
     {
@@ -7884,7 +8655,7 @@
     }
    ],
    "past_estimate": "",
-   "why": "47764 - Newstead, TAS - AutoBid (seen in 51 sales); 76384 - Deloraine, TAS (seen in 4 sales); 122213 - Westbury, TAS (seen in 146 sales); 4 or more bidders"
+   "why": "47764 - Newstead, TAS - AutoBid (seen in 51 sales); 76384 - Deloraine, TAS (seen in 5 sales); 122213 - Westbury, TAS (seen in 146 sales); 4 or more bidders"
   },
   {
    "cdid": 3138260,
@@ -8054,6 +8825,47 @@
    "why": "142868 - Perth, (seen in 24 sales); 55823 - scottsdale, TAS - AutoBid (seen in 43 sales); 166994 - Beaconsfield, (seen in 119 sales); 74227 - Ravenswood, TAS (seen in 108 sales); 4 or more bidders"
   },
   {
+   "cdid": 3138293,
+   "lot": 1698,
+   "title": "VINTAGE TEAC PORTABLE DISC PLA...",
+   "category": "",
+   "status": "SKIPPED",
+   "max_hammer": 0,
+   "current_bid": 45.0,
+   "bid_count": 9,
+   "close": "2/12/2026 9:06:20 PM ADST",
+   "score": 1,
+   "crowd": true,
+   "leader": "298171 - Newstead,",
+   "researched": true,
+   "bidders": [
+    {
+     "who": "298171 - Newstead,",
+     "no": "298171",
+     "town": "Newstead",
+     "state": "TAS",
+     "n": 5,
+     "top": 45.0,
+     "tags": [
+      "seen in 6 sales"
+     ]
+    },
+    {
+     "who": "211815 - TREVALLYN, - AutoBid",
+     "no": "211815",
+     "town": "Trevallyn",
+     "state": "TAS",
+     "n": 4,
+     "top": 40.0,
+     "tags": [
+      "seen in 69 sales"
+     ]
+    }
+   ],
+   "past_estimate": "",
+   "why": "298171 - Newstead, (seen in 6 sales); 211815 - TREVALLYN, - AutoBid (seen in 69 sales); 4 or more bidders"
+  },
+  {
    "cdid": 3138297,
    "lot": 1702,
    "title": "2 GLASS OIL LAMPS",
@@ -8139,59 +8951,6 @@
    "why": "55622 - St. Helens, TAS (seen in 42 sales); 297788 - Boat Harbour, (seen in 6 sales); 122213 - Westbury, TAS (seen in 146 sales); 239577 - Lebrina, (seen in 40 sales); 56912 - Evandale, TAS (seen in 43 sales); 142954 - Perth, (seen in 33 sales); 4 or more bidders"
   },
   {
-   "cdid": 3138306,
-   "lot": 1711,
-   "title": "SLOT CAR RACING SET",
-   "category": "",
-   "status": "FAIL",
-   "max_hammer": 0,
-   "current_bid": 45.0,
-   "bid_count": 8,
-   "close": "2/12/2026 9:10:40 PM ADST",
-   "score": 1,
-   "crowd": true,
-   "leader": "142868 - Perth, - AutoBid",
-   "researched": true,
-   "bidders": [
-    {
-     "who": "142868 - Perth, - AutoBid",
-     "no": "142868",
-     "town": "Perth",
-     "state": "TAS",
-     "n": 4,
-     "top": 45.0,
-     "tags": [
-      "seen in 24 sales"
-     ]
-    },
-    {
-     "who": "161356 - newstead,",
-     "no": "161356",
-     "town": "Newstead",
-     "state": "TAS",
-     "n": 3,
-     "top": 40.0,
-     "tags": [
-      "usually bids on books and paper",
-      "seen in 27 sales"
-     ]
-    },
-    {
-     "who": "142986 - Newnham,",
-     "no": "142986",
-     "town": "Newnham",
-     "state": "TAS",
-     "n": 1,
-     "top": 10.0,
-     "tags": [
-      "seen in 121 sales"
-     ]
-    }
-   ],
-   "past_estimate": "",
-   "why": "142868 - Perth, - AutoBid (seen in 24 sales); 161356 - newstead, (usually bids on books and paper, seen in 27 sales); 142986 - Newnham, (seen in 121 sales); 4 or more bidders"
-  },
-  {
    "cdid": 3138320,
    "lot": 1725,
    "title": "FISKARS LOG SPLITTER",
@@ -8247,12 +9006,12 @@
      "n": 1,
      "top": 30.0,
      "tags": [
-      "seen in 128 sales"
+      "seen in 129 sales"
      ]
     }
    ],
    "past_estimate": "",
-   "why": "193816 - Nile, (seen in 82 sales); 196786 - Winkleigh, TAS (seen in 71 sales); 122213 - Westbury, TAS (seen in 146 sales); 47658 - Lilydale, TAS (seen in 128 sales); 4 or more bidders"
+   "why": "193816 - Nile, (seen in 82 sales); 196786 - Winkleigh, TAS (seen in 71 sales); 122213 - Westbury, TAS (seen in 146 sales); 47658 - Lilydale, TAS (seen in 129 sales); 4 or more bidders"
   },
   {
    "cdid": 3138322,
@@ -8316,6 +9075,91 @@
    ],
    "past_estimate": "",
    "why": "142868 - Perth, (seen in 24 sales); 70531 - Pipers Brook, TAS (seen in 19 sales); 57210 - nunamara, TAS (seen in 9 sales); 151223 - st leonards, (seen in 24 sales); 4 or more bidders"
+  },
+  {
+   "cdid": 3138349,
+   "lot": 1755,
+   "title": "1 TON ENDLESS CHAIN",
+   "category": "",
+   "status": "FAIL",
+   "max_hammer": 0,
+   "current_bid": 45.0,
+   "bid_count": 8,
+   "close": "2/12/2026 9:25:00 PM ADST",
+   "score": 1,
+   "crowd": true,
+   "leader": "142868 - Perth,",
+   "researched": true,
+   "bidders": [
+    {
+     "who": "142868 - Perth,",
+     "no": "142868",
+     "town": "Perth",
+     "state": "TAS",
+     "n": 2,
+     "top": 45.0,
+     "tags": [
+      "seen in 24 sales"
+     ]
+    },
+    {
+     "who": "120114 - Legana, TAS",
+     "no": "120114",
+     "town": "Legana",
+     "state": "TAS",
+     "n": 1,
+     "top": 40.0,
+     "tags": [
+      "seen in 21 sales"
+     ]
+    },
+    {
+     "who": "49491 - Deloraine, TAS",
+     "no": "49491",
+     "town": "Deloraine",
+     "state": "TAS",
+     "n": 1,
+     "top": 35.0,
+     "tags": [
+      "seen in 110 sales"
+     ]
+    },
+    {
+     "who": "272298 - Rye ,",
+     "no": "272298",
+     "town": "Rye",
+     "state": "",
+     "n": 2,
+     "top": 30.0,
+     "tags": [
+      "seen in 5 sales"
+     ]
+    },
+    {
+     "who": "51260 - St Helens, TAS",
+     "no": "51260",
+     "town": "St Helens",
+     "state": "TAS",
+     "n": 1,
+     "top": 15.0,
+     "tags": [
+      "seen in 51 sales"
+     ]
+    },
+    {
+     "who": "211843 - RAVENSWOOD,",
+     "no": "211843",
+     "town": "Ravenswood",
+     "state": "TAS",
+     "n": 1,
+     "top": 10.0,
+     "tags": [
+      "seen in 62 sales"
+     ]
+    }
+   ],
+   "past_estimate": "",
+   "why": "142868 - Perth, (seen in 24 sales); 120114 - Legana, TAS (seen in 21 sales); 49491 - Deloraine, TAS (seen in 110 sales); 272298 - Rye , (seen in 5 sales); 51260 - St Helens, TAS (seen in 51 sales); 211843 - RAVENSWOOD, (seen in 62 sales); 4 or more bidders"
   },
   {
    "cdid": 3138367,
@@ -8466,7 +9310,7 @@
      "n": 1,
      "top": 45.0,
      "tags": [
-      "seen in 4 sales"
+      "seen in 5 sales"
      ]
     },
     {
@@ -8526,7 +9370,7 @@
     }
    ],
    "past_estimate": "",
-   "why": "76384 - Deloraine, TAS (seen in 4 sales); 130757 - Sheffield, (seen in 87 sales); 48872 - Hadspen, TAS (seen in 140 sales); 297788 - Boat Harbour, (seen in 6 sales); 65944 - ROSS, TAS (seen in 81 sales); 122213 - Westbury, TAS (seen in 146 sales); 4 or more bidders"
+   "why": "76384 - Deloraine, TAS (seen in 5 sales); 130757 - Sheffield, (seen in 87 sales); 48872 - Hadspen, TAS (seen in 140 sales); 297788 - Boat Harbour, (seen in 6 sales); 65944 - ROSS, TAS (seen in 81 sales); 122213 - Westbury, TAS (seen in 146 sales); 4 or more bidders"
   },
   {
    "cdid": 3138130,
@@ -8612,80 +9456,6 @@
    ],
    "past_estimate": "",
    "why": "62993 - Lilydale , TAS (seen in 90 sales); 57093 - Riverside, TAS (seen in 104 sales); 241021 - Dynnyrne , (seen in 75 sales); 281284 - Rocky Cape , (seen in 3 sales); 47490 - Newstead, TAS (seen in 117 sales); 81576 - Moltema, TAS (seen in 65 sales); 4 or more bidders"
-  },
-  {
-   "cdid": 3138148,
-   "lot": 1552,
-   "title": "STONEWARE STORAGE JAR & A TOBA...",
-   "category": "pottery and glass",
-   "status": "FAIL",
-   "max_hammer": 0,
-   "current_bid": 40.0,
-   "bid_count": 7,
-   "close": "2/12/2026 8:18:00 PM ADST",
-   "score": 1,
-   "crowd": true,
-   "leader": "76384 - Deloraine, TAS",
-   "researched": true,
-   "bidders": [
-    {
-     "who": "76384 - Deloraine, TAS",
-     "no": "76384",
-     "town": "Deloraine",
-     "state": "TAS",
-     "n": 1,
-     "top": 40.0,
-     "tags": [
-      "seen in 4 sales"
-     ]
-    },
-    {
-     "who": "150359 - Cressy,",
-     "no": "150359",
-     "town": "Cressy",
-     "state": "TAS",
-     "n": 2,
-     "top": 35.0,
-     "tags": [
-      "seen in 47 sales"
-     ]
-    },
-    {
-     "who": "48872 - Hadspen, TAS",
-     "no": "48872",
-     "town": "Hadspen",
-     "state": "TAS",
-     "n": 2,
-     "top": 30.0,
-     "tags": [
-      "seen in 140 sales"
-     ]
-    },
-    {
-     "who": "79616 - Evandale, TAS",
-     "no": "79616",
-     "town": "Evandale",
-     "state": "TAS",
-     "n": 1,
-     "top": 25.0,
-     "tags": [
-      "seen in 98 sales"
-     ]
-    },
-    {
-     "who": "122213 - Westbury, TAS",
-     "no": "122213",
-     "town": "Westbury",
-     "state": "TAS",
-     "n": 1,
-     "top": 20.0,
-     "tags": [
-      "seen in 146 sales"
-     ]
-    }
-   ],
-   "past_estimate": "",
-   "why": "76384 - Deloraine, TAS (seen in 4 sales); 150359 - Cressy, (seen in 47 sales); 48872 - Hadspen, TAS (seen in 140 sales); 79616 - Evandale, TAS (seen in 98 sales); 122213 - Westbury, TAS (seen in 146 sales); 4 or more bidders"
   },
   {
    "cdid": 3138207,
@@ -8828,12 +9598,64 @@
      "n": 1,
      "top": 10.0,
      "tags": [
-      "seen in 128 sales"
+      "seen in 129 sales"
      ]
     }
    ],
    "past_estimate": "",
-   "why": "142868 - Perth, (seen in 24 sales); 117409 - Legana, (seen in 23 sales); 196037 - Devon Hills, (seen in 39 sales); 55823 - scottsdale, TAS (seen in 43 sales); 122213 - Westbury, TAS (seen in 146 sales); 47658 - Lilydale, TAS (seen in 128 sales); 4 or more bidders"
+   "why": "142868 - Perth, (seen in 24 sales); 117409 - Legana, (seen in 23 sales); 196037 - Devon Hills, (seen in 39 sales); 55823 - scottsdale, TAS (seen in 43 sales); 122213 - Westbury, TAS (seen in 146 sales); 47658 - Lilydale, TAS (seen in 129 sales); 4 or more bidders"
+  },
+  {
+   "cdid": 3138264,
+   "lot": 1669,
+   "title": "FAST & FURIOUS SLOT CAR SET",
+   "category": "",
+   "status": "SKIPPED",
+   "max_hammer": 0,
+   "current_bid": 40.0,
+   "bid_count": 8,
+   "close": "2/12/2026 8:56:40 PM ADST",
+   "score": 1,
+   "crowd": true,
+   "leader": "76189 - Deloraine , TAS",
+   "researched": true,
+   "bidders": [
+    {
+     "who": "76189 - Deloraine , TAS",
+     "no": "76189",
+     "town": "Deloraine",
+     "state": "TAS",
+     "n": 2,
+     "top": 40.0,
+     "tags": [
+      "seen in 3 sales"
+     ]
+    },
+    {
+     "who": "294406 - Rocherlea, - AutoBid",
+     "no": "294406",
+     "town": "Rocherlea",
+     "state": "TAS",
+     "n": 4,
+     "top": 35.0,
+     "tags": [
+      "seen in 15 sales"
+     ]
+    },
+    {
+     "who": "122213 - Westbury, TAS",
+     "no": "122213",
+     "town": "Westbury",
+     "state": "TAS",
+     "n": 2,
+     "top": 25.0,
+     "tags": [
+      "seen in 146 sales"
+     ]
+    }
+   ],
+   "past_estimate": "",
+   "why": "76189 - Deloraine , TAS (seen in 3 sales); 294406 - Rocherlea, - AutoBid (seen in 15 sales); 122213 - Westbury, TAS (seen in 146 sales); 4 or more bidders"
   },
   {
    "cdid": 3138298,
@@ -8910,6 +9732,69 @@
    "why": "142868 - Perth, (seen in 24 sales); 297788 - Boat Harbour, (seen in 6 sales); 47341 - Lilydale, TAS (seen in 142 sales); 90573 - Newnham, TAS (seen in 138 sales); 122213 - Westbury, TAS (seen in 146 sales); 4 or more bidders"
   },
   {
+   "cdid": 3138310,
+   "lot": 1715,
+   "title": "TUB OF AFL GAME CARDS",
+   "category": "",
+   "status": "SKIPPED",
+   "max_hammer": 0,
+   "current_bid": 40.0,
+   "bid_count": 6,
+   "close": "2/12/2026 9:12:00 PM ADST",
+   "score": 1,
+   "crowd": true,
+   "leader": "134195 - South Launceston , - AutoBid",
+   "researched": true,
+   "bidders": [
+    {
+     "who": "134195 - South Launceston , - AutoBid",
+     "no": "134195",
+     "town": "South Launceston",
+     "state": "",
+     "n": 2,
+     "top": 40.0,
+     "tags": [
+      "seen in 23 sales"
+     ]
+    },
+    {
+     "who": "289771 - Mayfield ,",
+     "no": "289771",
+     "town": "Mayfield",
+     "state": "",
+     "n": 2,
+     "top": 35.0,
+     "tags": [
+      "seen in 14 sales"
+     ]
+    },
+    {
+     "who": "281781 - Queenstown,",
+     "no": "281781",
+     "town": "Queenstown",
+     "state": "TAS",
+     "n": 1,
+     "top": 15.0,
+     "tags": [
+      "seen in 18 sales"
+     ]
+    },
+    {
+     "who": "122213 - Westbury, TAS",
+     "no": "122213",
+     "town": "Westbury",
+     "state": "TAS",
+     "n": 1,
+     "top": 10.0,
+     "tags": [
+      "seen in 146 sales"
+     ]
+    }
+   ],
+   "past_estimate": "",
+   "why": "134195 - South Launceston , - AutoBid (seen in 23 sales); 289771 - Mayfield , (seen in 14 sales); 281781 - Queenstown, (seen in 18 sales); 122213 - Westbury, TAS (seen in 146 sales); 4 or more bidders"
+  },
+  {
    "cdid": 3138321,
    "lot": 1726,
    "title": "2 HARLEY DAVIDSON BACK PACKS",
@@ -8984,91 +9869,6 @@
    "why": "289771 - Mayfield , (seen in 14 sales); 53311 - Ross, TAS (seen in 131 sales); 122213 - Westbury, TAS (seen in 146 sales); 294406 - Rocherlea, (seen in 15 sales); 55770 - Invermay , TAS (seen in 100 sales); 4 or more bidders"
   },
   {
-   "cdid": 3138349,
-   "lot": 1755,
-   "title": "1 TON ENDLESS CHAIN",
-   "category": "",
-   "status": "FAIL",
-   "max_hammer": 0,
-   "current_bid": 40.0,
-   "bid_count": 7,
-   "close": "2/12/2026 9:25:00 PM ADST",
-   "score": 1,
-   "crowd": true,
-   "leader": "120114 - Legana, TAS",
-   "researched": true,
-   "bidders": [
-    {
-     "who": "120114 - Legana, TAS",
-     "no": "120114",
-     "town": "Legana",
-     "state": "TAS",
-     "n": 1,
-     "top": 40.0,
-     "tags": [
-      "seen in 21 sales"
-     ]
-    },
-    {
-     "who": "49491 - Deloraine, TAS",
-     "no": "49491",
-     "town": "Deloraine",
-     "state": "TAS",
-     "n": 1,
-     "top": 35.0,
-     "tags": [
-      "seen in 110 sales"
-     ]
-    },
-    {
-     "who": "272298 - Rye ,",
-     "no": "272298",
-     "town": "Rye",
-     "state": "",
-     "n": 2,
-     "top": 30.0,
-     "tags": [
-      "seen in 5 sales"
-     ]
-    },
-    {
-     "who": "142868 - Perth,",
-     "no": "142868",
-     "town": "Perth",
-     "state": "TAS",
-     "n": 1,
-     "top": 25.0,
-     "tags": [
-      "seen in 24 sales"
-     ]
-    },
-    {
-     "who": "51260 - St Helens, TAS",
-     "no": "51260",
-     "town": "St Helens",
-     "state": "TAS",
-     "n": 1,
-     "top": 15.0,
-     "tags": [
-      "seen in 51 sales"
-     ]
-    },
-    {
-     "who": "211843 - RAVENSWOOD,",
-     "no": "211843",
-     "town": "Ravenswood",
-     "state": "TAS",
-     "n": 1,
-     "top": 10.0,
-     "tags": [
-      "seen in 62 sales"
-     ]
-    }
-   ],
-   "past_estimate": "",
-   "why": "120114 - Legana, TAS (seen in 21 sales); 49491 - Deloraine, TAS (seen in 110 sales); 272298 - Rye , (seen in 5 sales); 142868 - Perth, (seen in 24 sales); 51260 - St Helens, TAS (seen in 51 sales); 211843 - RAVENSWOOD, (seen in 62 sales); 4 or more bidders"
-  },
-  {
    "cdid": 3138390,
    "lot": 1797,
    "title": "TRAY WITH BRASS WEIGHTS, MACHE...",
@@ -9102,7 +9902,7 @@
      "n": 1,
      "top": 35.0,
      "tags": [
-      "seen in 4 sales"
+      "seen in 5 sales"
      ]
     },
     {
@@ -9129,7 +9929,7 @@
     }
    ],
    "past_estimate": "",
-   "why": "142868 - Perth, - AutoBid (seen in 24 sales); 76384 - Deloraine, TAS (seen in 4 sales); 122213 - Westbury, TAS (seen in 146 sales); 48872 - Hadspen, TAS (seen in 140 sales); 4 or more bidders"
+   "why": "142868 - Perth, - AutoBid (seen in 24 sales); 76384 - Deloraine, TAS (seen in 5 sales); 122213 - Westbury, TAS (seen in 146 sales); 48872 - Hadspen, TAS (seen in 140 sales); 4 or more bidders"
   },
   {
    "cdid": 3138404,
@@ -9154,7 +9954,7 @@
      "n": 1,
      "top": 40.0,
      "tags": [
-      "seen in 4 sales"
+      "seen in 5 sales"
      ]
     },
     {
@@ -9181,7 +9981,7 @@
     }
    ],
    "past_estimate": "",
-   "why": "76384 - Deloraine, TAS (seen in 4 sales); 122213 - Westbury, TAS (seen in 146 sales); 156462 - Clarence point , - AutoBid (seen in 3 sales); 4 or more bidders"
+   "why": "76384 - Deloraine, TAS (seen in 5 sales); 122213 - Westbury, TAS (seen in 146 sales); 156462 - Clarence point , - AutoBid (seen in 3 sales); 4 or more bidders"
   },
   {
    "cdid": 3138413,
@@ -9447,6 +10247,69 @@
    "why": "266164 - Riverside, - AutoBid (seen in 28 sales); 122373 - Glengarry , (seen in 103 sales); 239577 - Lebrina, (seen in 40 sales); 56912 - Evandale, TAS (seen in 43 sales); 142954 - Perth, (seen in 33 sales); 4 or more bidders"
   },
   {
+   "cdid": 3138223,
+   "lot": 1628,
+   "title": "MURRAY RIVER COMBINED FLAG",
+   "category": "database: 'murray + river' made $460 median in 13 of 20 sales",
+   "status": "SKIPPED",
+   "max_hammer": 0,
+   "current_bid": 35.0,
+   "bid_count": 6,
+   "close": "2/12/2026 8:43:00 PM ADST",
+   "score": 1,
+   "crowd": true,
+   "leader": "49364 - Trevallyn, TAS",
+   "researched": true,
+   "bidders": [
+    {
+     "who": "49364 - Trevallyn, TAS",
+     "no": "49364",
+     "town": "Trevallyn",
+     "state": "TAS",
+     "n": 3,
+     "top": 35.0,
+     "tags": [
+      "seen in 130 sales"
+     ]
+    },
+    {
+     "who": "142997 - Mowbray,",
+     "no": "142997",
+     "town": "Mowbray",
+     "state": "TAS",
+     "n": 1,
+     "top": 30.0,
+     "tags": [
+      "seen in 9 sales"
+     ]
+    },
+    {
+     "who": "50657 - West Launceston, TAS",
+     "no": "50657",
+     "town": "West Launceston",
+     "state": "TAS",
+     "n": 1,
+     "top": 20.0,
+     "tags": [
+      "seen in 31 sales"
+     ]
+    },
+    {
+     "who": "122213 - Westbury, TAS",
+     "no": "122213",
+     "town": "Westbury",
+     "state": "TAS",
+     "n": 1,
+     "top": 15.0,
+     "tags": [
+      "seen in 146 sales"
+     ]
+    }
+   ],
+   "past_estimate": "",
+   "why": "49364 - Trevallyn, TAS (seen in 130 sales); 142997 - Mowbray, (seen in 9 sales); 50657 - West Launceston, TAS (seen in 31 sales); 122213 - Westbury, TAS (seen in 146 sales); 4 or more bidders"
+  },
+  {
    "cdid": 3138262,
    "lot": 1667,
    "title": "TRAY OF NEW GOLF BALLS",
@@ -9634,80 +10497,6 @@
    ],
    "past_estimate": "",
    "why": "289771 - Mayfield , - AutoBid (seen in 14 sales); 255569 - Launceston , (seen in 40 sales); 4 or more bidders"
-  },
-  {
-   "cdid": 3138336,
-   "lot": 1742,
-   "title": "4 PERSON 'INSTANT UP' TENT",
-   "category": "",
-   "status": "CHROME",
-   "max_hammer": 0,
-   "current_bid": 35.0,
-   "bid_count": 6,
-   "close": "2/12/2026 9:20:40 PM ADST",
-   "score": 1,
-   "crowd": true,
-   "leader": "116076 - Branxholm ,",
-   "researched": true,
-   "bidders": [
-    {
-     "who": "116076 - Branxholm ,",
-     "no": "116076",
-     "town": "Branxholm",
-     "state": "TAS",
-     "n": 2,
-     "top": 35.0,
-     "tags": [
-      "seen in 87 sales"
-     ]
-    },
-    {
-     "who": "125411 - Ross,",
-     "no": "125411",
-     "town": "Ross",
-     "state": "TAS",
-     "n": 1,
-     "top": 30.0,
-     "tags": [
-      "seen in 40 sales"
-     ]
-    },
-    {
-     "who": "58593 - WEST LAUNCESTON, TAS",
-     "no": "58593",
-     "town": "West Launceston",
-     "state": "TAS",
-     "n": 1,
-     "top": 20.0,
-     "tags": [
-      "seen in 36 sales"
-     ]
-    },
-    {
-     "who": "184229 - Kings Meadows,",
-     "no": "184229",
-     "town": "Kings Meadows",
-     "state": "TAS",
-     "n": 1,
-     "top": 15.0,
-     "tags": [
-      "seen in 53 sales"
-     ]
-    },
-    {
-     "who": "142986 - Newnham,",
-     "no": "142986",
-     "town": "Newnham",
-     "state": "TAS",
-     "n": 1,
-     "top": 10.0,
-     "tags": [
-      "seen in 121 sales"
-     ]
-    }
-   ],
-   "past_estimate": "",
-   "why": "116076 - Branxholm , (seen in 87 sales); 125411 - Ross, (seen in 40 sales); 58593 - WEST LAUNCESTON, TAS (seen in 36 sales); 184229 - Kings Meadows, (seen in 53 sales); 142986 - Newnham, (seen in 121 sales); 4 or more bidders"
   },
   {
    "cdid": 3138350,
@@ -10036,51 +10825,40 @@
    "why": "208747 - Newstead, (seen in 13 sales); 122213 - Westbury, TAS (seen in 146 sales); 239577 - Lebrina, (seen in 40 sales); 205891 - White Hills, (seen in 6 sales); 4 or more bidders"
   },
   {
-   "cdid": 3138223,
-   "lot": 1628,
-   "title": "MURRAY RIVER COMBINED FLAG",
-   "category": "database: 'murray + river' made $460 median in 13 of 20 sales",
+   "cdid": 3138191,
+   "lot": 1596,
+   "title": "8 FRAMED TROUT FLIES & CARDS",
+   "category": "",
    "status": "SKIPPED",
    "max_hammer": 0,
    "current_bid": 30.0,
    "bid_count": 5,
-   "close": "2/12/2026 8:43:00 PM ADST",
+   "close": "2/12/2026 8:32:20 PM ADST",
    "score": 1,
    "crowd": true,
-   "leader": "142997 - Mowbray,",
+   "leader": "172859 - NEWSTEAD,",
    "researched": true,
    "bidders": [
     {
-     "who": "142997 - Mowbray,",
-     "no": "142997",
-     "town": "Mowbray",
+     "who": "172859 - NEWSTEAD,",
+     "no": "172859",
+     "town": "Newstead",
      "state": "TAS",
      "n": 1,
      "top": 30.0,
      "tags": [
-      "seen in 8 sales"
+      "seen in 4 sales"
      ]
     },
     {
-     "who": "49364 - Trevallyn, TAS",
-     "no": "49364",
-     "town": "Trevallyn",
-     "state": "TAS",
-     "n": 2,
-     "top": 25.0,
-     "tags": [
-      "seen in 130 sales"
-     ]
-    },
-    {
-     "who": "50657 - West Launceston, TAS",
-     "no": "50657",
-     "town": "West Launceston",
+     "who": "151065 - Westbury ,",
+     "no": "151065",
+     "town": "Westbury",
      "state": "TAS",
      "n": 1,
-     "top": 20.0,
+     "top": 25.0,
      "tags": [
-      "seen in 31 sales"
+      "seen in 101 sales"
      ]
     },
     {
@@ -10089,14 +10867,36 @@
      "town": "Westbury",
      "state": "TAS",
      "n": 1,
-     "top": 15.0,
+     "top": 20.0,
      "tags": [
       "seen in 146 sales"
+     ]
+    },
+    {
+     "who": "71573 - Newnham, TAS",
+     "no": "71573",
+     "town": "Newnham",
+     "state": "TAS",
+     "n": 1,
+     "top": 15.0,
+     "tags": [
+      "seen in 65 sales"
+     ]
+    },
+    {
+     "who": "56030 - PROSPECT VALE, TAS",
+     "no": "56030",
+     "town": "Prospect Vale",
+     "state": "TAS",
+     "n": 1,
+     "top": 10.0,
+     "tags": [
+      "seen in 47 sales"
      ]
     }
    ],
    "past_estimate": "",
-   "why": "142997 - Mowbray, (seen in 8 sales); 49364 - Trevallyn, TAS (seen in 130 sales); 50657 - West Launceston, TAS (seen in 31 sales); 122213 - Westbury, TAS (seen in 146 sales); 4 or more bidders"
+   "why": "172859 - NEWSTEAD, (seen in 4 sales); 151065 - Westbury , (seen in 101 sales); 122213 - Westbury, TAS (seen in 146 sales); 71573 - Newnham, TAS (seen in 65 sales); 56030 - PROSPECT VALE, TAS (seen in 47 sales); 4 or more bidders"
   },
   {
    "cdid": 3138233,
@@ -10184,7 +10984,7 @@
      "n": 1,
      "top": 30.0,
      "tags": [
-      "seen in 4 sales"
+      "seen in 5 sales"
      ]
     },
     {
@@ -10222,7 +11022,70 @@
     }
    ],
    "past_estimate": "",
-   "why": "76384 - Deloraine, TAS (seen in 4 sales); 122213 - Westbury, TAS (seen in 146 sales); 65944 - ROSS, TAS (seen in 81 sales); 47501 - St Leonards , TAS (seen in 115 sales); 4 or more bidders"
+   "why": "76384 - Deloraine, TAS (seen in 5 sales); 122213 - Westbury, TAS (seen in 146 sales); 65944 - ROSS, TAS (seen in 81 sales); 47501 - St Leonards , TAS (seen in 115 sales); 4 or more bidders"
+  },
+  {
+   "cdid": 3138245,
+   "lot": 1650,
+   "title": "QUANTITY OF CAR FLOOR MATS",
+   "category": "",
+   "status": "SKIPPED",
+   "max_hammer": 0,
+   "current_bid": 30.0,
+   "bid_count": 7,
+   "close": "2/12/2026 8:50:20 PM ADST",
+   "score": 1,
+   "crowd": true,
+   "leader": "142868 - Perth, - AutoBid",
+   "researched": true,
+   "bidders": [
+    {
+     "who": "142868 - Perth, - AutoBid",
+     "no": "142868",
+     "town": "Perth",
+     "state": "TAS",
+     "n": 3,
+     "top": 30.0,
+     "tags": [
+      "seen in 24 sales"
+     ]
+    },
+    {
+     "who": "85927 - ROSS, TAS",
+     "no": "85927",
+     "town": "Ross",
+     "state": "TAS",
+     "n": 1,
+     "top": 30.0,
+     "tags": [
+      "seen in 80 sales"
+     ]
+    },
+    {
+     "who": "166994 - Beaconsfield,",
+     "no": "166994",
+     "town": "Beaconsfield",
+     "state": "TAS",
+     "n": 2,
+     "top": 20.0,
+     "tags": [
+      "seen in 119 sales"
+     ]
+    },
+    {
+     "who": "122213 - Westbury, TAS",
+     "no": "122213",
+     "town": "Westbury",
+     "state": "TAS",
+     "n": 1,
+     "top": 5.0,
+     "tags": [
+      "seen in 146 sales"
+     ]
+    }
+   ],
+   "past_estimate": "",
+   "why": "142868 - Perth, - AutoBid (seen in 24 sales); 85927 - ROSS, TAS (seen in 80 sales); 166994 - Beaconsfield, (seen in 119 sales); 122213 - Westbury, TAS (seen in 146 sales); 4 or more bidders"
   },
   {
    "cdid": 3138280,
@@ -10477,69 +11340,6 @@
    "why": "142868 - Perth, (seen in 24 sales); 122213 - Westbury, TAS (seen in 146 sales); 47341 - Lilydale, TAS (seen in 142 sales); 275982 - newnham, (seen in 15 sales); 4 or more bidders"
   },
   {
-   "cdid": 3138191,
-   "lot": 1596,
-   "title": "8 FRAMED TROUT FLIES & CARDS",
-   "category": "",
-   "status": "SKIPPED",
-   "max_hammer": 0,
-   "current_bid": 25.0,
-   "bid_count": 4,
-   "close": "2/12/2026 8:32:20 PM ADST",
-   "score": 1,
-   "crowd": true,
-   "leader": "151065 - Westbury ,",
-   "researched": true,
-   "bidders": [
-    {
-     "who": "151065 - Westbury ,",
-     "no": "151065",
-     "town": "Westbury",
-     "state": "TAS",
-     "n": 1,
-     "top": 25.0,
-     "tags": [
-      "seen in 101 sales"
-     ]
-    },
-    {
-     "who": "122213 - Westbury, TAS",
-     "no": "122213",
-     "town": "Westbury",
-     "state": "TAS",
-     "n": 1,
-     "top": 20.0,
-     "tags": [
-      "seen in 146 sales"
-     ]
-    },
-    {
-     "who": "71573 - Newnham, TAS",
-     "no": "71573",
-     "town": "Newnham",
-     "state": "TAS",
-     "n": 1,
-     "top": 15.0,
-     "tags": [
-      "seen in 65 sales"
-     ]
-    },
-    {
-     "who": "56030 - PROSPECT VALE, TAS",
-     "no": "56030",
-     "town": "Prospect Vale",
-     "state": "TAS",
-     "n": 1,
-     "top": 10.0,
-     "tags": [
-      "seen in 47 sales"
-     ]
-    }
-   ],
-   "past_estimate": "",
-   "why": "151065 - Westbury , (seen in 101 sales); 122213 - Westbury, TAS (seen in 146 sales); 71573 - Newnham, TAS (seen in 65 sales); 56030 - PROSPECT VALE, TAS (seen in 47 sales); 4 or more bidders"
-  },
-  {
    "cdid": 3138213,
    "lot": 1618,
    "title": "VINTAGE OIL LAMP",
@@ -10625,7 +11425,7 @@
      "n": 1,
      "top": 25.0,
      "tags": [
-      "seen in 45 sales"
+      "seen in 47 sales"
      ]
     },
     {
@@ -10663,7 +11463,7 @@
     }
    ],
    "past_estimate": "",
-   "why": "47434 - Tunnel, TAS (seen in 45 sales); 49490 - mowbray, TAS (seen in 49 sales); 122213 - Westbury, TAS (seen in 146 sales); 142986 - Newnham, (seen in 121 sales); 4 or more bidders"
+   "why": "47434 - Tunnel, TAS (seen in 47 sales); 49490 - mowbray, TAS (seen in 49 sales); 122213 - Westbury, TAS (seen in 146 sales); 142986 - Newnham, (seen in 121 sales); 4 or more bidders"
   },
   {
    "cdid": 3138265,
@@ -10699,7 +11499,7 @@
      "n": 1,
      "top": 20.0,
      "tags": [
-      "seen in 32 sales"
+      "seen in 33 sales"
      ]
     },
     {
@@ -10726,7 +11526,7 @@
     }
    ],
    "past_estimate": "",
-   "why": "258850 - Newstead , (seen in 8 sales); 259061 - Blackstone Heights, (seen in 32 sales); 297788 - Boat Harbour, (seen in 6 sales); 48872 - Hadspen, TAS (seen in 140 sales); 4 or more bidders"
+   "why": "258850 - Newstead , (seen in 8 sales); 259061 - Blackstone Heights, (seen in 33 sales); 297788 - Boat Harbour, (seen in 6 sales); 48872 - Hadspen, TAS (seen in 140 sales); 4 or more bidders"
   },
   {
    "cdid": 3138277,
@@ -11122,7 +11922,7 @@
   3138348
  ],
  "to_chrome": 0,
- "bidders_known": 5207,
+ "bidders_known": 5216,
  "unknown_towns": [
   "Ballandean",
   "Blessington",
